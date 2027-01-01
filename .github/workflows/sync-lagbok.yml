@@ -9,6 +9,8 @@ on:
     paths:
       - '.github/workflows/sync-lagbok.yml'
       - 'scripts/sync_from_lagbok.py'
+      # An explicit review checkpoint can request a fresh source integration.
+      - 'docs/lagkontroll/**'
   schedule:
     - cron: '17 */4 * * *'
   workflow_dispatch:
