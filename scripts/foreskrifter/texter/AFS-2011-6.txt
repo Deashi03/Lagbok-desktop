@@ -1,0 +1,25 @@
+@title Åklagarmyndighetens föreskrifter om kontaktförbud
+@decided 
+@note Konsoliderad version – senast ändrad genom ÅFS 2025:7
+@preamble
+Åklagarmyndigheten föreskriver med stöd av 5 § förordningen (1988:691) om tillämpning av lagen (1988:688) om kontaktförbud följande.
+
+§ 1 {ÅFS 2020:2}
+Beslut i fråga om kontaktförbud ska meddelas skyndsamt och senast inom två veckor från det att ansökan om kontaktförbud kommit in till eller av annan anledning tagits upp vid en åklagarkammare, om inte särskilda skäl föreligger med hänsyn till utredningens beskaffenhet eller andra omständigheter.
+
+§ 2 {ÅFS 2025:7}
+Beslut i fråga om kontaktförbud enligt 1 b §, 2 § andra stycket och 2 a § lagen (1988:688) om kontaktförbud (kontaktförbud avseende gemensam bostad, utvidgat kontaktförbud med villkor om elektronisk övervakning och särskilt utvidgat kontaktförbud) ska meddelas senast inom en vecka från det att ansökan kommit in till eller av annan anledning tagits upp vid en åklagarkammare om inte särskilda skäl föreligger med hänsyn till utredningens beskaffenhet eller andra omständigheter.
+
+@transitions ÅFS 2011:6
+Denna författning träder i kraft den 3 oktober 2011. Samtidigt upphör ÅFS 2005:27 att gälla.
+
+@transitions ÅFS 2013:6
+Denna författning träder i kraft den 20 maj 2013.
+
+@transitions ÅFS 2020:2
+Denna författning träder i kraft den 1 oktober 2020.
+
+@transitions ÅFS 2025:7
+Denna författning träder i kraft den 1 januari 2026.
+
+@signature (Rättsavdelningen)

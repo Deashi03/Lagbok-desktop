@@ -1,6 +1,7 @@
-import sys,unittest
+import json,sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
+import import_laws as il
 from import_laws import check_in_force,document,quality_warnings,check_title,parse_html,parse_text,validate,editorial,build_para,describe_changes,latest_amendment
 class ParserTests(unittest.TestCase):
  def test_chapters(self):
@@ -85,4 +86,61 @@ class ParserTests(unittest.TestCase):
   with self.assertRaises(ValueError):
    check_in_force({"html":"<b>Utfärdad</b>: 2000-05-11<br><b>Upphävd</b>: 2017-07-01<hr>text"},"2026-10-26")
   self.assertEqual(check_in_force({"html":"<b>Upphävd</b>: 2030-07-01<hr>text"},"2026-10-26"),"2030-07-01")
+ def test_history_uses_dates_from_source(self):
+  import tempfile
+  from pathlib import Path
+  old={"amendedTo":"2026:1022","chapters":[{"number":"4","items":[build_para("1",["Gammal.","/Träder i kraft I:2026-11-20/ Ny. Lag (2026:1022)."]),build_para("2",["/Upphör att gälla U:2026-12-01/ Tillfällig."]),build_para("3",["Oförändrad."]),build_para("4",["Före."])]}]}
+  new={"amendedTo":"2026:1500","chapters":[{"number":"4","items":[build_para("1",["Ny. Lag (2026:1022)."]),build_para("2",["Har upphävts genom lag (2026:9)."]),build_para("3",["Oförändrad."]),build_para("4",["Efter."])]}]}
+  self.assertEqual(il.current_text(old["chapters"][0]["items"][0],"2026-11-19")["text"],"Gammal.")
+  self.assertEqual(il.current_text(old["chapters"][0]["items"][0],"2026-11-20")["text"],"Ny.")
+  self.assertIsNone(il.current_text(old["chapters"][0]["items"][1],"2026-12-01"))
+  today=il.dt.date.today().isoformat();saved=il.HISTORY,il.CHANGES
+  with tempfile.TemporaryDirectory() as d:
+   il.HISTORY,il.CHANGES=Path(d)/"history",Path(d)/"changes.json"
+   try:
+    il.record_history("2016:1","Testlagen",old,new)
+    hist=json.loads((il.HISTORY/"2016-1.json").read_text(encoding="utf-8"));log=json.loads(il.CHANGES.read_text(encoding="utf-8"))
+   finally:il.HISTORY,il.CHANGES=saved
+  self.assertEqual([(h["number"],h["text"],h["until"]) for h in hist],[("1","Gammal.","2026-11-20"),("2","Tillfällig.","2026-12-01"),("4","Före.",today)])
+  self.assertEqual(log[0]["changed"],[["4","1"],["4","2"],["4","4"]])
+ def numbers(self,source):
+  return [(x["type"],x.get("number"),x["text"]) for c in parse_html("<hr>"+source) for x in c["items"]]
+ def test_paragraphs_without_anchor(self):
+  par=lambda n:'<p><a name="S"></a></p><a class="paragraf" name="P'+n+'"><b>'+n+' §</b></a> '
+  # Kommande lydelse med märkningen mellan numret och paragraftecknet.
+  chs=parse_html("<hr>"+par("6")+'Gällande.<p><a name="P6S2"></a></p>\r\n\r\n6  <i>/Träder i kraft I:2027-01-01/</i> \r\n§ Kommande.'+par("7")+"Sju.")
+  six=chs[0]["items"][0]
+  self.assertEqual([(v["text"],v.get("inForce",{}).get("date")) for v in six["versions"]],[("Gällande.",None),("Kommande.","2027-01-01")])
+  # En paragraf som byter nummer ligger i källan efter den kommande lydelsen av paragrafen före.
+  chs=parse_html("<hr>"+par("2")+'<i>/Träder i kraft I:2027-01-01/</i> Ny tvåa.<p><a name="P2S2"></a></p>\r\n\r\n3 § /Ny beteckning 2 § U:2027-01-01/\r\nGammal trea.'+par("3")+"<i>/Träder i kraft I:2027-01-01/</i> Ny trea.")
+  self.assertEqual([[v["text"] for v in p["versions"]] for p in chs[0]["items"]],[["Ny tvåa."],["Gammal trea.","Ny trea."]])
+  # Paragraf och rubrik som vanlig text; numret måste vara det som saknas i ordningen.
+  self.assertEqual(self.numbers(par("5")+'Fem.<p><a name="P5S2"></a></p>\r\n\r\nSpråk\r\n<p><a name="P5S3"></a></p>\r\n\r\n6 § Sex.'+par("7")+"Sju."),
+   [("para","5","Fem."),("heading",None,"Språk"),("para","6","Sex."),("para","7","Sju.")])
+  self.assertEqual([x[1] for x in self.numbers(par("1")+'Se<p><a name="P1S2"></a></p>\r\n\r\n9 § Annan lag.'+par("2")+"Två.")],["1","2"])
+  self.assertEqual([x[1] for x in self.numbers('<p><a name="S1"></a></p><i>/Träder i kraft I:2027-01-01/</i> \r\n1 § Ett.'+par("2")+"Två enligt\r\n1 §.")],["1","2"])
+ def test_additional_provisions_with_marks(self):
+  tb=lambda n,text:'<p><a name="S"></a></p>\r\n\r\nTilläggsbestämmelse <b>'+n+'</b><p><a name="S"></a></p>\r\n\r\n'+text
+  chs=parse_html('<hr><a name="K13">13 kap. Organ</a><a class="paragraf" name="K13P23"><b>23 §</b></a> Riksdagen.<h4>Domarnämnden</h4>'+tb("13.23.2 <i>/Upphör att gälla U:2027-04-01/</i>","Gammal.")+tb("13.23.2 <i>/Träder i kraft I:2027-04-01/</i>","Ny.")+tb("13.23.3 /Ny beteckning 13.24 a.1 U:2027-01-01/","Flyttas."))
+  got={p["number"]:p for p in chs[0]["items"] if p["type"]=="para"}
+  self.assertEqual(list(got),["23","13.23.2","13.23.3"])
+  self.assertEqual([(v["text"],(v.get("inForce") or v.get("expires"))["date"]) for v in got["13.23.2"]["versions"]],[("Gammal.","2027-04-01"),("Ny.","2027-04-01")])
+  self.assertEqual(got["13.23.3"]["versions"][0]["expires"]["date"],"2027-01-01")
+ def test_renumbered_paragraph_ends(self):
+  item=build_para("2",["/Ny beteckning 4 § U:2027-01-01/ Stödsamtal. Lag (1995:660).","/Träder i kraft I:2027-01-01/ Tillstånd. Lag (2026:1964)."])
+  self.assertEqual([(v["text"],(v.get("inForce") or v.get("expires"))["date"]) for v in item["versions"]],[("Stödsamtal.","2027-01-01"),("Tillstånd.","2027-01-01")])
+ def test_whole_statute_not_yet_in_force(self):
+  chs=parse_html('<hr><p><a name="S1"></a></p><i>/Träder i kraft I:2027-01-01/</i> \r\n1 § Balanstalet ska vara 1,1.')
+  self.assertEqual(chs[0]["items"][0]["versions"][0]["inForce"]["date"],"2027-01-01")
+ def test_repealed_law_leaves_catalog(self):
+  import tempfile
+  from pathlib import Path
+  cat={"laws":[{"sfs":"1:1"},{"sfs":"1:2","anchor":"1:1"},{"sfs":"1:3"},{"sfs":"1:4","parent":"1:3"}]};saved=il.EXCLUDED
+  with tempfile.TemporaryDirectory() as d:
+   il.EXCLUDED=Path(d)/"excluded.json"
+   try:
+    il.drop_repealed(cat,{"1:1":"upphävd","1:3":"upphävd"});excluded=json.loads(il.EXCLUDED.read_text(encoding="utf-8"))
+   finally:il.EXCLUDED=saved
+  self.assertEqual(cat["laws"],[{"sfs":"1:2"},{"sfs":"1:3"},{"sfs":"1:4","parent":"1:3"}])
+  self.assertEqual(excluded,{"1:1":"upphävd"})
 if __name__=="__main__":unittest.main()

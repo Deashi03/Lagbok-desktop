@@ -20,10 +20,24 @@
   function versions(item){
     return item.versions&&item.versions.length?item.versions:[{text:item.text,amendedBy:item.amendedBy}];
   }
+  // Riksdagens text anger ofta inte när den gamla lydelsen upphör. När den nya har trätt i kraft gäller den som
+  // började gälla senast (vid samma datum den med senaste ändringen); de äldre visas som tidigare lydelser.
+  function newer(a,b){
+    const da=(a.inForce&&a.inForce.date)||'',db=(b.inForce&&b.inForce.date)||'';
+    if(da!==db)return da>db;
+    const [ya,na]=String(a.amendedBy||'0:0').split(':').map(x=>parseInt(x,10)),[yb,nb]=String(b.amendedBy||'0:0').split(':').map(x=>parseInt(x,10));
+    return ya!==yb?ya>yb:na>nb;
+  }
+  function supersede(list){
+    const now=list.filter(v=>v.status==='current');if(now.length<2)return;
+    const best=now.reduce((a,b)=>newer(b,a)?b:a);
+    for(const v of now)if(v!==best)v.status='superseded';
+  }
   // {current, others, pending}: pending = paragrafen har ingen lydelse som gäller i dag.
   function resolve(item,day){
     day=day||today();
     const list=versions(item).map((v,i)=>Object.assign({},v,{index:i,status:status(v,day)}));
+    supersede(list);
     const current=list.find(v=>v.status==='current')||list.find(v=>v.status==='upcoming')||list[0];
     const others=list.filter(v=>v!==current&&v.status!=='expired');
     return {current,others,pending:current.status!=='current'};

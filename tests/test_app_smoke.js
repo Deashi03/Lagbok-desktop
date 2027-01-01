@@ -54,6 +54,8 @@ const window={
 async function fakeFetch(url){
  if(url==='data/catalog.json')return {ok:true,json:async()=>catalog};
  if(url.startsWith('data/index/'))return {ok:false,json:async()=>({})};
+ // Myndighetsföreskrifter (PMFS, RPSFS, ÅFS) läses som de ligger i data/laws.
+ if(/^data\/laws\/(?:PMFS|RPSFS|AFS)-/.test(url))return {ok:true,json:async()=>JSON.parse(require('node:fs').readFileSync(require('node:path').join(__dirname,'..',url),'utf8'))};
  const parts=/(\d{4})-(\d+)\.json/.exec(url);
  const record=parts?laws[parts[1]+':'+parts[2]]:null;
  return {ok:!!record,json:async()=>record};
@@ -150,9 +152,22 @@ async function submit(q){
  assert.equal(location.hash,'#/law/1947%3A948/0/12');
  assert.match(el.view.innerHTML,/Tolfte paragrafen/);
  await submit('FAP 104-4');
- assert.equal(location.hash,'#/fap/FAP%20104-04');
- assert.match(el.view.innerHTML,/fap-frame/);
+ // FAP-numret öppnar föreskriften som text, med allmänna råd i egen ruta och länk till originalet.
+ assert.equal(location.hash,'#/law/PMFS%202016%3A6');
+ assert.match(el.view.innerHTML,/OC-spray/);
+ assert.match(el.view.innerHTML,/FAP 104-4 · PMFS 2016:6/);
+ assert.match(el.view.innerHTML,/Original hos Polismyndigheten/);
  assert.match(el.view.innerHTML,/polisen\.se/);
+ assert.match(el.view.innerHTML,/class="advice"/);
+ assert.match(el.view.innerHTML,/Ändrad genom PMFS 2023:13/);
+ assert.doesNotMatch(el.view.innerHTML,/SFS PMFS|fap-frame/);
+ await submit('ÅFS 2005:9');
+ assert.equal(location.hash,'#/law/%C3%85FS%202005%3A9');
+ assert.match(el.view.innerHTML,/Original hos Åklagarmyndigheten/);
+ assert.match(el.view.innerHTML,/aklagare\.se/);
+ location.hash='#/fap';
+ await listeners['window.hashchange'][0]();await settle();
+ assert.match(el.view.innerHTML,/href="#\/law\/PMFS%202016%3A6"/);
  
  // Kapitellistan låter användaren välja avsnitt innan läsningen börjar.
  location.hash='#/law/1962%3A700';

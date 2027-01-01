@@ -5,6 +5,7 @@ const URL=process.env.LAGBOK_URL||'http://localhost:8765/';
 
 (async()=>{
   const browser=await chromium.launch();
+ try {
   const page=await browser.newPage({viewport:{width:1536,height:900}});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const go=async hash=>{
@@ -55,6 +56,13 @@ const URL=process.env.LAGBOK_URL||'http://localhost:8765/';
   // Search: a sensible-sized search field, vertically arranged filters and full-width results area.
   await go('/catalog');
   await page.fill('#query','Skjutlagen');
+  // Skjutlagen is an exact synonym: it is deliberately a direct shortcut,
+  // not a full-text query. Test that shortcut separately from the filter rail.
+  await page.waitForSelector('[data-quick="Skjutlagen"]',{timeout:30000});
+  await page.press('#query','Enter');
+  await page.waitForFunction(()=>location.hash.startsWith('#/law/2025%3A1062'));
+  await go('/catalog');
+  await page.fill('#query','skälig misstanke');
   await page.waitForSelector('#text-results>.search-filters',{timeout:30000});
   const search=await page.evaluate(()=>{
     const rect=sel=>{const r=document.querySelector(sel).getBoundingClientRect();return {left:r.left,right:r.right,width:r.width,y:r.y};};
@@ -79,5 +87,5 @@ const URL=process.env.LAGBOK_URL||'http://localhost:8765/';
 
   assert.deepEqual(errors,[],'no unhandled browser errors');
   console.log('Desktop layout: 7 reader widths, short statute, full-width search and compact window passed');
-  await browser.close();
+  } finally { await browser.close(); }
 })().catch(e=>{console.error(e);process.exitCode=1;});

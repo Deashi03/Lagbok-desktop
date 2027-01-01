@@ -25,7 +25,7 @@ const out=path.join(root,'data/index');
 fs.rmSync(out,{recursive:true,force:true});
 fs.mkdirSync(path.join(out,'terms'),{recursive:true});
 fs.mkdirSync(path.join(out,'backlinks'),{recursive:true});
-const file=sfs=>path.join(root,'data/laws',sfs.replace(/[: ]/g,'-')+'.json');
+const file=sfs=>path.join(root,'data/laws',sfs.replace(/[: ]/g,'-').replace(/Å/g,'A')+'.json');
 const laws=catalog.laws.filter(l=>fs.existsSync(file(l.sfs)));
 const docs=new Map(laws.map(l=>[l.sfs,JSON.parse(fs.readFileSync(file(l.sfs),'utf8'))]));
 for(const [sfs,doc] of docs)toc.registerDoc(sfs,doc);
@@ -228,7 +228,7 @@ for(const [k,sources] of backlinks){
   const order={'föreskrift':0,'kompletterar':1,'ref':2};
   bySfs.get(sfs)[target]=[...sources.values()].sort((a,b)=>order[a[3]]-order[b[3]]);
 }
-for(const [sfs,data] of bySfs)fs.writeFileSync(path.join(out,'backlinks',sfs.replace(/[: ]/g,'-')+'.json'),JSON.stringify(data));
+for(const [sfs,data] of bySfs)fs.writeFileSync(path.join(out,'backlinks',sfs.replace(/[: ]/g,'-').replace(/Å/g,'A')+'.json'),JSON.stringify(data));
 // Kontrollsumma per paragraf och lag: ändras när lydelserna ändras, inte när hämtningsdatum ändras.
 const status={},upcoming=[];
 for(const law of laws){

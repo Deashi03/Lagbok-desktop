@@ -4,6 +4,7 @@ const {chromium}=require('playwright');
 const URL=process.env.LAGBOK_URL||'http://localhost:8765/';
 (async()=>{
  const browser=await chromium.launch();
+ try {
  const page=await browser.newPage({viewport:{width:1536,height:900}});
  const errors=[];page.on('pageerror',e=>errors.push(String(e)));
  await page.addInitScript(()=>{
@@ -48,5 +49,5 @@ const URL=process.env.LAGBOK_URL||'http://localhost:8765/';
  assert.ok(!await page.locator('#update-banner').count());
  assert.deepEqual(errors,[]);
  console.log('Desktop updater: startup, clickable version, install, manual fallback, failure and no-update passed');
- await browser.close();
+ } finally { await browser.close(); }
 })().catch(e=>{console.error(e);process.exitCode=1;});

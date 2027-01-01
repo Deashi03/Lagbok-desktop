@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const catalog=require('../data/catalog.json');
-const file=sfs=>path.join(__dirname,'..','data','laws',sfs.replace(/[: ]/g,'-')+'.json');
+const file=sfs=>path.join(__dirname,'..','data','laws',sfs.replace(/[: ]/g,'-').replace(/Å/g,'A')+'.json');
 const sfsSet=new Set();let laws=0,paras=0;
 for(const law of catalog.laws){
  assert.ok(!sfsSet.has(law.sfs),'dubblett i katalogen: '+law.sfs);sfsSet.add(law.sfs);

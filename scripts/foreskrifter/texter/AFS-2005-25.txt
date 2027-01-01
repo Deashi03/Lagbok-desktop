@@ -1,0 +1,50 @@
+@title Åklagarmyndighetens föreskrifter om samordning av brottmålsärenden
+@decided 
+@note Konsoliderad version – senast ändrad genom ÅFS 2022:9
+@preamble
+Åklagarmyndigheten föreskriver med stöd av 3 § förordningen (2004:1266) med instruktion för Åklagarmyndigheten följande.
+
+§ 1
+Samordning enligt dessa föreskrifter innebär att flera brottsmisstankar mot en person handläggs i samma ärende.
+
+§ 1 a {ÅFS 2022:9}
+Föreskrifterna ska inte tillämpas vid handläggning av brott som handläggs enligt ett särskilt snabbförfarande enligt 45 kap. 13 a § rättegångsbalken och 3 b § förundersökningskungörelsen (1947:948).
+
+§ 2 {ÅFS 2014:5}
+I samband med att en åklagare inleder en förundersökning eller övertar ledningen av en förundersökning från Polismyndigheten eller Tullverket ska åklagaren pröva om förutsättningar finns för samordning. Åklagaren ska därvid undersöka om den misstänkte förekommer i misstankeregistret.
+
+§ 3
+Handläggningen av en brottsmisstanke behöver inte samordnas med andra brottsmisstankar om
+
+1. den genast skall skrivas av,
+
+2. den kan antas komma att kräva betydligt längre utredning än de övriga eller
+
+3. det finns någon annan omständighet som innebär att handläggningen skulle försenas så att en föreskriven frist inte kan hållas eller att handläggningen på annat sätt skulle försvåras avsevärt av en samordning.
+
+Om samordning inte sker enligt första stycket 2 eller 3, skall beslutet och skälen för beslutet dokumenteras och diarieföras. Beslutet skall omprövas om något av de hinder som anges i första stycket inte längre finns.
+
+§ 4 {ÅFS 2014:5}
+Om det finns förutsättningar för samordning, ska berörda åklagare samråda om vem som i fortsättningen ska handlägga samtliga brottsmisstankar. Om enighet inte kan uppnås, ska frågan hänskjutas till berörda kammarchefer.
+
+När frågan om samordning prövas, ska även övervägas om det av samordningsskäl är lämpligt att åklagare övertar ledningen av en förundersökning som leds av Polismyndigheten eller Tullverket. Om förundersökningsledningen inte övertas, ska berörd förundersökningsledare underrättas när åtal väcks.
+
+@transitions ÅFS 2005:25
+Denna författning träder i kraft den 29 december 2005. Samtidigt upphör RÅFS 2001:7 att gälla.
+
+@transitions ÅFS 2014:5
+Denna författning träder i kraft den 1 oktober 2014.
+
+@transitions ÅFS 2018:2
+Denna författning träder i kraft den 1 februari 2018.
+
+@transitions ÅFS 2019:6
+Denna författning träder i kraft den 10 december 2019.
+
+@transitions ÅFS 2020:5
+Denna författning träder i kraft den 1 januari 2020.
+
+@transitions ÅFS 2022:9
+Denna författning träder i kraft den 1 januari 2023.
+
+@signature (Rättsavdelningen)

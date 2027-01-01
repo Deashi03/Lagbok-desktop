@@ -10,6 +10,7 @@ partial changes. Intended for an unattended GitHub Actions job.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -51,6 +52,58 @@ def is_shared(path: str) -> bool:
     if path in KEEP or path.startswith(('src-tauri/', '.github/', 'splash/', 'tests/browser/')):
         return False
     return path in SPECIAL or path.startswith(ALLOWED)
+
+
+# Reviewed conflict resolution for the exact 2026-11 -> 2026-12 file versions.
+# Never generalize the resolution to a different upstream/desktop blob: a new
+# overlap must still stop the entire sync and be reviewed.
+_REVIEWED_MERGES = {
+    'assets/app.js': (
+        ('91b8e3d5c7616ca436d23e31f79f0b0600ebf624a4448233fb4d0b7672ca7ca0',
+         '8ac3335b6464dee12897fbb9ce76966aec458a8798222a5153d88a3a4ff33674',
+         'b782863514e8cc1e240c7b71fad7d9436455ce16ff4ee6961ffb318d20308684'),
+        'fdb232406e84864b03f20c38815ba31112d95618ac86166feaaa82773b52fce7',
+    ),
+    'index.html': (
+        ('283eaeb375263ea42fa049740a63ec8e2798fbd9c7b68110a28f51a4fbae1d55',
+         '8e8ccabbf1c17c0f9dec689e873039d656f1351e796822ff7114ee64bffef783',
+         '4302e56ad86894654c3d4c0614d7b93f652b305fd88337df29f14d1b1c88de1b'),
+        '283eaeb375263ea42fa049740a63ec8e2798fbd9c7b68110a28f51a4fbae1d55',
+    ),
+}
+
+
+def reviewed_merge(local: bytes, base: bytes, newer: bytes, path: str,
+                   conflicted: bytes) -> bytes | None:
+    expected = _REVIEWED_MERGES.get(path)
+    digests = tuple(hashlib.sha256(blob).hexdigest() for blob in (local, base, newer))
+    if not expected or digests != expected[0]:
+        return None
+    if path == 'index.html':
+        # The source changes only mobile cache-busting URLs; keep Tauri
+        # assets, desktop title and preload/script URLs as they were.
+        resolved = local
+    else:
+        # Source now renders authority rules as searchable law text. Keep its
+        # new reader, the desktop number-range normalization and app name.
+        pattern = rb'^<<<<<<<[^\n]*\n([\s\S]*?)^\|\|\|\|\|\|\|[^\n]*\n([\s\S]*?)^=======\n([\s\S]*?)^>>>>>>>[^\n]*\n'
+
+        def resolve(match):
+            desktop, _, upstream = match.groups()
+            if b'fap-open' in desktop:
+                return upstream
+            if b'const paragraphs=' in desktop:
+                return desktop.replace(b'return paragraphs.map(p=>{', b'const one=p=>{')
+            if b"listRow('Om '+APP_NAME" in desktop:
+                return upstream.replace(b"listRow('Om Lagboken'", b"listRow('Om '+APP_NAME")
+            raise ValueError('Unrecognized reviewed conflict')
+
+        resolved, count = re.subn(pattern, resolve, conflicted, flags=re.M)
+        if count != 3:
+            return None
+    if hashlib.sha256(resolved).hexdigest() != expected[1]:
+        raise ValueError('Reviewed merge resolution does not match expected result')
+    return resolved
 
 
 def merge_text(local: bytes, base: bytes, newer: bytes, path: str) -> bytes:
@@ -96,8 +149,36 @@ def merge_text(local: bytes, base: bytes, newer: bytes, path: str) -> bytes:
         new.write_bytes(newer)
         result = git('merge-file', '--stdout', '--diff3', str(loc), str(old), str(new), check=False)
         if result.returncode:
+            reviewed = reviewed_merge(local, base, newer, path, result.stdout)
+            if reviewed is not None:
+                return reviewed
             raise ValueError('Three-way merge conflict (Desktop change overlaps with Lagbok change)')
         return result.stdout
+
+
+CATALOG_DATE_FILES = {'data/catalog.json', 'data/index/catalog.json'}
+CATALOG_DATE_RE = re.compile(rb'("generated"\s*:\s*")([^"\r\n]+)(")')
+
+
+def merge_catalog_date(local: bytes, base: bytes, newer: bytes) -> bytes:
+    # The app displays catalog.generated as "Senaste kontroll". It is an
+    # approval field on Desktop, not something an automatic mirror may advance.
+    docs = [json.loads(blob) for blob in (local, base, newer)]
+    dates = [doc.get('generated') for doc in docs]
+    if not all(isinstance(d, str) and d for d in dates):
+        raise ValueError('Missing catalogue control date')
+    for doc in docs:
+        del doc['generated']
+    if docs[0] != docs[1]:
+        raise ValueError('Desktop catalogue differs from upstream beyond the approval date')
+    matches = list(CATALOG_DATE_RE.finditer(newer))
+    if len(matches) != 1 or matches[0].group(2).decode() != dates[2]:
+        raise ValueError('Cannot safely locate catalogue control date')
+    result = CATALOG_DATE_RE.sub(lambda m: m.group(1) + dates[0].encode() + m.group(3), newer)
+    expected = dict(docs[2], generated=dates[0])
+    if json.loads(result) != expected:
+        raise ValueError('Catalogue approval date replacement changed other data')
+    return result
 
 
 def bundle_files(blob: bytes) -> list[str]:
@@ -206,6 +287,11 @@ def synchronize(new_ref: str, dry_run: bool = False) -> tuple[int, int]:
         new = upstream_file(sha, path)
         local = current.read_bytes() if current.is_file() else None
         try:
+            if path in CATALOG_DATE_FILES and local is not None and old is not None and new is not None:
+                merged = merge_catalog_date(local, old, new)
+                if merged != local:
+                    planned[path] = merged
+                continue
             if local == new:
                 continue
             if local == old:

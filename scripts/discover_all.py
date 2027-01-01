@@ -128,7 +128,7 @@ def place():
     names={b["sfs"]:b["name"].lower() for b in balkar}
     moved=[]
     for law in catalog["laws"]:
-        if law.get("parent") or law["section"] in ("grundlagar","balkar"):continue
+        if law.get("parent") or law["section"] in ("grundlagar","balkar") or law["type"]=="föreskrift":continue
         f=LAWS/(law["sfs"].replace(":","-").replace(" ","-")+".json")
         if not f.exists():continue
         doc=json.loads(f.read_text(encoding="utf-8"))
