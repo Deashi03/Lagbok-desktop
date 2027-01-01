@@ -5,7 +5,9 @@ on:
   # En uppdatering av denna synkroniseringsfil startar speglingen direkt.
   push:
     branches: [main]
-    paths: ['.github/workflows/sync-lagbok.yml']
+    paths:
+      - '.github/workflows/sync-lagbok.yml'
+      - 'scripts/sync_from_lagbok.py'
   schedule:
     - cron: '17 */4 * * *'
   workflow_dispatch:
