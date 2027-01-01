@@ -156,6 +156,31 @@ def merge_text(local: bytes, base: bytes, newer: bytes, path: str) -> bytes:
         return result.stdout
 
 
+CATALOG_DATE_FILES = {'data/catalog.json', 'data/index/catalog.json'}
+CATALOG_DATE_RE = re.compile(rb'("generated"\s*:\s*")([^"\r\n]+)(")')
+
+
+def merge_catalog_date(local: bytes, base: bytes, newer: bytes) -> bytes:
+    # The app displays catalog.generated as "Senaste kontroll". It is an
+    # approval field on Desktop, not something an automatic mirror may advance.
+    docs = [json.loads(blob) for blob in (local, base, newer)]
+    dates = [doc.get('generated') for doc in docs]
+    if not all(isinstance(d, str) and d for d in dates):
+        raise ValueError('Missing catalogue control date')
+    for doc in docs:
+        del doc['generated']
+    if docs[0] != docs[1]:
+        raise ValueError('Desktop catalogue differs from upstream beyond the approval date')
+    matches = list(CATALOG_DATE_RE.finditer(newer))
+    if len(matches) != 1 or matches[0].group(2).decode() != dates[2]:
+        raise ValueError('Cannot safely locate catalogue control date')
+    result = CATALOG_DATE_RE.sub(lambda m: m.group(1) + dates[0].encode() + m.group(3), newer)
+    expected = dict(docs[2], generated=dates[0])
+    if json.loads(result) != expected:
+        raise ValueError('Catalogue approval date replacement changed other data')
+    return result
+
+
 def bundle_files(blob: bytes) -> list[str]:
     text = blob.decode('utf-8')
     match = FILES_RE.search(text)
@@ -262,6 +287,11 @@ def synchronize(new_ref: str, dry_run: bool = False) -> tuple[int, int]:
         new = upstream_file(sha, path)
         local = current.read_bytes() if current.is_file() else None
         try:
+            if path in CATALOG_DATE_FILES and local is not None and old is not None and new is not None:
+                merged = merge_catalog_date(local, old, new)
+                if merged != local:
+                    planned[path] = merged
+                continue
             if local == new:
                 continue
             if local == old:

@@ -59,6 +59,15 @@ class SyncSafetyTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'conflict'):
                 sync.merge_text(desktop, base, upstream.replace(b'mobile', b'other'), 'index.html')
 
+    def test_catalogue_data_mirrors_but_approval_date_is_preserved(self):
+        base = b'{"generated":"2026-12-01","laws":[1]}'
+        desktop = b'{"generated":"2026-10-27","laws":[1]}'
+        upstream = b'{"generated":"2027-01-01","laws":[1,2]}'
+        out = sync.merge_catalog_date(desktop, base, upstream)
+        self.assertEqual(out, b'{"generated":"2026-10-27","laws":[1,2]}')
+        with self.assertRaisesRegex(ValueError, 'beyond the approval date'):
+            sync.merge_catalog_date(b'{"generated":"2026-10-27","laws":[3]}', base, upstream)
+
     def test_upstream_version_change_never_changes_desktop_version(self):
         base = b"(function(){\nconst APP_VERSION='1.6.4';\nconst x=1;\n})();\n"
         desktop = b"(function(){\nconst APP_VERSION='1.1.0';\nconst x=1;\n})();\n"
