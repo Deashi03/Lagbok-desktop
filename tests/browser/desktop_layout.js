@@ -56,6 +56,13 @@ const URL=process.env.LAGBOK_URL||'http://localhost:8765/';
   // Search: a sensible-sized search field, vertically arranged filters and full-width results area.
   await go('/catalog');
   await page.fill('#query','Skjutlagen');
+  // Skjutlagen is an exact synonym: it is deliberately a direct shortcut,
+  // not a full-text query. Test that shortcut separately from the filter rail.
+  await page.waitForSelector('[data-quick="Skjutlagen"]',{timeout:30000});
+  await page.press('#query','Enter');
+  await page.waitForFunction(()=>location.hash.startsWith('#/law/2025%3A1062'));
+  await go('/catalog');
+  await page.fill('#query','skälig misstanke');
   await page.waitForSelector('#text-results>.search-filters',{timeout:30000});
   const search=await page.evaluate(()=>{
     const rect=sel=>{const r=document.querySelector(sel).getBoundingClientRect();return {left:r.left,right:r.right,width:r.width,y:r.y};};
