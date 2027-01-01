@@ -1,6 +1,8 @@
 """Safety tests for the one-way Lagbok -> Lagbok Desktop updater."""
 
+import hashlib
 import importlib.util
+from unittest.mock import patch
 import unittest
 from pathlib import Path
 
@@ -45,6 +47,17 @@ class SyncSafetyTests(unittest.TestCase):
         upstream = b'header\nmobile version\nfooter\n'
         with self.assertRaisesRegex(ValueError, 'conflict'):
             sync.merge_text(desktop, base, upstream, 'index.html')
+
+    def test_reviewed_index_merge_requires_exact_three_blobs(self):
+        base = b"header\nshared\nfooter\n"
+        desktop = b"header\ndesktop\nfooter\n"
+        upstream = b"header\nmobile\nfooter\n"
+        digest = lambda blob: hashlib.sha256(blob).hexdigest()
+        reviewed = {'index.html': (tuple(map(digest, (desktop, base, upstream))), digest(desktop))}
+        with patch.object(sync, '_REVIEWED_MERGES', reviewed):
+            self.assertEqual(sync.merge_text(desktop, base, upstream, 'index.html'), desktop)
+            with self.assertRaisesRegex(ValueError, 'conflict'):
+                sync.merge_text(desktop, base, upstream.replace(b'mobile', b'other'), 'index.html')
 
     def test_upstream_version_change_never_changes_desktop_version(self):
         base = b"(function(){\nconst APP_VERSION='1.6.4';\nconst x=1;\n})();\n"
