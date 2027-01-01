@@ -5,6 +5,7 @@ const URL=process.env.LAGBOK_URL||'http://localhost:8765/';
 
 (async()=>{
   const browser=await chromium.launch();
+ try {
   const page=await browser.newPage({viewport:{width:1536,height:900}});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const go=async hash=>{
@@ -79,5 +80,5 @@ const URL=process.env.LAGBOK_URL||'http://localhost:8765/';
 
   assert.deepEqual(errors,[],'no unhandled browser errors');
   console.log('Desktop layout: 7 reader widths, short statute, full-width search and compact window passed');
-  await browser.close();
+  } finally { await browser.close(); }
 })().catch(e=>{console.error(e);process.exitCode=1;});

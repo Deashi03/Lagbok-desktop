@@ -5,6 +5,7 @@ const {chromium,devices}=require('playwright');
 const B=process.env.LAGBOK_URL||'http://localhost:8765/';
 (async()=>{
  const browser=await chromium.launch();
+ try {
  const page=await (await browser.newContext({...devices['iPhone 13']})).newPage();
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const wait=ms=>page.waitForTimeout(ms);
@@ -151,5 +152,5 @@ const B=process.env.LAGBOK_URL||'http://localhost:8765/';
  await page.setViewportSize({width:390,height:844});
  assert.deepEqual(errors,[]);
  console.log('Webbläsartest: katalog, kopplingar, meny, sök, penna, ångra, snabbhopp, Sparat, introduktion, favoriter, anslutande förordningar, Om Lagboken, intervall, snabbkoder, konventioner, sökpilar, lydelse vid datum, Nytt i lagen och bred layout godkända');
- await browser.close();
+ } finally { await browser.close(); }
 })().catch(e=>{console.error(e);process.exitCode=1;});
