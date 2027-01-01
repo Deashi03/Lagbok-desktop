@@ -1,0 +1,46 @@
+@title Åklagarmyndighetens föreskrifter om diarieföring
+@decided 
+@note Konsoliderad version – senast ändrad genom ÅFS 2015:8.
+@preamble
+Åklagarmyndigheten föreskriver med stöd av 3 § förordningen (2004:1266) med instruktion för Åklagarmyndigheten följande.
+
+§ 1
+Inom åklagarväsendet skall följande diarier föras:
+
+– brottmålsdiarium
+
+– tvångsmedelsdiarium
+
+– säkerhetsdiarium
+
+– allmänt diarium
+
+§ 2
+I brottmålsdiariet skall registreras brottmål och ärenden med anknytning till brottmålen.
+
+§ 3 {ÅFS 2015:8}
+I tvångsmedelsdiariet ska registreras uppgifter om kvarhållande av försändelser på befordringsföretag, hemlig avlyssning av elektronisk kommunikation, hemlig övervakning av elektronisk kommunikation, hemlig kameraövervakning och hemlig rumsavlyssning. Till uppgifter av detta slag hör frågor som gäller underrättelser till enskild med anledning av hemligt tvångsmedel.
+
+§ 4
+I säkerhetsdiariet skall registreras ärenden som rör brott mot rikets säkerhet.
+
+§ 5
+I det allmänna diariet skall de ärenden registreras som inte skall registreras i annat diarium eller register. För varje ärende skall markeras om det är av administrativ eller rättslig karaktär.
+
+§ 6 {ÅFS 2015:8}
+Registrering ska göras ärendevis och tidpunkten för när ett ärende inleds eller avslutas ska registreras. Utöver vad som följer av offentlighets- och sekretesslagen (2009:400) och offentlighets- och sekretessförordningen (2009:641) ska de uppgifter registreras som krävs för att kunna följa handläggningen av ett ärende.
+
+De kodsystem eller klassificeringar som utarbetas av Åklagarmyndigheten för registreringen ska tillämpas. I diariet ska klart framgå vem som utfört en registrering, fattat ett beslut samt datum för beslutet.
+
+§ 7
+Närmare bestämmelser om tillämpning av dessa föreskrifter finns i Åklagarmyndighetens handbok om diarieföring.
+
+@transitions ÅFS 2005:19
+Denna författning träder i kraft den 19 december 2005. Samtidigt upphör RÅFS 2000:4 att gälla.
+
+@transitions ÅFS 2007:17
+Denna författning träder i kraft den 1 januari 2008
+
+@transitions ÅFS 2015:8
+Denna författning träder i kraft den 1 november 2015
+

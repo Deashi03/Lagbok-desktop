@@ -1,22 +1,22 @@
 # Granskning av lagtexten
 
-Datum: 2026-10-27. 5018 författningar.
+Datum: 2026-12-29. 5164 författningar.
 
 ## Siffror
 
-- författningar: 5018
-- förordningar med lag: 1863
-- länkade hänvisningar %: 97.8
-- kommande upphävande: 4
-- paragraf som ännu inte trätt i kraft: 2037
-- tidigare lydelse utan datum (visas som tidigare): 85
-- träder i kraft när regeringen bestämmer: 374
-- upphävd paragraf (visas förminskad): 3582
-- utgången lydelse sparad (visas inte): 2
+- författningar: 5164
+- förordningar med lag: 1902
+- länkade hänvisningar %: 98.0
+- kommande upphävande: 19
+- paragraf som ännu inte trätt i kraft: 2381
+- tidigare lydelse utan datum (visas som tidigare): 46
+- träder i kraft när regeringen bestämmer: 379
+- upphävd paragraf (visas förminskad): 3597
+- utgången lydelse sparad (visas inte): 4
 
 ## Upplysningar (inte fel)
 
-### upphävd paragraf (visas förminskad) (3582)
+### upphävd paragraf (visas förminskad) (3597)
 - 1949:105 4:7
 - 2014:801 13:19
 - 1991:1559 3:6 a
@@ -38,15 +38,14 @@ Datum: 2026-10-27. 5018 författningar.
 - 1949:381 5:2
 - 1949:381 5:3
 
-### tidigare lydelse utan datum (visas som tidigare) (85)
+### tidigare lydelse utan datum (visas som tidigare) (46)
 - 2014:801 13:7
-- 1949:381 11:17 a
 - 1949:381 19:3
 - 1998:899 0:24 a
 - 2013:319 0:7
 - 2014:509 0:20
 - 1962:700 34:11
-- 2023:541 0:3
+- 2003:1179 0:11
 - 1974:182 0:16
 - 2010:110 27:55 a
 - 2010:110 35:4
@@ -54,16 +53,22 @@ Datum: 2026-10-27. 5018 författningar.
 - 2026:786 6:2
 - 2026:786 6:3
 - 2005:716 1:3 c
-- 2005:716 10 a:11
 - 2009:47 5:4
-- 1946:727 0:4
-- 2008:206 0:1
-- 2011:1159 0:3
+- 2024:199 0:7
+- 2000:192 4:9 a
+- 1996:1006 0:4
+- 2004:46 10:11
+- 1995:1554 4:16
 
-### paragraf som ännu inte trätt i kraft (2037)
+### paragraf som ännu inte trätt i kraft (2381)
+- 2014:801 13:11 a
+- 2014:801 13:13.11 a.1
+- 2014:801 13:25
 - 2009:1514 0:1
 - 1949:381 2:10
 - 1949:381 11:12 b
+- 2026:1703 0:1
+- 2026:1703 0:2
 - 2026:667 3:7
 - 2026:667 3:9
 - 2026:667 4:1
@@ -76,13 +81,8 @@ Datum: 2026-10-27. 5018 författningar.
 - 2026:667 4:8
 - 2026:667 5:1
 - 2026:667 5:2
-- 2026:667 5:3
-- 2026:667 5:4
-- 2026:667 5:5
-- 2026:667 5:6
-- 2026:667 5:7
 
-### träder i kraft när regeringen bestämmer (374)
+### träder i kraft när regeringen bestämmer (379)
 - 2009:1514 0:1
 - 1998:808 10:19
 - 1998:808 12:6 b
@@ -101,15 +101,32 @@ Datum: 2026-10-27. 5018 författningar.
 - 1962:700 26:4
 - 1962:700 26:4 a
 - 1962:700 26:4 b
-- 1962:700 26:5
-- 1962:700 26:6
+- 1962:700 26:4 c
+- 1962:700 26:4 d
 
-### kommande upphävande (4)
+### kommande upphävande (19)
 - 1998:603 2030-07-01
+- 2010:1390 2027-04-01
+- ÅFS 2005:9 2027-02-01
+- 2023:454 2027-01-01
+- 2021:400 2027-01-01
+- 2023:462 2027-01-01
+- 1992:18 2027-01-01
 - 1990:52 2027-01-01
+- 2020:126 2027-01-01
+- 2020:1003 2027-01-01
+- 2020:193 2027-01-01
+- 2023:233 2027-01-01
+- 2023:66 2027-01-01
+- 2015:213 2027-01-01
+- 2006:544 2027-01-01
+- 2006:637 2027-01-01
+- 2017:153 2027-01-01
 - 2016:1048 2027-01-01
 - 2010:186 2027-01-01
 
-### utgången lydelse sparad (visas inte) (2)
+### utgången lydelse sparad (visas inte) (4)
 - 2016:1283 0:3
 - 2016:1283 0:7
+- 2009:1426 0:8 a
+- 2009:1464 0:14 a

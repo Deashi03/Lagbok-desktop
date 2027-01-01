@@ -10,6 +10,15 @@ const dated=[{text:'A',expires:{date:'2027-01-01'}},{text:'B',inForce:{date:'202
 assert.equal(law.resolve({versions:dated},'2026-12-31').current.text,'A');
 assert.equal(law.resolve({versions:dated},'2027-01-01').current.text,'B');
 assert.equal(law.resolve({versions:dated},'2027-01-01').others.length,0,'upphörd lydelse döljs');
+// Riksdagen anger ofta bara när den nya lydelsen börjar gälla, inte att den gamla upphör.
+const open=[{text:'A'},{text:'B',inForce:{date:'2026-11-20'}},{text:'C',inForce:{date:'2027-07-01'}}];
+assert.equal(law.resolve({versions:open},'2026-11-19').current.text,'A');
+r=law.resolve({versions:open},'2026-11-20');
+assert.equal(r.current.text,'B','den nya lydelsen gäller från sitt ikraftträdande');
+assert.deepEqual(r.others.map(v=>v.text+':'+v.status),['A:superseded','C:upcoming']);
+assert.equal(law.resolve({versions:open},'2027-07-01').current.text,'C');
+const same=[{text:'Ny',inForce:{date:'2026-12-01'},amendedBy:'2026:1000'},{text:'Äldre',inForce:{date:'2026-12-01'},amendedBy:'2026:999'}];
+assert.equal(law.resolve({versions:same},'2026-12-26').current.text,'Ny','vid samma datum gäller den senaste ändringen');
 const future=law.resolve({versions:[{text:'Ny paragraf',inForce:{date:'2027-01-01'}}]},'2026-10-25');
 assert.equal(future.pending,true);
 assert.equal(law.describe(future.current),'Kommande lydelse · träder i kraft 1 januari 2027');

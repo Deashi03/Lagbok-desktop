@@ -27,8 +27,12 @@
   const html = (s) => String(s == null ? '' : s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const attr = html;
   const norm = (v) => String(v || '').toLocaleLowerCase('sv').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s.-]+/g,' ').trim();
-  const sfsFile = (id) => String(id).replace(/[: ]/g,'-');
-  const sourceUrl = (id) => source + sfsFile(String(id).replace(/-K$/,'')) + '.html';
+  const sfsFile = (id) => String(id).replace(/[: ]/g,'-').replace(/Å/g,'A');
+  // Myndighetsföreskrifter (PMFS, RPSFS, ÅFS) har bokstäver i beteckningen och hämtas från myndigheten, inte från riksdagen.se.
+  const isFs = (id) => /^[A-ZÅÄÖ]/.test(String(id||''));
+  const refLabel = (id) => isFs(id) ? String(id) : 'SFS ' + id;
+  const sourceUrl = (id) => {const m=isFs(id)&&state.catalog.find(d=>d.sfs===id);return m?m.url:source + sfsFile(String(id).replace(/-K$/,'')) + '.html';};
+  const sourceName = (id) => !isFs(id)?'riksdagen.se':/^ÅFS/.test(id)?'Åklagarmyndigheten':'Polismyndigheten';
   const lawById = (id) => state.catalog.find(d => d.sfs === id);
   // Konventioner som en lag inkorporerar (t.ex. Europakonventionen i lag 1994:1219) ligger i lagen som egna
   // kapitel ("K", "P1", "P4" …) indelade i artiklar i stället för paragrafer.
@@ -45,6 +49,7 @@
   // "3 kap. 8 §", "8 §", "artikel 8" eller "Protokoll nr 4 artikel 2".
   function placeLabel(id,cap,para){
     if(isArt(id,cap))return chapShort(id,cap)+(para?', artikel '+para:'');
+    if(/^r\d+$/.test(String(para||'')))return (cap&&cap!=='0'?cap+' kap. ':'')+'avsnitt '+String(para).slice(1);
     return (cap&&cap!=='0'?cap+' kap. ':'')+(para?(/^\d+(?:\.\d+)+$/.test(String(para))?'tilläggsbestämmelse '+para:para+' §'):'');
   }
   const searchText = (item) => item.versions ? item.versions.map(v=>v.text).join('\n\n') : String(item.text||'');
@@ -122,16 +127,9 @@
   function iconSearch() {return '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 5 5"/></svg>';}
   function searchBox(placeholder) {
     return '<form id="global-search" class="searchbar-wrap" role="search" autocomplete="off"><div class="searchbox">'+iconSearch()+
-      '<input id="query" name="q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-suggest" enterkeyhint="search" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" placeholder="'+html(placeholder||'Sök författning, begrepp eller lagrum')+'" value="'+attr(state.query)+'">'+
+      '<input id="query" name="q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-suggest" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="'+html(placeholder||'Sök författning, begrepp eller lagrum')+'" value="'+attr(state.query)+'">'+
       '<button type="button" class="search-clear" data-action="clear-search" aria-label="Rensa sökning">×</button></div>'+
-      '<div id="search-suggest" class="suggestions" role="listbox" hidden></div>'+
-      '<div id="quick-keypad" class="quick-keypad" role="group" aria-label="Snabbval av kapitel och paragraf" hidden>'+
-      '<div class="quick-keypad-head"><strong id="quick-keypad-status">Välj lagrum</strong><button type="button" data-action="jump-hide" aria-label="Använd vanligt tangentbord">ABC</button></div>'+
-      '<div class="quick-keypad-grid">'+
-      ['1','2','3','4','5','6','7','8','9',':','0','⌫'].map(k=>'<button type="button" data-action="'+(k===':'?'jump-colon':k==='⌫'?'jump-back':'jump-digit')+'" data-value="'+(k==='⌫'?'':k)+'">'+k+'</button>').join('')+
-      '</div><div class="quick-keypad-footer"><span>Paragraf med bokstav:</span>'+
-      ['a','b','c'].map(k=>'<button type="button" data-action="jump-letter" data-value="'+k+'">'+k+'</button>').join('')+
-      '<button type="button" class="quick-keypad-go" data-action="jump-go">Gå till →</button></div></div></form>';
+      '<div id="search-suggest" class="suggestions" role="listbox" hidden></div></form>';
   }
   function listRow(title,subtitle,go,badge) {
     return '<a class="list-row" href="' + attr(go) + '" data-link="1">' +
@@ -141,13 +139,14 @@
   // Vedertagen förkortning (SkolL, DelgF, HB), om författningen har en.
   const abbrOf=l=>(l.aliases||[]).find(a=>/^[A-ZÅÄÖ][A-Za-zÅÄÖåäö]{1,5}$/.test(a))||'';
   function lawSub(law){
+    if(law.type==='föreskrift')return (/föreskrift/i.test(law.name)?(/allmänna råd/i.test(law.name)?'Föreskrifter och allmänna råd':'Föreskrifter'):'Allmänna råd')+(law.fap?' · '+law.fap:'')+' · '+law.sfs;
     return (law.type==='förordning'?'Förordning':'Lag')+(abbrOf(law)?' · '+abbrOf(law):'')+' · SFS '+law.sfs;
   }
   function lawRow(law) {
-    return listRow(law.name, lawSub(law), urlFor(law.sfs),law.sfs);
+    return listRow(law.short||law.name, lawSub(law), urlFor(law.sfs),law.sfs);
   }
   function footer() {
-    return '<div class="footer-meta">Källa: riksdagen.se (öppna data). Lagboken är en fristående tjänst och ersätter inte kontroll av officiella författningar. Uppgifter om gällande lydelse och ikraftträdande måste alltid kontrolleras mot originalkällan.</div>';
+    return '<div class="footer-meta">Källa: riksdagen.se (öppna data); föreskrifter från Polismyndigheten och Åklagarmyndigheten. Lagboken är en fristående tjänst och ersätter inte kontroll av officiella författningar. Uppgifter om gällande lydelse och ikraftträdande måste alltid kontrolleras mot originalkällan.</div>';
   }
   function badgeMark(id) {return pref.favourites.includes(id) ? '★' : '☆';}
   function addRecent(target) {
@@ -352,27 +351,26 @@
         (x.quote?'<div class="row-sub">”'+html(x.quote.slice(0,140))+'”</div>':'')+(x.note?'<div class="row-sub note-text">'+html(x.note.slice(0,160))+'</div>':'')+
         '</div><span class="chevron">›</span></a>').join('')+'</div></div>').join('');
   }
+  function fapMatches(query){
+    const q=norm(query);
+    return state.fap.filter(f=>!q||norm([f.fap,f.name,f.sfs,(f.searchAliases||[]).join(' ')].join(' ')).includes(q));
+  }
   function fapPage(){
-    const query=norm(state.query),items=state.fap.filter(f=>!query||norm([f.id,f.name,f.code,(f.tags||[]).join(' ')].join(' ')).includes(query));
     return '<div class="page"><span class="source-label">Polismyndigheten</span><h1 class="page-title">Polisens FAP</h1>'+
-      '<p class="intro">Öppna en föreskrift i appens dokumentläsare. Originalet visas som PDF från Polismyndigheten och kräver internetanslutning.</p>'+
+      '<p class="intro">Polismyndighetens föreskrifter och allmänna råd i FAP-ordning. De öppnas som text i lagboken och går att söka i, spara och läsa utan nät.</p>'+
       '<div class="searchbox">'+iconSearch()+'<input id="fap-query" type="search" enterkeyhint="search" autocomplete="off" placeholder="Sök OC, batong, FAP 104-4…" value="'+attr(state.query)+'"></div>'+
-      '<div id="fap-results" class="card-list">'+fapResults(items)+'</div>'+footer()+'</div>';
+      '<div id="fap-results" class="card-list">'+fapResults(fapMatches(state.query))+'</div>'+footer()+'</div>';
   }
   function fapResults(items){
-    return items.length?items.map(f=>listRow(f.name, f.id+' · '+(f.code||'')+(f.pdfVersion?' · '+f.pdfVersion:''),'#/fap/'+encodeURIComponent(f.id),f.id)).join(''):
+    return items.length?items.map(f=>listRow(f.short||f.name, f.fap+' · '+f.sfs,urlFor(f.sfs),f.fap.replace(/^FAP /,''))).join(''):
       '<div class="empty">Ingen föreskrift matchade sökningen.</div>';
   }
+  // Äldre länkar (#/fap/FAP 104-04) leder till föreskriftens text.
   function fapReader(id){
-    const f=state.fap.find(x=>x.id===id);
+    const m=/^FAP\s*(\d+)\s*-\s*0*(\d+)$/i.exec(id||''),f=m&&state.fap.find(x=>x.fap==='FAP '+m[1]+'-'+m[2]);
     if(!f)return '<div class="page"><div class="empty">Föreskriften hittades inte.</div></div>';
-    return '<div class="page"><span class="source-label">'+html(f.id)+' · '+html(f.code||'')+'</span><h1 class="page-title">'+html(f.name)+'</h1>'+
-      '<p class="intro">'+html(f.pdfVersion||'Originalföreskrift')+'. PDF levereras från Polismyndigheten. Sammanställda versioner är endast avsedda som information; kontrollera alltid officiell gällande lydelse.</p>'+
-      '<a class="button primary fap-open" href="'+attr(f.pdfUrl||f.url)+'" target="_blank" rel="noopener noreferrer">Öppna original-PDF separat ↗</a>'+
-      (f.pdfUrl?'<div class="fap-viewer"><iframe class="fap-frame" title="'+attr(f.id+' — '+f.name)+'" loading="lazy" src="'+attr(f.pdfUrl)+'"></iframe></div>'+
-      '<p class="small muted">'+(DESKTOP?'Om dokumentet inte visas här, använd knappen ovan.':'Om dokumentet inte visas i din iPhone-webbläsare, använd knappen ovan.')+' PDF-innehållet ingår inte i appens fritextindex.</p>':
-      '<div class="notice">Ingen verifierad direktlänk till PDF finns för denna föreskrift.</div>')+
-      '<div class="footer-meta">Källa: <a target="_blank" rel="noopener noreferrer" href="'+attr(f.url)+'">Polismyndighetens författningssamling ↗</a></div></div>';
+    setTimeout(()=>navigate(urlFor(f.sfs),true),0);
+    return '<div class="page"><div class="loading">Öppnar föreskriften …</div></div>';
   }
   async function loadLaw(id) {
     if(state.laws.has(id)) return state.laws.get(id);
@@ -397,14 +395,20 @@
   function docIntro(meta,data){
     const n=data.chapters.reduce((total,ch)=>total+(ch.items||[]).filter(i=>i.type==='para').length,0);
     return '<div class="law-head"><span class="source-label">'+html(lawSub(meta))+'</span>'+
-      '<h1>'+html(data.title||meta.name)+'</h1><p>'+data.chapters.length+' kapitel/avsnitt · '+n+(data.chapters.some(c=>c.unit==='artikel')?' paragrafer och artiklar':' paragrafer')+' · Kontrollerad mot riksdagen.se '+html(lawModel.formatDate((data.fetchedAt||'').substring(0,10))||'okänt datum')+
-      ((data.amendedTo||data.latestAmendment)?' · Ändrad t.o.m. SFS '+html(data.amendedTo||data.latestAmendment):'')+'</p>'+
+      '<h1>'+html(data.title||meta.name)+'</h1><p>'+data.chapters.length+' kapitel/avsnitt · '+n+(data.chapters.some(c=>c.unit==='artikel')?' paragrafer och artiklar':' paragrafer')+' · '+(isFs(meta.sfs)?'Hämtad från '+sourceName(meta.sfs)+' ':'Kontrollerad mot riksdagen.se ')+html(lawModel.formatDate((data.fetchedAt||'').substring(0,10))||'okänt datum')+
+      ((data.amendedTo||data.latestAmendment)?' · Ändrad t.o.m. '+html(refLabel(data.amendedTo||data.latestAmendment)):'')+'</p>'+
       '<div class="actions"><button type="button" class="button" data-action="fav" data-key="'+attr(meta.sfs)+'">'+badgeMark(meta.sfs)+' Spara</button>'+
       '<button type="button" class="button'+(pref.watch[meta.sfs]?' active':'')+'" data-action="watch" data-key="'+attr(meta.sfs)+'">'+(pref.watch[meta.sfs]?'◉ Bevakas':'○ Bevaka ändringar')+'</button>'+
       '<a class="button" href="'+attr(sourceUrl(meta.sfs))+'" target="_blank" rel="noopener noreferrer">Officiell källa ↗</a></div>'+
       (readTarget(meta.sfs)&&readTarget(meta.sfs).label?'<a class="continue-row compact" data-link="1" href="'+attr(readTarget(meta.sfs).url)+'"><span class="continue-icon" aria-hidden="true">↻</span><div class="grow"><div class="row-title">Fortsätt där du var</div><div class="row-sub">'+html(readTarget(meta.sfs).label)+'</div></div><span class="chevron">›</span></a>':'')+
       futureNotice(data)+repealNotice(data)+preambleHtml(data)+lawRelations(meta)+
-      '<p class="small muted">Appen visar den lydelse som gäller i dag enligt källans markeringar. Kommande lydelser visas under respektive paragraf. Kontrollera alltid mot Svensk författningssamling vid rättslig användning.</p></div>';
+      '<p class="small muted">Appen visar den lydelse som gäller i dag enligt källans markeringar. Kommande lydelser visas under respektive paragraf. '+(isFs(meta.sfs)?'Texten är omvandlad från myndighetens PDF; tabeller, bilder och bilagor kan vara förenklade. Kontrollera alltid mot originalet under Officiell källa.':'Kontrollera alltid mot Svensk författningssamling vid rättslig användning.')+'</p></div>';
+  }
+  // Föreskrifter utan kapitel öppnas direkt i läsvyn: beteckning, senaste ändring och länk till myndighetens original.
+  function fsSource(meta,data){
+    if(!isFs(meta.sfs))return '';
+    const to=data.amendedTo||data.latestAmendment;
+    return '<p class="fs-source small muted">'+html(lawSub(meta))+(to?' · Ändrad t.o.m. '+html(to):'')+' · <a href="'+attr(sourceUrl(meta.sfs))+'" target="_blank" rel="noopener noreferrer">Original hos '+html(sourceName(meta.sfs))+' ↗</a></p>';
   }
   // Hela författningen träder i kraft senare (t.ex. elmarknadslagen 2027-01-01): den gäller inte i dag.
   function futureNotice(data){
@@ -413,7 +417,7 @@
   }
   function preambleHtml(data){return data&&data.preamble?'<p class="preamble">'+html(data.preamble).replace(/\n\n/g,'<br>')+'</p>':'';}
   function repealNotice(data){
-    return data&&data.repealAt?'<div class="notice repeal-notice">Författningen upphör att gälla '+html(lawModel.formatDate(data.repealAt))+' enligt riksdagen.se.</div>':'';
+    return data&&data.repealAt?'<div class="notice repeal-notice">Författningen upphör att gälla '+html(lawModel.formatDate(data.repealAt))+' enligt '+(isFs(data.sfs)?sourceName(data.sfs):'riksdagen.se')+'.</div>':'';
   }
   // Förordningar som ansluter till lagen, eller lagen som förordningen ansluter till.
   // Kopplingar på lagnivå visas som en diskret rad; listan öppnas i en meny.
@@ -449,7 +453,7 @@
     const ch={number:'0'};
     return '<details class="transitions"><summary>Övergångsbestämmelser <span>'+list.length+(list.length===1?' författning':' ändringsförfattningar')+'</span></summary>'+
       '<p class="small muted">Ikraftträdande- och övergångsbestämmelser för lagen och dess ändringar, nyast först.</p>'+
-      list.slice().reverse().map(t=>'<div class="transition"><div class="transition-sfs">'+(t.sfs?'SFS '+html(t.sfs):'Ursprunglig lydelse')+'</div>'+
+      list.slice().reverse().map(t=>'<div class="transition"><div class="transition-sfs">'+(t.sfs?html(refLabel(t.sfs)):'Ursprunglig lydelse')+'</div>'+
         '<div class="paragraph-content">'+textHtml(t.text,meta,ch)+'</div></div>').join('')+'</details>';
   }
   function chapterList(meta,data){
@@ -508,16 +512,29 @@
   function textHtml(text,meta,ch){
     // "7--9 §§" i källan visas med tankstreck: "7–9 §§".
     const paragraphs=String(text||'').replace(/(\d(?:\s?[a-z])?)\s*--\s*(\d)/g,'$1–$2').replace(/\r\n?/g,'\n').replace(/[ \t]+\n/g,'\n').split(/\n\s*\n+/).map(s=>s.trim()).filter(Boolean);
-    return paragraphs.map(p=>{
+    const one=p=>{
       const ordered=/^(\d{1,2})[.)]\s+([\s\S]*)$/.exec(p);
       if(ordered)return '<div class="legal-item"><span class="legal-item-number">'+html(ordered[1])+'.</span>'+
         '<div class="legal-item-body">'+linkify(ordered[2],meta.sfs,ch.number).replace(/\n/g,'<br>')+'</div></div>';
+      // Strecksatser och bokstavspunkter i föreskrifter ("– text", "a) text") får hängande indrag.
+      const dash=isFs(meta.sfs)&&/^(–|-|•|[a-zåäö]\))\s+([\s\S]*)$/.exec(p);
+      if(dash)return '<div class="legal-item"><span class="legal-item-number">'+html(dash[1])+'</span>'+
+        '<div class="legal-item-body">'+linkify(dash[2],meta.sfs,ch.number).replace(/\n/g,'<br>')+'</div></div>';
       return '<p>'+linkify(p,meta.sfs,ch.number).replace(/\n/g,'<br>')+'</p>';
-    }).join('');
+    };
+    if(!isFs(meta.sfs))return paragraphs.map(one).join('');
+    // I föreskrifter följs paragrafen ofta av allmänna råd; de visas i en egen ruta så att de inte läses som föreskrift.
+    let out='',advice=null;
+    for(const p of paragraphs){
+      if(/^Allmän(?:na|t) råd$/.test(p)){if(advice!=null)out+='<div class="advice">'+advice+'</div>';advice='<div class="advice-label">'+html(p)+'</div>';continue;}
+      if(advice!=null)advice+=one(p);else out+=one(p);
+    }
+    return out+(advice!=null?'<div class="advice">'+advice+'</div>':'');
   }
   // Ändringsförfattning med länkar till förarbetena (proposition och betänkande) när de är kända.
   function amended(v){
     if(!v||!v.amendedBy)return '';
+    if(isFs(v.amendedBy))return '<p class="amended">Ändrad genom '+html(v.amendedBy)+'</p>';
     const year=v.amendedBy.slice(0,4),shard=state.forarbeten.get(year);
     if(shard===undefined)loadForarbeten(year);
     const f=shard&&shard[v.amendedBy],doc=id=>'https://data.riksdagen.se/dokument/'+encodeURIComponent(id)+'.html';
@@ -531,7 +548,7 @@
   function paraHtml(meta,ch,item){
     const key=meta.sfs+'|'+ch.number+'|'+item.number;
     const anchor=' id="p-'+attr(searchCore.paraKey(item.number))+'" data-paragraph="'+attr(item.number)+'"';
-    if(item.repealed)return '<article class="paragraph reader-block repealed"'+anchor+' aria-label="'+attr(numLabel(meta.sfs,item.number,ch.number)+' upphävd')+'"><span class="paragraph-num">'+html(numLabel(meta.sfs,item.number,ch.number))+'</span>'+
+    if(item.repealed)return '<article class="paragraph reader-block repealed"'+anchor+' aria-label="'+attr(numLabel(meta.sfs,item.number,ch.number)+' upphävd')+'">'+(item.unnumbered?'':'<span class="paragraph-num">'+html(numLabel(meta.sfs,item.number,ch.number))+'</span>')+
       '<span class="repealed-text">'+html(item.text)+'</span></article>';
     const resolved=lawModel.resolve(withHistory(meta.sfs,ch.number,item),state.atDate||undefined),current=resolved.current;
     // Lydelse vid ett valt datum: markera var den skiljer sig från i dag.
@@ -553,7 +570,7 @@
     return '<article class="paragraph reader-block'+(resolved.pending?' pending-para':'')+'" data-key="'+attr(key)+'"'+anchor+' aria-label="'+attr(numLabel(meta.sfs,item.number,ch.number)+(title?' '+title:''))+'">'+
       '<header class="paragraph-header">'+
       '<button type="button" class="paragraph-heading-button" data-action="para-menu" data-key="'+attr(key)+'" aria-label="'+attr(numLabel(meta.sfs,item.number,ch.number))+' – meny">'+
-      (item.unnumbered?'<span class="paragraph-num unnumbered">Lagtext</span>':'<span class="paragraph-num'+(ch.unit==='artikel'?' article-num':'')+'">'+html(numLabel(meta.sfs,item.number,ch.number))+'</span>')+(title?'<span class="paragraph-title">'+html(title)+'</span>':'')+'</button>'+
+      (item.unnumbered?(isFs(meta.sfs)?'':'<span class="paragraph-num unnumbered">Lagtext</span>'):'<span class="paragraph-num'+(ch.unit==='artikel'?' article-num':'')+'">'+html(numLabel(meta.sfs,item.number,ch.number))+'</span>')+(title?'<span class="paragraph-title">'+html(title)+'</span>':'')+'</button>'+
       '<button type="button" class="para-menu-button" data-action="para-menu" data-key="'+attr(key)+'" aria-label="Meny för '+attr(numLabel(meta.sfs,item.number,ch.number))+': kopiera, dela, spara, samla eller anteckna">⋯</button>'+
       '</header>'+status+dateNote+'<div class="paragraph-content">'+textHtml(current.text,meta,ch)+'</div>'+amended(current)+others+
       linksRow(key,back)+noteHtml(key)+'</article>';
@@ -692,8 +709,8 @@
     set('.topbar',e=>{if(e.classList)e.classList.toggle('law-mode',inLaw);});
     if(!inLaw)return;
     const data=state.laws.get(meta.sfs),ch=data&&r.chapter!=null?data.chapters.find(c=>String(c.number)===String(r.chapter)):null;
-    const where=ch&&ch.unit==='artikel'?chapShort(meta.sfs,ch.number):ch&&ch.number!=='0'?ch.number+' kap. '+(ch.title||''):'SFS '+meta.sfs;
-    set('#top-title',e=>{e.innerHTML='<span class="tt-name">'+html(meta.name)+'</span><span class="tt-sub">'+html((abbrOf(meta)?abbrOf(meta)+' · ':'')+where)+'</span>';});
+    const where=ch&&ch.unit==='artikel'?chapShort(meta.sfs,ch.number):ch&&ch.number!=='0'?ch.number+' kap. '+(ch.title||''):refLabel(meta.sfs);
+    set('#top-title',e=>{e.innerHTML='<span class="tt-name">'+html(meta.short||meta.name)+'</span><span class="tt-sub">'+html((abbrOf(meta)?abbrOf(meta)+' · ':'')+where)+'</span>';});
   }
   // Sökning i hela lagboken inifrån en lag: samma träffar som på startsidan, i en lista under sökraden.
   function runAll(q){
@@ -775,7 +792,7 @@
     return '<main class="law-reader reading-mode-'+html(pref.readingMode)+'">'+
       (state.atDate?'<div class="date-banner" role="status">◷ Visar lydelsen '+html(lawModel.formatDate(state.atDate))+' <button type="button" class="link-button" data-action="date-clear">Visa dagens</button> <button type="button" class="link-button" data-action="date-change">Byt datum</button></div>':'')+
       '<header class="reader-heading">'+(ch.division?'<div class="chapter-number division-label">'+html(ch.division)+'</div>':'')+'<h1>'+html(ch.title||(ch.number==='0'?meta.name:'Kapitel '+ch.number))+
-        favStar(ch.number!=='0'?meta.sfs+'|'+ch.number:meta.sfs,ch.number!=='0'?'kapitlet':meta.type==='förordning'?'förordningen':'lagen')+'</h1>'+(hasRealChapters(data)?'':futureNotice(data)+repealNotice(data)+preambleHtml(data)+lawRelations(meta))+'</header>'+
+        favStar(ch.number!=='0'?meta.sfs+'|'+ch.number:meta.sfs,ch.number!=='0'?'kapitlet':meta.type==='förordning'?'förordningen':meta.type==='föreskrift'?'föreskriften':'lagen')+'</h1>'+(hasRealChapters(data)?'':fsSource(meta,data)+futureNotice(data)+repealNotice(data)+preambleHtml(data)+lawRelations(meta))+'</header>'+
       '<div class="statute-body">'+content+'</div>'+
       '<footer class="reader-end"><span class="small muted">Slut på '+html(ch.number==='0'?meta.name:short).replace(/\.$/,'')+'.</span>'+
       (next?'<a class="reader-next" data-link="1" href="'+attr(urlFor(meta.sfs,next.number))+'"><span class="small muted">Nästa kapitel</span>'+
@@ -841,15 +858,15 @@
     if(!meta||!data)return;
     const number=data.chapters.reduce((acc,c)=>acc+(c.items||[]).filter(x=>x.type==='para').length,0);
     showSheet('<div class="sheet-title">Källa och version <button class="icon-button" data-action="close" aria-label="Stäng">×</button></div>'+
-      '<p>'+html(meta.name)+' (SFS '+html(meta.sfs)+')</p>'+
+      '<p>'+html(meta.name)+' ('+html(refLabel(meta.sfs))+')</p>'+
       '<p class="small muted">'+number+' importerade paragrafer. Hämtad: '+html((data.fetchedAt||'okänt').slice(0,10))+'.</p>'+
       '<div class="notice">Den importerade texten kan innehålla olika lydelser och övergångsregler. Kontrollera alltid tillämplig version mot den officiella källan.</div>'+
-      '<a class="button primary" href="'+attr(sourceUrl(meta.sfs))+'" rel="noopener noreferrer" target="_blank">Öppna på riksdagen.se ↗</a>');
+      '<a class="button primary" href="'+attr(sourceUrl(meta.sfs))+'" rel="noopener noreferrer" target="_blank">'+(isFs(meta.sfs)?'Öppna originalet hos '+sourceName(meta.sfs):'Öppna på riksdagen.se')+' ↗</a>');
   }
   // Hur stor del av svensk lag som finns i appen (räknas vid varje import mot förteckningen på riksdagen.se).
   function coverageHtml(){
     const c=state.coverage;if(!c||!c.laws)return '';
-    const lagar=state.catalog.filter(l=>l.type==='lag').length,regs=state.catalog.filter(l=>l.type==='förordning').length,all=state.catalog.length;
+    const lagar=state.catalog.filter(l=>l.type==='lag').length,regs=state.catalog.filter(l=>l.type==='förordning').length,all=state.catalog.filter(l=>l.type!=='föreskrift').length;
     const pct=(a,b)=>(Math.min(100,a*100/b)).toLocaleString('sv-SE',{maximumFractionDigits:1})+' %';
     return '<div class="section-title">Innehåll</div><div class="coverage">'+
       '<div class="coverage-row"><span>Gällande lagar</span><b>'+lagar+' av '+c.laws+'</b><em>'+pct(lagar,c.laws)+'</em></div>'+
@@ -882,7 +899,7 @@
       '<div class="actions offline-areas">'+state.sections.map(a=>'<button type="button" class="button" data-action="offline" data-area="'+attr(a.id)+'">'+html(a.name)+'</button>').join('')+'</div>'+
       '<p class="small muted" id="offline-status">Kontrollerar sparade lagar …</p>'+
       '<div class="section-title">Om appen</div><div class="card-list">'+listRow('Om '+APP_NAME,'Källa, ansvar och kontakt','#/about')+
-      listRow('Polisens FAP','Polismyndighetens författningssamling, separat register','#/fap')+'</div>'+
+      listRow('Polisens FAP','Polismyndighetens föreskrifter och allmänna råd i FAP-ordning','#/fap')+'</div>'+
       '<div class="section-title">Introduktion</div><p class="small muted">Genomgången av appens funktioner som visades första gången.</p>'+
       '<div class="actions"><button type="button" class="button" data-action="tutorial">Visa introduktionen igen</button></div>'+
       '<div class="section-title">Säkerhetskopia</div>'+backupNotice()+
@@ -995,21 +1012,21 @@
       'Texten kan ligga efter eller innehålla fel. Kontrollera alltid mot <b>Svensk författningssamling</b> innan du använder den rättsligt.</div>'+
       '<div class="section-title">Var texten kommer ifrån</div><p class="small">Lagtexten hämtas från riksdagen.se via deras öppna data och kontrolleras automatiskt den 1 varje månad.'+
       (checked?' Senaste kontroll: '+html(checked)+'.':'')+' Varje lag visas i den lydelse riksdagen.se anger ("Ändrad t.o.m. SFS …"), och vid varje import jämförs texten ord för ord med riksdagen.se så att inget faller bort.</p>'+
+      '<p class="small">Polismyndighetens föreskrifter och allmänna råd (PMFS, RPSFS och FAP) och Åklagarmyndighetens (ÅFS) är omvandlade till text från myndigheternas egna PDF-filer'+(state.fsChecked?', senast hämtade '+html(lawModel.formatDate(state.fsChecked)):'')+'. De uppdateras inte automatiskt. Tabeller, bilder och bilagor kan vara förenklade; originalet nås under Officiell källa i varje föreskrift.</p>'+
       '<div class="section-title">Rubriker och kopplingar</div><p class="small muted">En del rubriker, förkortningar och kopplingar mellan lagar och förordningar är tillagda för att göra det lättare att hitta. De är inte en del av lagtexten.</p>'+
       '<div class="section-title">Det du sparar</div><p class="small muted">Favoriter, understrykningar och anteckningar sparas bara '+(DESKTOP?'på den här datorn':'i din telefon')+'. Appen har inga konton och ingen spårning.</p>'+
       '<div class="section-title">Kontakt</div><p class="small">Hittar du ett fel eller har en idé? Skriv till <a href="mailto:'+CONTACT+'">'+CONTACT+'</a>, eller välj <b>Rapportera fel i texten</b> i menyn vid en paragraf.</p>'+
       '<p class="small muted">'+APP_NAME+' '+html(APP_VERSION)+' · Jonathan</p></div>';
   }
-  function findDirect(q){return searchCore.parseQuick(q,state.catalog,state.fap);}
+  function findDirect(q){return searchCore.parseQuick(q,state.catalog);}
   function quickUrl(d){
-    return d.type==='fap'?'#/fap/'+encodeURIComponent(d.fap.id):urlFor(d.meta.sfs,d.chapter,d.para);
+    return urlFor(d.meta.sfs,d.chapter,d.para);
   }
   function quickLabel(d){
-    return d.type==='fap'?d.fap.id:d.chapter==null?d.meta.name:d.meta.name+' · '+placeLabel(d.meta.sfs,d.chapter,d.para);
+    return d.chapter==null?d.meta.name:d.meta.name+' · '+placeLabel(d.meta.sfs,d.chapter,d.para);
   }
   async function goQuick(q){
     const direct=findDirect(q);if(!direct)return false;
-    if(direct.type==='fap'){state.query='';navigate(quickUrl(direct));return true;}
     try{
       const doc=await loadLaw(direct.meta.sfs);
       const found=searchCore.resolvedQuick(direct,doc);
@@ -1019,17 +1036,15 @@
   }
   function searchLawMatches(query){
     const n=norm(query);
-    if(n.length<3)return searchCore.rankSuggestions(query,state.catalog,[],[],[]).filter(x=>x.type==='law').map(x=>x.law);
+    if(n.length<3)return searchCore.rankSuggestions(query,state.catalog,[],[]).filter(x=>x.type==='law').map(x=>x.law);
     return state.catalog.filter(l=>norm([l.name,l.sfs,(l.aliases||[]).join(' '),(l.searchAliases||[]).join(' ')].join(' ')).includes(n)).sort((a,b)=>Number(norm(b.name).startsWith(n))-Number(norm(a.name).startsWith(n)));
   }
   function searchPage(){return catalogPage();}
   function resultsHtml(query){
     const direct=findDirect(query),laws=searchLawMatches(query);
-    const faps=state.fap.filter(f=>norm([f.name,f.id,f.code,(f.tags||[]).join(' ')].join(' ')).includes(norm(query)));
     const intro=direct?'<div class="section-title">Direkt till</div><div class="card-list"><a class="list-row" href="'+attr(quickUrl(direct))+'" data-quick="'+attr(query)+'"><div class="grow"><div class="row-title">'+html(quickLabel(direct))+'</div><div class="row-sub">Tryck här eller använd Enter för snabbkod</div></div><span class="chevron">›</span></a></div>':'';
     const lhtml=laws.length?'<div class="section-title">Författningar</div><div class="card-list">'+laws.map(lawRow).join('')+'</div>':'';
-    const fhtml=faps.length?'<div class="section-title">Polisens FAP</div><div class="card-list">'+fapResults(faps.slice(0,5))+'</div>':'';
-    return intro+lhtml+fhtml+'<div class="section-title">Träffar i lagtext</div><div id="text-results" class="search-results"><div class="loading">Söker i lagtexten …</div></div>';
+    return intro+lhtml+'<div class="section-title">Träffar i lagtext</div><div id="text-results" class="search-results"><div class="loading">Söker i lagtexten …</div></div>';
   }
   function suggestionsHtml(query){
     const topics=[
@@ -1061,12 +1076,11 @@
       {term:'Bodelning',code:'ÄktB 9:1'}
     ];
     const recent=pref.recents.filter(x=>lawById(x.split('|')[0])).slice(0,5).map(x=>({title:favTitle(x),url:favRoute(x)}));
-    const matches=searchCore.rankSuggestions(query,state.catalog,state.fap,topics,recent);
+    const matches=searchCore.rankSuggestions(query,state.catalog,topics,recent);
     return matches.map(item=>{
       let target='', icon='§',extra='';
       if(item.type==='law'){target=urlFor(item.law.sfs);icon='▤';extra='data-link="1"';}
       if(item.type==='quick'){target=quickUrl(item.quick);icon='↗';extra='data-quick="'+attr(query)+'"';}
-      if(item.type==='fap'){target='#/fap/'+encodeURIComponent(item.fap.id);icon='▤';extra='data-link="1"';}
       if(item.type==='topic'){const quick=findDirect(item.code);if(!quick)return '';target=quickUrl(quick);icon='§';extra='data-quick="'+attr(item.code)+'"';}
       if(item.type==='recent'){target=item.url;icon='◷';extra='data-link="1"';}
       return '<a class="suggestion" role="option" href="'+attr(target)+'" '+extra+'><span class="suggestion-icon">'+icon+'</span>'+
@@ -1120,43 +1134,11 @@
     }).catch(()=>{}));
   }
 
-  // Snabbnumerisk inmatning används bara på mobila pekskärmar, aldrig i Lagbok Desktop.
-  function jumpPadMeta(query){
-    if(window.LAGBOK_DESKTOP||!window.matchMedia||!window.matchMedia('(pointer: coarse) and (max-width: 860px)').matches)return null;
-    const m=/^([^\d:]+?)(?:\s+(\d{0,3}(?::\d{0,3}\s*[a-z]?)?))?$/i.exec(String(query||'').trim());
-    if(!m)return null;
-    const prefix=m[1].trim(),direct=searchCore.parseQuick(prefix,state.catalog,[]);
-    if(!direct||direct.type!=='law'||direct.chapter!=null)return null;
-    if(![...(direct.meta.aliases||[]),...(direct.meta.searchAliases||[])].some(a=>a.length<=16&&!/\s/.test(a)&&norm(a)===norm(prefix)))return null;
-    return {law:direct.meta,tail:m[2]||'',prefix};
-  }
-  function updateJumpPad(query){
-    const pad=$('#quick-keypad');if(!pad)return;
-    const info=jumpPadMeta(query);pad.hidden=!info;
-    if(!info)return;
-    const typed=info.tail,colon=typed.includes(':');
-    const title=$('#quick-keypad-status');
-    if(title)title.textContent=info.prefix+' · '+(info.law.chaptered?(colon?'Paragraf':'Kapitel'):'Paragraf')+(typed?' '+typed:'');
-    const colonButton=pad.querySelector('[data-action="jump-colon"]');
-    if(colonButton)colonButton.disabled=!info.law.chaptered||!typed||colon;
-    pad.querySelectorAll('[data-action="jump-letter"]').forEach(b=>b.disabled=!(colon||!info.law.chaptered)||!/\d$/.test(typed));
-  }
-  function jumpKey(action,value){
-    const field=$('#query');if(!field)return;
-    const info=jumpPadMeta(field.value);if(!info)return;
-    let next=field.value.trim();
-    if(action==='jump-digit'&&/^\d$/.test(value))next+=(info.tail?'':' ')+value;
-    if(action==='jump-colon'&&info.law.chaptered&&/^\d{1,3}$/.test(info.tail))next+=':';
-    if(action==='jump-letter'&&(info.tail.includes(':')||!info.law.chaptered)&&/\d$/.test(info.tail))next+=value;
-    if(action==='jump-back'&&info.tail)next=next.slice(0,-1).trimEnd();
-    field.value=next;onSearch(next);
-  }
   function onSearch(val){
     state.query=val;
-    updateJumpPad(val);
     const r=route();
     if(r.page==='fap'){
-      const box=$('#fap-results');if(box)box.innerHTML=fapResults(state.fap.filter(f=>norm([f.name,f.id,f.code,(f.tags||[]).join(' ')].join(' ')).includes(norm(val))));
+      const box=$('#fap-results');if(box)box.innerHTML=fapResults(fapMatches(val));
       return;
     }
     const target=$('#search-results'),directory=$('#catalog-directory');if(!target)return;
@@ -1214,7 +1196,7 @@
     hideHighlightBar();
     const meta=lawById(r.sfs);
     syncLawTools(r,meta);
-    $('#top-title').textContent = r.page==='law'?(meta?meta.name:'Lagbok'):({home:'Lagbok',catalog:'Lagbok',search:'Lagbok',saved:'Sparat',fap:r.sfs?'FAP':'Polisens FAP',settings:'Inställningar',about:'Om',collection:'Samling',upcoming:'Kommande ändringar',register:'Register',nytt:'Nytt i lagen'}[r.page]||'Lagbok');
+    $('#top-title').textContent = r.page==='law'?(meta?(meta.short||meta.name):'Lagbok'):({home:'Lagbok',catalog:'Lagbok',search:'Lagbok',saved:'Sparat',fap:r.sfs?'FAP':'Polisens FAP',settings:'Inställningar',about:'Om',collection:'Samling',upcoming:'Kommande ändringar',register:'Register',nytt:'Nytt i lagen'}[r.page]||'Lagbok');
     if(r.page!=='law'){state.returnStack=[];}
     if(state.find&&(r.page!=='law'||r.sfs!==state.find.sfs))state.find=null;
     else while(state.returnStack.length&&state.returnStack[state.returnStack.length-1].hash===location.hash)state.returnStack.pop();
@@ -1237,7 +1219,7 @@
         catch(e) {
           markup='<div class="page"><h1 class="page-title">'+html(meta?meta.name:'Lagtext')+'</h1>'+
             '<div class="notice">Fullständig lagtext är ännu inte tillgänglig i appens datakatalog. Inga ofullständiga utdrag visas som om de vore kompletta.</div>'+
-            '<a class="button primary" href="'+attr(sourceUrl(r.sfs))+'" target="_blank" rel="noopener noreferrer">Läs aktuell text på riksdagen.se ↗</a>'+
+            '<a class="button primary" href="'+attr(sourceUrl(r.sfs))+'" target="_blank" rel="noopener noreferrer">Läs aktuell text '+(isFs(r.sfs)?'hos '+sourceName(r.sfs):'på riksdagen.se')+' ↗</a>'+
             '<p class="small muted">Importprocessen publicerar författningarna som separata versionshanterade filer.</p></div>';
         }
         break;
@@ -1375,7 +1357,7 @@
     try{const doc=await loadLaw(id),ch=doc.chapters.find(c=>c.number===cap),item=ch&&ch.items.find(i=>i.type==='para'&&searchCore.paraKey(i.number)===searchCore.paraKey(num));
       if(item)text=lawModel.resolve(item).current.text;}catch(_){}
     const subject='Lagboken: fel i '+shortRef(id,cap,num);
-    const body='Vad är fel?\n\n\n\n---\nLagrum: '+shortRef(id,cap,num)+' ('+(meta?meta.name:id)+', SFS '+id+')\nLänk: '+location.origin+location.pathname+urlFor(id,cap,num)+
+    const body='Vad är fel?\n\n\n\n---\nLagrum: '+shortRef(id,cap,num)+' ('+(meta?meta.name:id)+', '+refLabel(id)+')\nLänk: '+location.origin+location.pathname+urlFor(id,cap,num)+
       '\nKälla: '+sourceUrl(id)+'\nVersion: '+APP_VERSION+'\n\nTexten i appen:\n'+text.slice(0,1200);
     location.href='mailto:'+CONTACT+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
     closeSheet();
@@ -1383,6 +1365,7 @@
   function shortRef(sfs,chapter,para){
     const meta=lawById(sfs),name=meta?((meta.aliases||[]).find(a=>/^[A-ZÅÄÖ][A-Za-zÅÄÖåäö]{1,5}$/.test(a))||meta.name):sfs;
     if(isArt(sfs,chapter))return name+' '+(chapter==='K'?'':chapShort(sfs,chapter)+' ')+(para?'art. '+para:'');
+    if(isFs(sfs))return (meta&&meta.fap||sfs)+' '+placeLabel(sfs,chapter,para);
     return name+' '+(chapter&&chapter!=='0'?chapter+(para?':'+para:' kap.'):(para?para+' §':''));
   }
   // Hänvisningar öppnas direkt. En knapp tar läsaren tillbaka till stället där länken fanns.
@@ -1443,8 +1426,8 @@
       const ch=doc.chapters.find(x=>x.number===cap);
       const p=ch && ch.items.find(x=>x.type==='para'&&x.number===num);
       if(!p)throw Error('Saknas');
-      const text=isArt(id,cap)?placeLabel(id,cap,num)+' · '+lawById(id).name+' (SFS '+id+')\n\n'+lawModel.resolve(p).current.text:
-        (cap==='0'?'':cap+' kap. ')+num+' § '+lawById(id).name+' (SFS '+id+')\n\n'+lawModel.resolve(p).current.text;
+      const text=isArt(id,cap)?placeLabel(id,cap,num)+' · '+lawById(id).name+' ('+refLabel(id)+')\n\n'+lawModel.resolve(p).current.text:
+        (cap==='0'?'':cap+' kap. ')+num+' § '+lawById(id).name+' ('+refLabel(id)+')\n\n'+lawModel.resolve(p).current.text;
       if(navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(text);
       else {const input=document.createElement('textarea');input.value=text;document.body.appendChild(input);input.select();document.execCommand('copy');input.remove();}
       toast('Lagrum kopierat');
@@ -1485,7 +1468,7 @@
     for(const key of c.items){
       const [sfs,cap,num]=key.split('|'),meta=lawById(sfs);
       try{const {item}=findPara(await loadLaw(sfs),cap,num);if(!item)continue;
-        parts.push(shortRef(sfs,cap,num)+' '+(meta?meta.name:'')+' (SFS '+sfs+')',lawModel.resolve(item).current.text);
+        parts.push(shortRef(sfs,cap,num)+' '+(meta?meta.name:'')+' ('+refLabel(sfs)+')',lawModel.resolve(item).current.text);
         if(pref.notes[key])parts.push('Anteckning: '+pref.notes[key]);parts.push('');}catch(_){}
     }
     const text=parts.join('\n')+'\nKälla: Sveriges riksdag. Kontrollera gällande lydelse.';
@@ -1626,7 +1609,7 @@
       const first=c.changed[0]||c.added[0];
       return '<a class="list-row" data-link="1" href="'+attr(first?urlFor(c.sfs,first[0],searchCore.paraKey(first[1])):urlFor(c.sfs))+'">'+
         (favLaws.has(c.sfs)?'<span class="pill">★</span>':'')+'<div class="grow"><div class="row-title">'+html(meta.name)+'</div><div class="row-sub">'+html(parts)+
-        (c.amendedBy?' · SFS '+html(c.amendedBy):'')+'</div></div><span class="chevron">›</span></a>';
+        (c.amendedBy?' · '+html(refLabel(c.amendedBy)):'')+'</div></div><span class="chevron">›</span></a>';
     };
     const mine=list.filter(c=>favLaws.has(c.sfs)),rest=list.filter(c=>!favLaws.has(c.sfs));
     const byDate=new Map();for(const c of rest.slice(0,300)){if(!byDate.has(c.date))byDate.set(c.date,[]);byDate.get(c.date).push(c);}
@@ -1961,7 +1944,7 @@
       const k=e.target.dataset.noteKey,v=e.target.value;clearTimeout(saveNote.t);saveNote.t=setTimeout(()=>saveNote(k,v,true),400);return;
     }
     if(e.target.id==='marks-query'){state.marksQuery=e.target.value;const box=$('#marks-list');if(box)box.innerHTML=marksHtml();return;}
-    if(e.target.id==='query'){onSearch(e.target.value);if(jumpPadMeta(e.target.value))e.target.blur();return;}
+    if(e.target.id==='query'){onSearch(e.target.value);return;}
     if(e.target.id==='fap-query')onSearch(e.target.value);
   });
   view.addEventListener('submit',async e=>{
@@ -2040,9 +2023,6 @@
     if(!btn)return;
     const a=btn.dataset.action,k=btn.dataset.key;
     if(a==='clear-search'){const field=$('#query');if(field){field.value='';onSearch('');field.focus();}return;}
-    if(a==='jump-digit'||a==='jump-colon'||a==='jump-letter'||a==='jump-back'){jumpKey(a,btn.dataset.value||'');return;}
-    if(a==='jump-go'){const f=$('#query');if(f)goQuick(f.value.trim()).then(done=>{if(!done)toast('Ange ett giltigt kapitel eller lagrum.');});return;}
-    if(a==='jump-hide'){const pad=$('#quick-keypad'),f=$('#query');if(pad)pad.hidden=true;if(f)f.focus();return;}
     if(a==='para-menu'){paraMenu(k);return;}
     if(a==='source-info'){sourceInfo();return;}
     if(a==='read-mode'){changeReaderMode(btn.dataset.mode);return;}
@@ -2185,7 +2165,7 @@
     // Redaktionella smeknamn ligger separat från det genererade lagdataindexet.
     const synonyms=await fetchJson('data/law-aliases.json').catch(()=>({}));
     for(const law of data.laws||[])if(Array.isArray(synonyms[law.sfs]))law.searchAliases=synonyms[law.sfs];
-    state.catalog=(data.laws||[]).filter(l=>l.available!==false);state.fap=data.fap||[];state.version=data.version||'';state.sections=data.sections||[];state.coverage=data.coverage||null;window.LAGBOK_GENERATED=data.generated;
+    state.catalog=(data.laws||[]).filter(l=>l.available!==false);state.fap=state.catalog.filter(l=>l.fap);state.fsChecked=data.foreskrifterCheckedAt||'';state.version=data.version||'';state.sections=data.sections||[];state.coverage=data.coverage||null;window.LAGBOK_GENERATED=data.generated;
     linksReady=false;
   }
   // Sökfältet i katalogen stannar under toppfältet när man scrollar; skugga när det ligger över listan.

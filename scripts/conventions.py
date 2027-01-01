@@ -145,6 +145,7 @@ def run():
     laws=[l for l in catalog["laws"] if l["type"]!="konvention"]
     made=0;arts=0
     for law in laws:
+        if law["type"]=="föreskrift":continue
         f=LAWS/(law["sfs"].replace(":","-").replace(" ","-")+".json")
         if not f.exists():continue
         d=json.loads(f.read_text(encoding="utf-8"))

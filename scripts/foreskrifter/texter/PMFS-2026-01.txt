@@ -1,0 +1,43 @@
+@title Polismyndighetens föreskrifter om rapportering och lämnande av uppgifter enligt lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism
+@decided beslutade den 23 januari 2026.
+@preamble
+Polismyndigheten föreskriver med stöd av 19 § första stycket 3 och 4 förordningen (2009:92) om åtgärder mot penningtvätt och finansiering av terrorism följande.
+
+# Tillämpningsområde   <<B10.5>>
+
+§ 1
+Dessa föreskrifter gäller för en verksamhetsutövare och ett clearingbolag som har rapporteringsskyldighet enligt 4 kap. 3 eller 3 a §§ lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism och en fysisk eller juridisk person som har uppgiftsskyldighet enligt 4 kap. 6 § samma lag.
+
+# Definitioner   <<B10.5>>
+
+§ 2
+Termer som används i dessa föreskrifter har samma innebörd som i lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism.
+
+# Rapporteringsskyldighet   <<B10.5>>
+
+§ 3
+Uppgifter som en verksamhetsutövare eller ett clearingbolag enligt 4 kap. 3 eller 3 a §§ lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism utan dröjsmål är skyldig att rapportera till Polismyndigheten ska rapporteras genom Polismyndighetens webbportal fipogoaml.polisen.se.
+
+# Uppgiftsskyldighet   <<B10.5>>
+
+§ 4
+Uppgifter som en fysisk eller juridisk person, enligt 4 kap. 6 § lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism, utan dröjsmål är skyldig att lämna till Polismyndigheten ska lämnas genom Polismyndighetens webbportal fipogoaml.polisen.se.
+
+# Registrering   <<B10.5>>
+
+§ 5
+Uppgiftslämnare ska registrera sig i Polismyndighetens webbportal fipogoaml.polisen.se för att rapportera eller lämna uppgifter där.
+
+Registrering ska göras enligt de anvisningar som finns på webbportalen fipogoaml.polisen.se.
+
+# Rapportering och lämnande av uppgifter   <<B10.5>>
+
+§ 6
+Uppgiftslämnare ska rapportera eller lämna uppgifter antingen genom att skicka in en XML-fil eller rapportera eller lämna uppgifter manuellt i webbportalen.
+
+@transitions 
+1. Dessa föreskrifter träder i kraft den 16 februari 2026.
+
+2. Genom föreskrifterna upphävs Polismyndighetens föreskrifter (PMFS 2020:3) om rapportering och lämnande av uppgifter enligt lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism, FAP 499-1.
+
+@signature På Polismyndighetens vägnar / PETRA LUNDH / Anna Wigren / (Nationella operativa avdelningen)

@@ -8,7 +8,7 @@ const key=s=>String(s).replace(/\s+/g,'').toLowerCase();
 const cache=new Map();
 function exists(ref){
  const [sfs,ch,para]=ref.split('|');
- const file=path.join(__dirname,'..','data','laws',sfs.replace(/[: ]/g,'-')+'.json');
+ const file=path.join(__dirname,'..','data','laws',sfs.replace(/[: ]/g,'-').replace(/Å/g,'A')+'.json');
  if(!fs.existsSync(file))return null;
  if(!cache.has(sfs))cache.set(sfs,JSON.parse(fs.readFileSync(file,'utf8')));
  const c=cache.get(sfs).chapters.find(x=>x.number===ch);

@@ -1,0 +1,33 @@
+@title Polismyndighetens föreskrifter om hur kreditinstitut ska lämna uppgifter till brottsutredande myndigheter enligt rörelselagstiftningen
+@decided beslutade den 24 februari 2023.
+@preamble
+Polismyndigheten föreskriver följande med stöd av 5 kap. 4 § förordningen (2004:329) om bank- och finansieringsrörelse.
+
+# Tillämpningsområde   <<B10.5>>
+
+§ 1
+Dessa föreskrifter ska tillämpas när uppgifter lämnas enligt 1 kap. 11 § lagen (2004:297) om bank- och finansieringsrörelse.
+
+# Hur uppgifter ska lämnas   <<B10.5>>
+
+§ 2
+Uppgifter ska lämnas enligt kravställd meddelandestruktur och i det XML-format (extensible markup language) som följer av den internationella standarden ISO 20022 UNIFI (Universal financial industry message scheme).
+
+Uppgifter får dock lämnas manuellt i de fall där den brottsutredande myndigheten bedömt att det är lämpligt.
+
+# Hur uppgifter ska överföras   <<B10.5>>
+
+§ 3
+Uppgifter ska överföras med det kryptografiska kommunikationsproto - koll som Polismyndigheten anvisar.
+
+# Undantag   <<B10.5>>
+
+§ 4
+Polismyndigheten får besluta om undantag från dessa föreskrifter om det finns särskilda skäl.
+
+@transitions 
+1. Dessa föreskrifter träder i kraft den 1 april 2023.
+
+2. Föreskrifterna behöver inte tillämpas förrän den 1 januari 2024.
+
+@signature På Polismyndighetens vägnar / ANDERS THORNBERG / Max Roos / (Nationella operativa avdelningen)

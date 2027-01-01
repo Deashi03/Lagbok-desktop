@@ -7,14 +7,15 @@
   'use strict';
   const norm=v=>String(v||'').toLocaleLowerCase('sv').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s.-]+/g,' ').trim();
   const paraKey=v=>String(v||'').toLocaleLowerCase('sv').replace(/\s+/g,'');
-  function parseQuick(input,laws,faps){
+  function parseQuick(input,laws){
     const q=String(input||'').trim();
     if(!q)return null;
     const fap=/^fap\s*(\d{2,4})\s*[-–]?\s*(\d{1,2})$/i.exec(q);
     if(fap){
-      const id='FAP '+fap[1]+'-'+fap[2].padStart(2,'0');
-      const doc=(faps||[]).find(f=>f.id===id);
-      return doc?{type:'fap',fap:doc}:null;
+      // "FAP 104-4" och "FAP 104-04" öppnar föreskriften med det FAP-numret.
+      const same=l=>{const m=/^FAP 0*(\d+)-0*(\d+)$/.exec(l.fap||'');return !!m&&Number(m[1])===Number(fap[1])&&Number(m[2])===Number(fap[2]);};
+      const doc=(laws||[]).find(same);
+      return doc?{type:'law',meta:doc,chapter:null,para:null}:null;
     }
     // Bara förkortningen, lagens namn eller SFS-numret ("PL", "brottsbalken", "1984:387") öppnar författningens början.
     const whole=norm(q),abbr=a=>/^[A-ZÅÄÖ][A-Za-zÅÄÖåäö]{0,7}$/.test(a)&&/[A-ZÅÄÖ].*[A-ZÅÄÖa-zåäö]|^[A-ZÅÄÖ]{2,}$/.test(a);
@@ -57,7 +58,6 @@
   }
   function resolvedQuick(direct,doc){
     if(!direct)return null;
-    if(direct.type==='fap')return direct;
     if(!doc||!Array.isArray(doc.chapters))return null;
     if(direct.chapter==null)return direct;
     const ch=doc.chapters.find(c=>String(c.number)===String(direct.chapter));
@@ -67,16 +67,15 @@
     return para?{...direct,para:paraKey(para.number)}:null;
   }
   // Exakta namn och inledningar rankas högre än substring och ämnesord.
-  function rankSuggestions(input,laws,faps,topics,recents){
+  function rankSuggestions(input,laws,topics,recents){
     const q=norm(input);if(!q)return [];
     const out=[],seen=new Set();
     const add=(score,type,key,title,subtitle,extra)=>{
       if(seen.has(key))return;
       seen.add(key);out.push({score,order:out.length,type,key,title,subtitle,...(extra||{})});
     };
-    const quick=parseQuick(input,laws,faps);
-    if(quick)add(1000,quick.type==='fap'?'fap':'quick','quick',quick.type==='fap'?quick.fap.name:quick.meta.name,
-      'Direkt till '+input.trim(),{quick});
+    const quick=parseQuick(input,laws);
+    if(quick)add(1000,'quick','quick',quick.meta.short||quick.meta.name,'Direkt till '+input.trim(),{quick});
     for(const l of laws||[]){
       const name=norm(l.name), aliases=[...(l.aliases||[]),...(l.searchAliases||[])].map(norm);
       let score=0;
@@ -89,14 +88,11 @@
       else if(q.length>=3&&aliases.some(a=>a.includes(q)))score=200;
       // Vid ofullständig träff hamnar förordningar och kungörelser efter lagarna.
       if(score&&score<950&&l.type&&l.type!=='lag')score-=60;
-      if(score)add(score,'law','law:'+l.sfs,l.name,(l.aliases||[])[0]+' · SFS '+l.sfs,{law:l});
-    }
-    if(q.length>=2){
-      for(const f of faps||[]){
-        const terms=[f.id,f.name,f.code,...(f.tags||[])].map(norm);
-        let score=terms[0]===q?930:terms.some(t=>t.startsWith(q))?530:q.length>=3&&terms.some(t=>t.includes(q))?180:0;
-        if(score)add(score,'fap','fap:'+f.id,f.name,f.id+' · '+f.code,{fap:f});
-      }
+      // Föreskrifter (PMFS, ÅFS) träffas också på ämnet ("OC-spray") och visas med sitt FAP-nummer.
+      const topic=l.short?norm(l.short):'';
+      if(topic&&score<810&&topic.startsWith(q))score=780;
+      else if(topic&&score<500&&q.length>=2&&topic.split(/\s+/).some(w=>w.startsWith(q)))score=440;
+      if(score)add(score,'law','law:'+l.sfs,l.short||l.name,/^\d/.test(l.sfs)?(l.aliases||[])[0]+' · SFS '+l.sfs:(l.fap?l.fap+' · ':'')+l.sfs,{law:l});
     }
     // Juridiska ämnesord aktiveras efter minst tre tecken för att undvika R -> husrannsakan.
     if(q.length>=3){

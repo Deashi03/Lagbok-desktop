@@ -1,0 +1,57 @@
+@title Polismyndighetens föreskrifter om beslut om förverkande i vissa fall
+@decided beslutade den 1 november 2024.
+@preamble
+Polismyndigheten föreskriver följande med stöd av 37 och 38 §§ förordningen (2024:902) om förfarandet vid förverkande av egendom och åläggande av företagsbot.
+
+# Innehåll och tillämpningsområde   <<B10.5>>
+
+§ 1
+Dessa föreskrifter gäller för Polismyndigheten och innehåller bestämmelser om rätten att besluta om förverkande enligt 3 kap. 4 § lagen (2024:782) om förfarandet vid förverkande av egendom och åläggande av företagsbot och om dokumentation av sådana beslut.
+
+# Beslut om förverkande   <<B10.5>>
+
+§ 2
+Ett beslut om förverkande enligt 3 kap. 4 § lagen (2024:782) om förfarandet vid förverkande av egendom och åläggande av företagsbot får fattas
+
+1. i anslutning till den plats där egendomen tagits i beslag (omedelbart förverkande), eller
+
+2. efter viss utredning, t.ex. i ägarfrågan (förverkande i efterhand).
+
+Vem som får fatta beslut enligt första stycket framgår av Polismyndighetens arbetsordning.
+
+§ 3
+Om det redan inför beslutet om förverkande framgår att ägaren eller innehavaren motsätter sig att egendomen förverkas, ska Polismyndigheten överlämna ärendet till åklagare.
+
+# Dokumentation och delgivning   <<B10.5>>
+
+§ 4
+Ett beslut om förverkande enligt 3 kap. 4 § lagen (2024:782) om förfarandet vid förverkande av egendom och åläggande av företagsbot ska, utöver det som framgår av 38 § förordningen om förfarandet vid förverkande av egendom och åläggande av företagsbot, innehålla uppgift om
+
+1. det är ett omedelbart förverkande eller ett förverkande i efterhand,
+
+2. var och när beslaget verkställdes, och
+
+3. förverkandet har skett i samband med att rapporteftergift har lämnats.
+
+Ett beslut om förverkande i efterhand ska också innehålla uppgift om egendomens föremålsbeteckning i beslagsliggaren.
+
+§ 5
+Ett beslut om förverkande enligt 3 kap. 4 § lagen (2024:782) om förfarandet vid förverkande av egendom och åläggande av företagsbot ska enligt 5 § i samma kapitel meddelas skriftligen och delges den som beslutet riktas mot. I 6 kap. 3 § i lagen finns särskilda bestämmelser om delgivning.
+
+§ 6
+Ett beslut om omedelbart förverkande ska dokumenteras på blankettsetet Beslut om förverkande enligt 3 kap. 4 § lagen (2024:782) om förfarandet vid förverkande av egendom och åläggande av företagsbot (PM103.6.B) och om det är möjligt delges på plats genom att ett exemplar av beslutet lämnas över till den som beslutet riktas mot (vanlig delgivning). Om det inte är möjligt ska beslutet delges i efterhand.
+
+§ 7
+Ett beslut om förverkande i efterhand ska dokumenteras på formuläret Beslut om förverkande enligt 3 kap. 4 § lagen (2024:782) om förfarandet vid förverkande av egendom och åläggande av företagsbot (PM103.6) och delges. Ett beslut om förverkande i efterhand ska också registreras i beslagsliggaren.
+
+# Undantag   <<B10.5>>
+
+§ 8
+Polismyndigheten får besluta om undantag från dessa föreskrifter om det finns särskilda skäl.
+
+@transitions 
+1. Dessa föreskrifter träder i kraft den 8 november 2024.
+
+2. Genom föreskrifterna upphävs Polismyndighetens föreskrifter (PMFS 2017:6, FAP 103-1) om förverkande när frågan inte rör någon som är tilltalad för brott.
+
+@signature På Polismyndighetens vägnar / PETRA LUNDH / Torbjörn Rosén / (Nationella operativa avdelningen)

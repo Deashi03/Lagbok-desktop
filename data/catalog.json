@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated": "2026-10-27T01:21:40+00:00",
+  "generated": "2026-12-26T17:46:54+00:00",
   "source": "Sveriges riksdag, Riksdagens öppna data",
   "laws": [
     {
@@ -2406,7 +2406,7 @@
       "aliases": [
         "KsL"
       ],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om förbud mot könsstympning av kvinnor och oskuldsingrepp på kvinnor",
       "section": "balkar",
       "parent": "1962:700"
@@ -2506,7 +2506,7 @@
       "name": "Förordningen om viss underrättelseskyldighet för Kriminalvården",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om viss underrättelseskyldighet för kriminalvården",
       "section": "balkar",
       "anchor": "2025:1053"
@@ -4966,7 +4966,7 @@
       "name": "Förordningen om undantag från vissa bestämmelser om sjukpenning med anledning av sjukdomen covid-19",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om undantag från vissa bestämmelser om sjukpenning med anledning av sjukdomen covid-19",
       "section": "balkar",
       "anchor": "2010:110"
@@ -5040,6 +5040,87 @@
       "check": "lag om införande av socialförsäkringsbalken",
       "section": "balkar",
       "parent": "2010:110"
+    },
+    {
+      "sfs": "2025:278",
+      "name": "Förordningen om tillämpning av den nordiska konventionen om social trygghet",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om tillämpning av den nordiska konventionen om social trygghet",
+      "section": "balkar",
+      "articleChapter": "K",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1871",
+      "name": "Förordningen om balanstal för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om balanstal för år 2027",
+      "section": "balkar",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1870",
+      "name": "Förordningen om inkomstbasbelopp för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om inkomstbasbelopp för år 2027",
+      "section": "balkar",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1872",
+      "name": "Förordningen om inkomstindex för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om inkomstindex för år 2027",
+      "section": "balkar",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1922",
+      "name": "Förordningen om ränta vid betalningsskyldighet för underhållsstöd för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta vid betalningsskyldighet för underhållsstöd för år 2027",
+      "section": "balkar",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1865",
+      "name": "Förordningen om urbant avloppsvatten",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om urbant avloppsvatten",
+      "section": "balkar",
+      "anchor": "1998:808"
+    },
+    {
+      "sfs": "2013:391",
+      "name": "Förordningen om Domarnämndens förordnande av särskilda ledamöter i allmän domstol och i allmän förvaltningsdomstol",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om domarnämndens förordnande av särskilda ledamöter i allmän domstol och i allmän förvaltningsdomstol",
+      "section": "balkar",
+      "anchor": "2016:188"
+    },
+    {
+      "sfs": "2014:19",
+      "name": "Förordningen om formulär vid distansavtal och avtal utanför affärslokaler",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om formulär vid distansavtal och avtal utanför affärslokaler",
+      "section": "balkar",
+      "anchor": "2005:59"
     },
     {
       "sfs": "2014:322",
@@ -5560,7 +5641,7 @@
       "name": "Lagen om förverkande av alkohol m.m.",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om förverkande av alkohol m m",
       "section": "process"
     },
@@ -6073,6 +6154,24 @@
       "parent": "1942:740"
     },
     {
+      "sfs": "2026:2191",
+      "name": "Lagen med kompletterande bestämmelser till EU:s förordning om överföring av straffrättsliga förfaranden",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag med kompletterande bestämmelser till eu s förordning om överföring av straffrättsliga förfaranden",
+      "section": "process"
+    },
+    {
+      "sfs": "2026:2163",
+      "name": "Lagen om domstolar och domare",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag om domstolar och domare",
+      "section": "process"
+    },
+    {
       "sfs": "1979:197",
       "name": "Bötesverkställighetsförordningen",
       "type": "förordning",
@@ -6131,6 +6230,16 @@
       "check": "förordning med kompletterande bestämmelser till eu s förordning om ömsesidigt erkännande av beslut om frysning och beslut om förverkande",
       "section": "process",
       "anchor": "2020:968"
+    },
+    {
+      "sfs": "2026:2202",
+      "name": "Förordningen med kompletterande bestämmelser till EU:s förordning om överföring av straffrättsliga förfaranden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": true,
+      "check": "förordning med kompletterande bestämmelser till eu s förordning om överföring av straffrättsliga förfaranden",
+      "section": "process",
+      "anchor": "2026:2191"
     },
     {
       "sfs": "1979:163",
@@ -6235,15 +6344,6 @@
       "check": "förordning om den tekniska lösningen för åtkomst till det decentraliserade it-systemet i enlighet med eu s förordning om europeiska utlämnandeorder och europeiska bevarandeorder för elektroniska bevis",
       "section": "process",
       "anchor": "2026:966"
-    },
-    {
-      "sfs": "2013:391",
-      "name": "Förordningen om Domarnämndens förordnande av särskilda ledamöter i allmän domstol och i allmän förvaltningsdomstol",
-      "type": "förordning",
-      "aliases": [],
-      "chaptered": true,
-      "check": "förordning om domarnämndens förordnande av särskilda ledamöter i allmän domstol och i allmän förvaltningsdomstol",
-      "section": "process"
     },
     {
       "sfs": "2017:1028",
@@ -6796,6 +6896,15 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om rättsväsendets digitalisering",
+      "section": "process"
+    },
+    {
+      "sfs": "2014:1085",
+      "name": "Förordningen om rättsväsendets informationshantering",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om rättsväsendets informationshantering",
       "section": "process"
     },
     {
@@ -7798,7 +7907,7 @@
       "name": "Förordningen med bemyndigande för kommuner och länsstyrelser att meddela lokala föreskrifter enligt ordningslagen",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning med bemyndigande för kommuner och länsstyrelser att meddela lokala föreskrifter enligt ordningslagen",
       "section": "polis",
       "anchor": "1993:1617"
@@ -8598,6 +8707,1684 @@
       "check": "tullbefogenhetsförordning",
       "section": "polis",
       "anchor": "2024:710"
+    },
+    {
+      "sfs": "RPSFS 2000:57",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om omhändertagande av berusade personer",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om omhändertagande av berusade personer",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2000:57",
+        "FAP 023-1",
+        "FAP 023-01"
+      ],
+      "fap": "FAP 023-1",
+      "short": "Omhändertagande av berusade personer",
+      "url": "https://polisen.se/4f2da6c24c40f45137bc30fbf264097a/siteassets/forfattningssamling/fap-nummer/fap023-01-rpsfs2000-57/"
+    },
+    {
+      "sfs": "PMFS 2015:7",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om polisarrester",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter och allmänna råd om polisarrester",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2015:7",
+        "PMFS 2015:07",
+        "FAP 102-1",
+        "FAP 102-01"
+      ],
+      "fap": "FAP 102-1",
+      "short": "Polisarrester",
+      "url": "https://polisen.se/8aa56c5ea9910290850b9bbf96dda2e9/siteassets/forfattningssamling/fap-nummer/fap102-01-sammanstalld/"
+    },
+    {
+      "sfs": "PMFS 2023:7",
+      "name": "Polismyndighetens föreskrifter om förfarande vid avveckling av egendom som tagits i beslag, förverkats eller tagits i förvar",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om förfarande vid avveckling av egendom som tagits i beslag, förverkats eller tagits i förvar",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2023:7",
+        "PMFS 2023:07",
+        "FAP 102-2",
+        "FAP 102-02"
+      ],
+      "fap": "FAP 102-2",
+      "short": "Förfarande vid avveckling av egendom som tagits i beslag, förverkats eller tagits i förvar",
+      "url": "https://polisen.se/207c3d34dfebd825b3e8b9f4e82d54d1/siteassets/forfattningssamling/fap-nummer/fap102-02-sammanstalld/"
+    },
+    {
+      "sfs": "PMFS 2024:11",
+      "name": "Polismyndighetens föreskrifter om beslut om förverkande i vissa fall",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om beslut om förverkande i vissa fall",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2024:11",
+        "FAP 103-1",
+        "FAP 103-01"
+      ],
+      "fap": "FAP 103-1",
+      "short": "Beslut om förverkande i vissa fall",
+      "url": "https://polisen.se/5da5a8e0c53b07d9158eef3cd1a5f5fa/siteassets/forfattningssamling/fap-nummer/fap103-01-pmfs2024-11/"
+    },
+    {
+      "sfs": "PMFS 2016:10",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om vilka hjälpmedel som får användas för att stoppa fordon enligt 10 § 5 polislagen (1984:387)",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om vilka hjälpmedel som får användas för att stoppa fordon enligt 10 § 5 polislagen (1984:387)",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2016:10",
+        "FAP 104-1",
+        "FAP 104-01"
+      ],
+      "fap": "FAP 104-1",
+      "short": "Vilka hjälpmedel som får användas för att stoppa fordon enligt 10 § 5 polislagen (1984:387)",
+      "url": "https://polisen.se/0adb9b17f281a48c9ad91c587affc72d/siteassets/forfattningssamling/fap-nummer/fap104-01-sammanstalld/"
+    },
+    {
+      "sfs": "PMFS 2016:6",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om OC-spray (pepparspray)",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om oc-spray (pepparspray)",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2016:6",
+        "PMFS 2016:06",
+        "FAP 104-4",
+        "FAP 104-04"
+      ],
+      "fap": "FAP 104-4",
+      "short": "OC-spray (pepparspray)",
+      "url": "https://polisen.se/cbd117566a2bb00756459427ac0a347a/siteassets/forfattningssamling/fap-nummer/fap104-04-sammanstalld/"
+    },
+    {
+      "sfs": "PMFS 2026:10",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om hantering av statliga myndigheters skjutvapen",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om hantering av statliga myndigheters skjutvapen",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:10",
+        "FAP 104-5",
+        "FAP 104-05"
+      ],
+      "fap": "FAP 104-5",
+      "short": "Hantering av statliga myndigheters skjutvapen",
+      "url": "https://polisen.se/a493dd1df2c7c1e9cefb30a29216c0fe/siteassets/forfattningssamling/fap-nummer/fap104-05-pmfs2026-10/"
+    },
+    {
+      "sfs": "PMFS 2019:4",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om distraktionsgranat",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om distraktionsgranat",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2019:4",
+        "PMFS 2019:04",
+        "FAP 104-6",
+        "FAP 104-06"
+      ],
+      "fap": "FAP 104-6",
+      "short": "Distraktionsgranat",
+      "url": "https://polisen.se/da1b056ec284bffc4e3625088e684b38/siteassets/forfattningssamling/fap-nummer/fap104-06-sammanstalld/"
+    },
+    {
+      "sfs": "PMFS 2021:4",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om elchockvapen",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om elchockvapen",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2021:4",
+        "PMFS 2021:04",
+        "FAP 104-7",
+        "FAP 104-07"
+      ],
+      "fap": "FAP 104-7",
+      "short": "Elchockvapen",
+      "url": "https://polisen.se/c908c8b576d1206abd6e942631b7d0ec/siteassets/forfattningssamling/fap-nummer/fap104-07-sammanstalld/"
+    },
+    {
+      "sfs": "PMFS 2019:5",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om expanderbar batong",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om expanderbar batong",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2019:5",
+        "PMFS 2019:05",
+        "FAP 104-9",
+        "FAP 104-09"
+      ],
+      "fap": "FAP 104-9",
+      "short": "Expanderbar batong",
+      "url": "https://polisen.se/36bd1843ce0c8f0fc0ab9c1f51777c25/siteassets/forfattningssamling/fap-nummer/fap104-09-pmfs2019-05/"
+    },
+    {
+      "sfs": "PMFS 2025:3",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om gummiprojektiler",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om gummiprojektiler",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2025:3",
+        "PMFS 2025:03",
+        "FAP 104-11"
+      ],
+      "fap": "FAP 104-11",
+      "short": "Gummiprojektiler",
+      "url": "https://polisen.se/859334de05039b995544ac52be466fc9/siteassets/forfattningssamling/fap-nummer/fap104-11-pmfs2025-03/"
+    },
+    {
+      "sfs": "RPSFS 2000:22",
+      "name": "Rikspolisstyrelsens allmänna råd om förmansprövning på distans m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens allmänna råd om förmansprövning på distans m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2000:22",
+        "FAP 255-1",
+        "FAP 255-01"
+      ],
+      "fap": "FAP 255-1",
+      "short": "Förmansprövning på distans m.m.",
+      "url": "https://polisen.se/b32891188a6a1cbb560f263191a2aa68/siteassets/forfattningssamling/fap-nummer/fap255-01-rpsfs2000-22/"
+    },
+    {
+      "sfs": "PMFS 2020:9",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om ordningsbot",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om ordningsbot",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2020:9",
+        "PMFS 2020:09",
+        "FAP 261-1",
+        "FAP 261-01"
+      ],
+      "fap": "FAP 261-1",
+      "short": "Ordningsbot",
+      "url": "https://polisen.se/857e3733dc008e475b2dda20f704b4a6/siteassets/forfattningssamling/fap-nummer/fap261-01-pmfs2020-09/"
+    },
+    {
+      "sfs": "PMFS 2025:11",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om information om förenklad delgivning och tillgänglighetsdelgivning",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om information om förenklad delgivning och tillgänglighetsdelgivning",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2025:11",
+        "FAP 261-2",
+        "FAP 261-02"
+      ],
+      "fap": "FAP 261-2",
+      "short": "Information om förenklad delgivning och tillgänglighetsdelgivning",
+      "url": "https://polisen.se/fe956e6af1340c2a22db38343f09ae95/siteassets/forfattningssamling/fap-nummer/fap261-02-pmfs2025-11/"
+    },
+    {
+      "sfs": "PMFS 2026:5",
+      "name": "Polismyndighetens föreskrifter om gränsövergångsställen",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om gränsövergångsställen",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:5",
+        "PMFS 2026:05",
+        "FAP 272-2",
+        "FAP 272-02"
+      ],
+      "fap": "FAP 272-2",
+      "short": "Gränsövergångsställen",
+      "url": "https://polisen.se/1529fa72765664e469dbac86d2c466df/siteassets/forfattningssamling/fap-nummer/fap272-02pmfs-2026-05.pdf"
+    },
+    {
+      "sfs": "PMFS 2015:6",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om registreringskort för hotellgäster m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om registreringskort för hotellgäster m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2015:6",
+        "PMFS 2015:06",
+        "FAP 279-1",
+        "FAP 279-01"
+      ],
+      "fap": "FAP 279-1",
+      "short": "Registreringskort för hotellgäster m.m.",
+      "url": "https://polisen.se/12f3bb4dd11c0341e3f95f52dae48159/siteassets/forfattningssamling/fap-nummer/fap279-01-pmfs2015-06/"
+    },
+    {
+      "sfs": "PMFS 2026:25",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om Polismyndighetens tillsyn över transporter av farligt gods",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om polismyndighetens tillsyn över transporter av farligt gods",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:25",
+        "FAP 303-1",
+        "FAP 303-01"
+      ],
+      "fap": "FAP 303-1",
+      "short": "Polismyndighetens tillsyn över transporter av farligt gods",
+      "url": "https://polisen.se/1dcdbc9714398d3ff5cf70275d798955/siteassets/forfattningssamling/fap-nummer/fap303-01-pmfs2026-25.pdf"
+    },
+    {
+      "sfs": "PMFS 2023:1",
+      "name": "Polismyndighetens föreskrifter om fordonsmonterad radarhastighetsmätare",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om fordonsmonterad radarhastighetsmätare",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2023:1",
+        "PMFS 2023:01",
+        "FAP 331-1",
+        "FAP 331-01"
+      ],
+      "fap": "FAP 331-1",
+      "short": "Fordonsmonterad radarhastighetsmätare",
+      "url": "https://polisen.se/fd0b8630fb25c92bed0e5106d6e47027/siteassets/forfattningssamling/fap-nummer/fap331-01-pmfs2023-01/"
+    },
+    {
+      "sfs": "RPSFS 2003:6",
+      "name": "Rikspolisstyrelsens föreskrifter om hastighetsövervakning på land med laserhastighetsmätare",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter om hastighetsövervakning på land med laserhastighetsmätare",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2003:6",
+        "RPSFS 2003:06",
+        "FAP 331-2",
+        "FAP 331-02"
+      ],
+      "fap": "FAP 331-2",
+      "short": "Hastighetsövervakning på land med laserhastighetsmätare",
+      "url": "https://polisen.se/7e01bfdd8005bf44b57032ab7e585c92/siteassets/forfattningssamling/fap-nummer/fap331-02-rpsfs2003-06/"
+    },
+    {
+      "sfs": "RPSFS 2012:4",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om genomsnittshastighetsmätning",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om genomsnittshastighetsmätning",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2012:4",
+        "RPSFS 2012:04",
+        "FAP 331-7",
+        "FAP 331-07"
+      ],
+      "fap": "FAP 331-7",
+      "short": "Genomsnittshastighetsmätning",
+      "url": "https://polisen.se/37bc7a008e65292df9e7ad2b302e671a/siteassets/forfattningssamling/fap-nummer/fap331-07-rpsfs2012-04/"
+    },
+    {
+      "sfs": "RPSFS 2012:22",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om videoupptagning i polisfordon vid trafikövervakning m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om videoupptagning i polisfordon vid trafikövervakning m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2012:22",
+        "FAP 331-8",
+        "FAP 331-08"
+      ],
+      "fap": "FAP 331-8",
+      "short": "Videoupptagning i polisfordon vid trafikövervakning m.m.",
+      "url": "https://polisen.se/084d8ec577875d1bfbddfdfffd5e2565/siteassets/forfattningssamling/fap-nummer/fap331-08-rpsfs2012-22/"
+    },
+    {
+      "sfs": "RPSFS 2012:30",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om polismyndigheternas befattning med automatisk trafiksäkerhetskontroll (ATK)",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om polismyndigheternas befattning med automatisk trafiksäkerhetskontroll (atk)",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2012:30",
+        "FAP 331-9",
+        "FAP 331-09"
+      ],
+      "fap": "FAP 331-9",
+      "short": "Polismyndigheternas befattning med automatisk trafiksäkerhetskontroll (ATK)",
+      "url": "https://polisen.se/1bd3d2221dd444397b0b37eaed657c1e/siteassets/forfattningssamling/fap-nummer/fap331-09-rpsfs2012-30/"
+    },
+    {
+      "sfs": "RPSFS 2012:19",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om alkoholutandningsprov med sållningsinstrument och bevisinstrument m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om alkoholutandningsprov med sållningsinstrument och bevisinstrument m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2012:19",
+        "FAP 333-2",
+        "FAP 333-02"
+      ],
+      "fap": "FAP 333-2",
+      "short": "Alkoholutandningsprov med sållningsinstrument och bevisinstrument m.m.",
+      "url": "https://polisen.se/4752239a12a02d9fda05d351becfe2b1/siteassets/forfattningssamling/fap-nummer/fap333-02-rpsfs2012-19/"
+    },
+    {
+      "sfs": "RPSFS 1999:4",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om ögonundersökning vid misstanke om vissa brott i trafiken",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om ögonundersökning vid misstanke om vissa brott i trafiken",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 1999:4",
+        "RPSFS 1999:04",
+        "FAP 333-3",
+        "FAP 333-03"
+      ],
+      "fap": "FAP 333-3",
+      "short": "Ögonundersökning vid misstanke om vissa brott i trafiken",
+      "url": "https://polisen.se/836100b2a15da630853812a3a9739fba/siteassets/forfattningssamling/fap-nummer/fap333-03-rpsfs1999-04/"
+    },
+    {
+      "sfs": "RPSFS 2011:5",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om vägning av fordon med portabla fordonsvågar",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om vägning av fordon med portabla fordonsvågar",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2011:5",
+        "RPSFS 2011:05",
+        "FAP 335-1",
+        "FAP 335-01"
+      ],
+      "fap": "FAP 335-1",
+      "short": "Vägning av fordon med portabla fordonsvågar",
+      "url": "https://polisen.se/d71450b23b9cf9557447382c2bf88dd8/siteassets/forfattningssamling/fap-nummer/fap335-01-rpsfs2011-05/"
+    },
+    {
+      "sfs": "RPSFS 2003:7",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om hastighetsövervakning till sjöss med laserhastighetsmätare",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om hastighetsövervakning till sjöss med laserhastighetsmätare",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2003:7",
+        "RPSFS 2003:07",
+        "FAP 361-1",
+        "FAP 361-01"
+      ],
+      "fap": "FAP 361-1",
+      "short": "Hastighetsövervakning till sjöss med laserhastighetsmätare",
+      "url": "https://polisen.se/9030aee2e17d0650a59c6539caf41124/siteassets/forfattningssamling/fap-nummer/fap361-01-rpsfs2003-07/"
+    },
+    {
+      "sfs": "PMFS 2025:5",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om preventivt vistelseförbud med villkor om elektronisk övervakning",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om preventivt vistelseförbud med villkor om elektronisk övervakning",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2025:5",
+        "PMFS 2025:05",
+        "FAP 434-1",
+        "FAP 434-01"
+      ],
+      "fap": "FAP 434-1",
+      "short": "Preventivt vistelseförbud med villkor om elektronisk övervakning",
+      "url": "https://polisen.se/597506c6859b9c8bc58df45c18278a83/siteassets/forfattningssamling/fap-nummer/fap434-01-pmfs2025-05/"
+    },
+    {
+      "sfs": "PMFS 2025:4",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om kontaktförbud med villkor om elektronisk övervakning",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om kontaktförbud med villkor om elektronisk övervakning",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2025:4",
+        "PMFS 2025:04",
+        "FAP 438-1",
+        "FAP 438-01"
+      ],
+      "fap": "FAP 438-1",
+      "short": "Kontaktförbud med villkor om elektronisk övervakning",
+      "url": "https://polisen.se/50f511b901d0e830e456c72ca859d59b/siteassets/forfattningssamling/fap-nummer/fap438-01-pmfs2025-04/"
+    },
+    {
+      "sfs": "PMFS 2023:5",
+      "name": "Polismyndighetens föreskrifter om hur kreditinstitut ska lämna uppgifter till brottsutredande myndigheter enligt rörelselagstiftningen",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om hur kreditinstitut ska lämna uppgifter till brottsutredande myndigheter enligt rörelselagstiftningen",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2023:5",
+        "PMFS 2023:05",
+        "FAP 459-1",
+        "FAP 459-01"
+      ],
+      "fap": "FAP 459-1",
+      "short": "Hur kreditinstitut ska lämna uppgifter till brottsutredande myndigheter enligt rörelselagstiftningen",
+      "url": "https://polisen.se/c944203900b7c130d36a43c33714a417/siteassets/forfattningssamling/fap-nummer/fap459-01-pmfs2023-05/"
+    },
+    {
+      "sfs": "PMFS 2025:8",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om upptagning av biometriska underlag och signalement",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om upptagning av biometriska underlag och signalement",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2025:8",
+        "PMFS 2025:08",
+        "FAP 473-1",
+        "FAP 473-01"
+      ],
+      "fap": "FAP 473-1",
+      "short": "Upptagning av biometriska underlag och signalement",
+      "url": "https://polisen.se/3b729d5ef32fac1f58aa69bfcb641ff7/siteassets/forfattningssamling/fap-nummer/fap473-01-pmfs2025-08/"
+    },
+    {
+      "sfs": "PMFS 2016:31",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om särskilt personsäkerhetsarbete",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om särskilt personsäkerhetsarbete",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2016:31",
+        "FAP 480-1",
+        "FAP 480-01"
+      ],
+      "fap": "FAP 480-1",
+      "short": "Särskilt personsäkerhetsarbete",
+      "url": "https://polisen.se/f5bf5fd09843f09ceadc58f1df83b1d4/siteassets/forfattningssamling/fap-nummer/fap480-01-pmfs2016-31/"
+    },
+    {
+      "sfs": "PMFS 2022:8",
+      "name": "Polismyndighetens föreskrifter om volontärverksamhet",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om volontärverksamhet",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2022:8",
+        "PMFS 2022:08",
+        "FAP 488-1",
+        "FAP 488-01"
+      ],
+      "fap": "FAP 488-1",
+      "short": "Volontärverksamhet",
+      "url": "https://polisen.se/d7c2d0a826b0bb8addb1dd0d9e8bd058/siteassets/forfattningssamling/fap-nummer/fap488-01-pmfs2022-08/"
+    },
+    {
+      "sfs": "PMFS 2026:1",
+      "name": "Polismyndighetens föreskrifter om rapportering och lämnande av uppgifter enligt lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om rapportering och lämnande av uppgifter enligt lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:1",
+        "PMFS 2026:01",
+        "FAP 499-1",
+        "FAP 499-01"
+      ],
+      "fap": "FAP 499-1",
+      "short": "Rapportering och lämnande av uppgifter enligt lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism",
+      "url": "https://polisen.se/61cfca2a84d4b3c150d31f388eb2c2ae/siteassets/forfattningssamling/fap-nummer/pmfs-01-2026-tillg.pdf"
+    },
+    {
+      "sfs": "RPSFS 2009:9",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om motorsport på bana",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om motorsport på bana",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2009:9",
+        "RPSFS 2009:09",
+        "FAP 512-1",
+        "FAP 512-01"
+      ],
+      "fap": "FAP 512-1",
+      "short": "Motorsport på bana",
+      "url": "https://polisen.se/fc9fa4bc7e04e276ad5871214f4bd7b8/siteassets/forfattningssamling/fap-nummer/fap512-01-rpsfs2009-09/"
+    },
+    {
+      "sfs": "RPSFS 2009:22",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om motorsport i terräng",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om motorsport i terräng",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2009:22",
+        "FAP 512-2",
+        "FAP 512-02"
+      ],
+      "fap": "FAP 512-2",
+      "short": "Motorsport i terräng",
+      "url": "https://polisen.se/22c5e5b28676cb64329ce4a289262e81/siteassets/forfattningssamling/fap-nummer/fap512-02-rpsfs2009-22/"
+    },
+    {
+      "sfs": "PMFS 2026:14",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om besiktning av tivolianordningar",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om besiktning av tivolianordningar",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:14",
+        "FAP 513-1",
+        "FAP 513-01"
+      ],
+      "fap": "FAP 513-1",
+      "short": "Besiktning av tivolianordningar",
+      "url": "https://polisen.se/d285b6e128d8c8f2e5ed4c16586855fe/siteassets/forfattningssamling/fap-nummer/fap513-01-pmfs2026-14.pdf"
+    },
+    {
+      "sfs": "RPSFS 2012:6",
+      "name": "Rikspolisstyrelsens allmänna råd om sprängning",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens allmänna råd om sprängning",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2012:6",
+        "RPSFS 2012:06",
+        "FAP 523-1",
+        "FAP 523-01"
+      ],
+      "fap": "FAP 523-1",
+      "short": "Sprängning",
+      "url": "https://polisen.se/c6b71918fffcfea8e2b291055af988c6/siteassets/forfattningssamling/fap-nummer/fap523-01-rpsfs2012-06/"
+    },
+    {
+      "sfs": "PMFS 2025:9",
+      "name": "Polismyndighetens föreskrifter om utförande och besiktning av skjutbana",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om utförande och besiktning av skjutbana",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2025:9",
+        "PMFS 2025:09",
+        "FAP 525-1",
+        "FAP 525-01"
+      ],
+      "fap": "FAP 525-1",
+      "short": "Utförande och besiktning av skjutbana",
+      "url": "https://polisen.se/3bb447b91484abe0f7005b5054f3da34/siteassets/forfattningssamling/fap-nummer/fap525-01-pmfs2025-09/"
+    },
+    {
+      "sfs": "PMFS 2026:27",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om pass",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter och allmänna råd om pass",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:27",
+        "FAP 530-1",
+        "FAP 530-01"
+      ],
+      "fap": "FAP 530-1",
+      "short": "Pass",
+      "url": "https://polisen.se/ebb47509b1b45301bd346202efa0d70b/siteassets/forfattningssamling/fap-nummer/pmfs-2026-27.pdf"
+    },
+    {
+      "sfs": "PMFS 2026:28",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om identitetskort och statlig e-legitimation",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter och allmänna råd om identitetskort och statlig e-legitimation",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:28",
+        "FAP 530-2",
+        "FAP 530-02"
+      ],
+      "fap": "FAP 530-2",
+      "short": "Identitetskort och statlig e-legitimation",
+      "url": "https://polisen.se/0d29c21fcee18b054243d282a14bdae7/siteassets/forfattningssamling/fap-nummer/pmfs-2026-28.pdf"
+    },
+    {
+      "sfs": "PMFS 2025:7",
+      "name": "Polismyndighetens föreskrifter om tekniska specifikationer för märkning av skjutvapen och vapendelar",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om tekniska specifikationer för märkning av skjutvapen och vapendelar",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2025:7",
+        "PMFS 2025:07",
+        "FAP 550-1",
+        "FAP 550-01"
+      ],
+      "fap": "FAP 550-1",
+      "short": "Tekniska specifikationer för märkning av skjutvapen och vapendelar",
+      "url": "https://polisen.se/4577a32a05fbdd65ccafbbf210e5b6fd/siteassets/forfattningssamling/fap-nummer/fap550-01-pmfs2025-07/"
+    },
+    {
+      "sfs": "RPSFS 2009:13",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om vapenlagstiftningen",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om vapenlagstiftningen",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2009:13",
+        "FAP 551-3",
+        "FAP 551-03"
+      ],
+      "fap": "FAP 551-3",
+      "short": "Vapenlagstiftningen",
+      "url": "https://polisen.se/d20f5f314b60e8d1167326efce574e50/siteassets/forfattningssamling/fap-nummer/fap551-03-sammanstalld/"
+    },
+    {
+      "sfs": "PMFS 2023:19",
+      "name": "Polismyndighetens föreskrifter om inköps-, försäljnings- och förmedlingsförteckningar samt anmälan om transaktioner med skjutvapen",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om inköps-, försäljnings- och förmedlingsförteckningar samt anmälan om transaktioner med skjutvapen",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2023:19",
+        "FAP 552-1",
+        "FAP 552-01"
+      ],
+      "fap": "FAP 552-1",
+      "short": "Inköps-, försäljnings- och förmedlingsförteckningar samt anmälan om transaktioner med skjutvapen",
+      "url": "https://polisen.se/5a5081ded82e21c20c4f5645e2af918e/siteassets/forfattningssamling/fap-nummer/fap552-01-pmfs2023-19/"
+    },
+    {
+      "sfs": "RPSFS 2000:59",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om europeiskt skjutvapenpass m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om europeiskt skjutvapenpass m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2000:59",
+        "FAP 553-1",
+        "FAP 553-01"
+      ],
+      "fap": "FAP 553-1",
+      "short": "Europeiskt skjutvapenpass m.m.",
+      "url": "https://polisen.se/dabc464bbcbb89f112fa7d51ad6813d1/siteassets/forfattningssamling/fap-nummer/fap553-01-rpsfs2000-59/"
+    },
+    {
+      "sfs": "RPSFS 2006:13",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om museers förvaring av skjutvapen",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om museers förvaring av skjutvapen",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2006:13",
+        "FAP 556-1",
+        "FAP 556-01"
+      ],
+      "fap": "FAP 556-1",
+      "short": "Museers förvaring av skjutvapen",
+      "url": "https://polisen.se/30da9dd10037ca46869390944e3db568/siteassets/forfattningssamling/fap-nummer/fap556-01-rpsfs2006-13/"
+    },
+    {
+      "sfs": "RPSFS 2005:4",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om vapenhandlares och vissa sammanslutningars förvaring av skjutvapen m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om vapenhandlares och vissa sammanslutningars förvaring av skjutvapen m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2005:4",
+        "RPSFS 2005:04",
+        "FAP 556-2",
+        "FAP 556-02"
+      ],
+      "fap": "FAP 556-2",
+      "short": "Vapenhandlares och vissa sammanslutningars förvaring av skjutvapen m.m.",
+      "url": "https://polisen.se/5bbe4cccaaf98d7dd0063381e01d1ad7/siteassets/forfattningssamling/fap-nummer/fap556-02-rpsfs2005-04/"
+    },
+    {
+      "sfs": "PMFS 2017:10",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2017:10",
+        "FAP 573-1",
+        "FAP 573-01"
+      ],
+      "fap": "FAP 573-1",
+      "short": "Bevakningsföretag och bevakningspersonal",
+      "url": "https://polisen.se/51c6d188c6f3e356864df71f694502a6/siteassets/forfattningssamling/fap-nummer/fap573-01-pmfs2017-10/"
+    },
+    {
+      "sfs": "PMFS 2020:18",
+      "name": "Polismyndighetens föreskrifter om utbildning av väktare med anledning av sjukdomen covid-19",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om utbildning av väktare med anledning av sjukdomen covid-19",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2020:18",
+        "FAP 573-2",
+        "FAP 573-02"
+      ],
+      "fap": "FAP 573-2",
+      "short": "Utbildning av väktare med anledning av sjukdomen covid-19",
+      "url": "https://polisen.se/c0f3e006dfdb0a62db6c67ba9d418815/siteassets/forfattningssamling/fap-nummer/fap573-02-pmfs2020-18/"
+    },
+    {
+      "sfs": "PMFS 2017:3",
+      "name": "Polismyndighetens föreskrifter och allmänna råd för tillämpning av lagen (1979:357) om yrkesmässig försäljning av dyrkverktyg",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd för tillämpning av lagen (1979:357) om yrkesmässig försäljning av dyrkverktyg",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2017:3",
+        "PMFS 2017:03",
+        "FAP 579-1",
+        "FAP 579-01"
+      ],
+      "fap": "FAP 579-1",
+      "short": "Tillämpning av lagen (1979:357) om yrkesmässig försäljning av dyrkverktyg",
+      "url": "https://polisen.se/b26d1463f7821851fee9e5f3902d275d/siteassets/forfattningssamling/fap-nummer/fap579-01-pmfs2017-03/"
+    },
+    {
+      "sfs": "PMFS 2017:2",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om auktorisation av delgivningsföretag",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter och allmänna råd om auktorisation av delgivningsföretag",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2017:2",
+        "PMFS 2017:02",
+        "FAP 579-3",
+        "FAP 579-03"
+      ],
+      "fap": "FAP 579-3",
+      "short": "Auktorisation av delgivningsföretag",
+      "url": "https://polisen.se/29e4f8ec77fc2bf654a9b14f081421d5/siteassets/forfattningssamling/fap-nummer/fap579-03-pmfs2017-02/"
+    },
+    {
+      "sfs": "PMFS 2026:17",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om verkställighet av beslut om avvisning och utvisning",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter och allmänna råd om verkställighet av beslut om avvisning och utvisning",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:17",
+        "FAP 638-1",
+        "FAP 638-01"
+      ],
+      "fap": "FAP 638-1",
+      "short": "Verkställighet av beslut om avvisning och utvisning",
+      "url": "https://polisen.se/307b1086a7f30fec03315863d8a86919/siteassets/forfattningssamling/fap-nummer/fap638-1_pmfs-202617.pdf"
+    },
+    {
+      "sfs": "PMFS 2018:9",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om hittelön för hittegods",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om hittelön för hittegods",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2018:9",
+        "PMFS 2018:09",
+        "FAP 650-1",
+        "FAP 650-01"
+      ],
+      "fap": "FAP 650-1",
+      "short": "Hittelön för hittegods",
+      "url": "https://polisen.se/f4efe3f8ec5de88b1ee4b76b63fbbb93/siteassets/forfattningssamling/fap-nummer/fap650-01-pmfs2018-09/"
+    },
+    {
+      "sfs": "PMFS 2026:23",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om ordningsvakter",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter och allmänna råd om ordningsvakter",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:23",
+        "FAP 670-1",
+        "FAP 670-01"
+      ],
+      "fap": "FAP 670-1",
+      "short": "Ordningsvakter",
+      "url": "https://polisen.se/fa8219b77da8321e81e2b804f3cad83c/siteassets/forfattningssamling/fap-nummer/pmfs-202623.pdf"
+    },
+    {
+      "sfs": "PMFS 2017:9",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om skyddsvakter",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter och allmänna råd om skyddsvakter",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2017:9",
+        "PMFS 2017:09",
+        "FAP 694-1",
+        "FAP 694-01"
+      ],
+      "fap": "FAP 694-1",
+      "short": "Skyddsvakter",
+      "url": "https://polisen.se/f0b4b71cfc3934b9f6b1f6ea35eb9893/siteassets/forfattningssamling/fap-nummer/fap694-01-pmfs2017-09/"
+    },
+    {
+      "sfs": "PMFS 2020:19",
+      "name": "Polismyndighetens föreskrifter om utbildning av skyddsvakter med anledning av sjukdomen covid-19",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om utbildning av skyddsvakter med anledning av sjukdomen covid-19",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2020:19",
+        "FAP 694-2",
+        "FAP 694-02"
+      ],
+      "fap": "FAP 694-2",
+      "short": "Utbildning av skyddsvakter med anledning av sjukdomen covid-19",
+      "url": "https://polisen.se/57087942dc9db42922ab358e0afc8fc5/siteassets/forfattningssamling/fap-nummer/fap694-02-pmfs2020-19/"
+    },
+    {
+      "sfs": "RPSFS 2000:28",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om utbildning m.m. av jakttillsynsman",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om utbildning m.m. av jakttillsynsman",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2000:28",
+        "FAP 696-1",
+        "FAP 696-01"
+      ],
+      "fap": "FAP 696-1",
+      "short": "Utbildning m.m. av jakttillsynsman",
+      "url": "https://polisen.se/8fad84ae69ad9b2d554e183f867d1c6b/siteassets/forfattningssamling/fap-nummer/fap696-01-rpsfs2000-28/"
+    },
+    {
+      "sfs": "RPSFS 2000:29",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om förordnande och utbildning av naturvårdsvakter",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om förordnande och utbildning av naturvårdsvakter",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2000:29",
+        "FAP 696-2",
+        "FAP 696-02"
+      ],
+      "fap": "FAP 696-2",
+      "short": "Förordnande och utbildning av naturvårdsvakter",
+      "url": "https://polisen.se/b5b7dd302171621f5e1536895d670dfe/siteassets/forfattningssamling/fap-nummer/fap696-02-rpsfs2000-29/"
+    },
+    {
+      "sfs": "RPSFS 2009:21",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om förordnande av sjöfarts- och hamnskyddskontrollanter",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om förordnande av sjöfarts- och hamnskyddskontrollanter",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2009:21",
+        "FAP 699-1",
+        "FAP 699-01"
+      ],
+      "fap": "FAP 699-1",
+      "short": "Förordnande av sjöfarts- och hamnskyddskontrollanter",
+      "url": "https://polisen.se/b8ad68063b377aac792fc6dd7a5a9f68/siteassets/forfattningssamling/fap-nummer/fap699-01-rpsfs2009-21/"
+    },
+    {
+      "sfs": "RPSFS 2011:20",
+      "name": "Rikspolisstyrelsens föreskrifter om anställning av polisintendenter och polissekreterare",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens föreskrifter om anställning av polisintendenter och polissekreterare",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2011:20",
+        "FAP 712-1",
+        "FAP 712-01"
+      ],
+      "fap": "FAP 712-1",
+      "short": "Anställning av polisintendenter och polissekreterare",
+      "url": "https://polisen.se/e19424e7635bc68c0920431b2db41d10/siteassets/forfattningssamling/fap-nummer/fap712-01-rpsfs2011-20/"
+    },
+    {
+      "sfs": "RPSFS 2002:1",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om utbildning av parkeringsvakter, m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om utbildning av parkeringsvakter, m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2002:1",
+        "RPSFS 2002:01",
+        "FAP 759-1",
+        "FAP 759-01"
+      ],
+      "fap": "FAP 759-1",
+      "short": "Utbildning av parkeringsvakter, m.m.",
+      "url": "https://polisen.se/8d316f5b1b2cbaec6888b5739d138b0b/siteassets/forfattningssamling/fap-nummer/fap759-01-rpsfs2002-01/"
+    },
+    {
+      "sfs": "PMFS 2024:5",
+      "name": "Polismyndighetens föreskrifter om aspirantutbildning",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om aspirantutbildning",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2024:5",
+        "PMFS 2024:05",
+        "FAP 761-1",
+        "FAP 761-01"
+      ],
+      "fap": "FAP 761-1",
+      "short": "Aspirantutbildning",
+      "url": "https://polisen.se/e264ff479d1fedaf1e569be8db77cfef/siteassets/forfattningssamling/fap-nummer/fap761-01-pmfs-2024-05/"
+    },
+    {
+      "sfs": "RPSFS 2000:37",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om fortbildning på trafikområdet",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om fortbildning på trafikområdet",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2000:37",
+        "FAP 772-1",
+        "FAP 772-01"
+      ],
+      "fap": "FAP 772-1",
+      "short": "Fortbildning på trafikområdet",
+      "url": "https://polisen.se/b6f7c392f01568c72d4e21646691f0f5/siteassets/forfattningssamling/fap-nummer/fap772-01-rpsfs2000-37/"
+    },
+    {
+      "sfs": "PMFS 2016:9",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om utbildning i polisiär konflikthantering",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om utbildning i polisiär konflikthantering",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2016:9",
+        "PMFS 2016:09",
+        "FAP 776-1",
+        "FAP 776-01"
+      ],
+      "fap": "FAP 776-1",
+      "short": "Utbildning i polisiär konflikthantering",
+      "url": "https://polisen.se/4ca6d1e3d93a966fe0102f302476b013/siteassets/forfattningssamling/fap-nummer/fap776-01-pmfs2016-09/"
+    },
+    {
+      "sfs": "PMFS 2026:26",
+      "name": "Polismyndighetens föreskrifter om utbildning av sådan personal som ska delta i en stödinsats som sker med stöd av lagen (2006:343) om Försvarsmaktens stöd till polisen vid terrorismbekämpning",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om utbildning av sådan personal som ska delta i en stödinsats som sker med stöd av lagen (2006:343) om försvarsmaktens stöd till polisen vid terrorismbekämpning",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:26",
+        "FAP 779-1",
+        "FAP 779-01"
+      ],
+      "fap": "FAP 779-1",
+      "short": "Utbildning av sådan personal som ska delta i en stödinsats som sker med stöd av lagen (2006:343) om Försvarsmaktens stöd till polisen vid terrorismbekämpning",
+      "url": "https://polisen.se/522c195fd8a1ba71d1b7f0430ee91c54/siteassets/forfattningssamling/fap-nummer/fap779-1-pmfs2026-26.pdf"
+    },
+    {
+      "sfs": "PMFS 2020:4",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om tjänstekort",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om tjänstekort",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2020:4",
+        "PMFS 2020:04",
+        "FAP 791-1",
+        "FAP 791-01"
+      ],
+      "fap": "FAP 791-1",
+      "short": "Tjänstekort",
+      "url": "https://polisen.se/8ea652eecefec1b221c8f9116ee3a4f0/siteassets/forfattningssamling/fap-nummer/fap791-01-pmfs2020-04/"
+    },
+    {
+      "sfs": "PMFS 2021:1",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om tjänstekort för polisanställda och om polisbricka",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om tjänstekort för polisanställda och om polisbricka",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2021:1",
+        "PMFS 2021:01",
+        "FAP 791-2",
+        "FAP 791-02"
+      ],
+      "fap": "FAP 791-2",
+      "short": "Tjänstekort för polisanställda och om polisbricka",
+      "url": "https://polisen.se/f23d8f69ebb3a9db0f146f30280a8df3/siteassets/forfattningssamling/fap-nummer/fap791-02-pmfs2021-01/"
+    },
+    {
+      "sfs": "PMFS 2022:5",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om särskilt tjänstekort",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter och allmänna råd om särskilt tjänstekort",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2022:5",
+        "PMFS 2022:05",
+        "FAP 791-3",
+        "FAP 791-03"
+      ],
+      "fap": "FAP 791-3",
+      "short": "Särskilt tjänstekort",
+      "url": "https://polisen.se/1ad653804e8eb05da859fe1025fbff86/siteassets/forfattningssamling/fap-nummer/fap791-03-pmfs2022-05/"
+    },
+    {
+      "sfs": "PMFS 2026:18",
+      "name": "Polismyndighetens föreskrifter och allmänna råd om polisens uniformer",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter och allmänna råd om polisens uniformer",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2026:18",
+        "FAP 798-1",
+        "FAP 798-01"
+      ],
+      "fap": "FAP 798-1",
+      "short": "Polisens uniformer",
+      "url": "https://polisen.se/2f27ccebd5a45e4c44e774d23515d446/siteassets/forfattningssamling/fap-nummer/fap798-01-pmfs2026_18.pdf"
+    },
+    {
+      "sfs": "RPSFS 1974:1",
+      "name": "Rikspolisstyrelsens anvisningar om polisfanans användning m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens anvisningar om polisfanans användning m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 1974:1",
+        "RPSFS 1974:01",
+        "FAP 799-1",
+        "FAP 799-01"
+      ],
+      "fap": "FAP 799-1",
+      "short": "Polisfanans användning m.m.",
+      "url": "https://polisen.se/8a72d07c1a77de281e0e55b80e6e3363/siteassets/forfattningssamling/fap-nummer/fap799-01-1974/"
+    },
+    {
+      "sfs": "PMFS 2024:8",
+      "name": "Polismyndighetens föreskrifter om taxa vid ersättningsskyldighet för kostnader för provtagning och analys av blod, urin och saliv",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "polismyndighetens föreskrifter om taxa vid ersättningsskyldighet för kostnader för provtagning och analys av blod, urin och saliv",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2024:8",
+        "PMFS 2024:08",
+        "FAP 905-1",
+        "FAP 905-01"
+      ],
+      "fap": "FAP 905-1",
+      "short": "Taxa vid ersättningsskyldighet för kostnader för provtagning och analys av blod, urin och saliv",
+      "url": "https://polisen.se/d61e99ba936c85664d7c2f5f058ed69f/siteassets/forfattningssamling/fap-nummer/fap905-01-pmfs2024-08/"
+    },
+    {
+      "sfs": "RPSFS 2000:12",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om användning av polisfordon",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om användning av polisfordon",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2000:12",
+        "FAP 942-2",
+        "FAP 942-02"
+      ],
+      "fap": "FAP 942-2",
+      "short": "Användning av polisfordon",
+      "url": "https://polisen.se/e96512177f6f2cfabeaf29ec6d61fe60/siteassets/forfattningssamling/fap-nummer/fap942-02-rpsfs2000-12/"
+    },
+    {
+      "sfs": "RPSFS 2005:9",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2005:9",
+        "RPSFS 2005:09",
+        "FAP 943-1",
+        "FAP 943-01"
+      ],
+      "fap": "FAP 943-1",
+      "short": "Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition",
+      "url": "https://polisen.se/973a6a13574599ba36525d45093ffb05/siteassets/forfattningssamling/fap-nummer/fap-943-1-sammanstalld.pdf"
+    },
+    {
+      "sfs": "PMFS 2016:2",
+      "name": "Polismyndighetens föreskrifter om förvaltning av fonden för inre säkerhet",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "polismyndighetens föreskrifter om förvaltning av fonden för inre säkerhet",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2016:2",
+        "PMFS 2016:02",
+        "FAP 979-1",
+        "FAP 979-01"
+      ],
+      "fap": "FAP 979-1",
+      "short": "Förvaltning av fonden för inre säkerhet",
+      "url": "https://polisen.se/fe197df4ea0cb54ebc163231f3b5f5e7/siteassets/forfattningssamling/fap-nummer/fap979-01-pmfs2016-02/"
+    },
+    {
+      "sfs": "PMFS 2022:1",
+      "name": "Säkerhetspolisens föreskrifter om säkerhetsskydd",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "säkerhetspolisens föreskrifter om säkerhetsskydd",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2022:1",
+        "PMFS 2022:01"
+      ],
+      "short": "Säkerhetsskydd",
+      "url": "https://polisen.se/1a0ba7cedee18b04cabfba666939bf1b/siteassets/forfattningssamling/fap-nummer/pmfs2022-01/"
+    },
+    {
+      "sfs": "PMFS 2023:6",
+      "name": "Säkerhetspolisens föreskrifter och allmänna råd om skyldighet för Polismyndigheten att underrätta Säkerhetspolisen om vissa brottsmisstankar m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "säkerhetspolisens föreskrifter och allmänna råd om skyldighet för polismyndigheten att underrätta säkerhetspolisen om vissa brottsmisstankar m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2023:6",
+        "PMFS 2023:06"
+      ],
+      "short": "Skyldighet för Polismyndigheten att underrätta Säkerhetspolisen om vissa brottsmisstankar m.m.",
+      "url": "https://polisen.se/feebb8d743bbf51aa11369717ddc6950/siteassets/forfattningssamling/fap-nummer/pmfs2023-06/"
+    },
+    {
+      "sfs": "PMFS 2023:17",
+      "name": "Säkerhetspolisens föreskrifter om Polismyndighetens medverkan i skyddet av en person för vars personskydd Säkerhetspolisen ansvarar",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "säkerhetspolisens föreskrifter om polismyndighetens medverkan i skyddet av en person för vars personskydd säkerhetspolisen ansvarar",
+      "section": "pmfs",
+      "searchAliases": [
+        "PMFS 2023:17"
+      ],
+      "short": "Polismyndighetens medverkan i skyddet av en person för vars personskydd Säkerhetspolisen ansvarar",
+      "url": "https://polisen.se/d5ba0808cd3bfa533b82e12a549fad80/siteassets/forfattningssamling/fap-nummer/pmfs2023-17/"
+    },
+    {
+      "sfs": "ÅFS 2005:9",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd om ledning av förundersökning i brottmål",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter och allmänna råd om ledning av förundersökning i brottmål",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2005:9",
+        "ÅFS 2005:09"
+      ],
+      "short": "Ledning av förundersökning i brottmål",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2005-09.pdf"
+    },
+    {
+      "sfs": "ÅFS 2005:17",
+      "name": "Åklagarmyndighetens föreskrifter om åklagares jour- och beredskapstjänstgöring",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om åklagares jour- och beredskapstjänstgöring",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2005:17"
+      ],
+      "short": "Åklagares jour- och beredskapstjänstgöring",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2005-17.pdf"
+    },
+    {
+      "sfs": "ÅFS 2005:19",
+      "name": "Åklagarmyndighetens föreskrifter om diarieföring",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om diarieföring",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2005:19"
+      ],
+      "short": "Diarieföring",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2005-19.pdf"
+    },
+    {
+      "sfs": "ÅFS 2005:25",
+      "name": "Åklagarmyndighetens föreskrifter om samordning av brottmålsärenden",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om samordning av brottmålsärenden",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2005:25"
+      ],
+      "short": "Samordning av brottmålsärenden",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2005-25.pdf"
+    },
+    {
+      "sfs": "ÅFS 2005:30",
+      "name": "Åklagarmyndighetens föreskrifter om dokumentation och underrättelser vid tvångsmedel",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om dokumentation och underrättelser vid tvångsmedel",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2005:30"
+      ],
+      "short": "Dokumentation och underrättelser vid tvångsmedel",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2005-30.pdf"
+    },
+    {
+      "sfs": "ÅFS 2005:31",
+      "name": "Åklagarmyndighetens föreskrifter om tjänstekort och åklagarbricka",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om tjänstekort och åklagarbricka",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2005:31"
+      ],
+      "short": "Tjänstekort och åklagarbricka",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2005-31.pdf"
+    },
+    {
+      "sfs": "ÅFS 2007:3",
+      "name": "Åklagarmyndighetens föreskrifter om skyldighet att i vissa fall skydda innehållet i ärenden och dokument från direktåtkomst i verksamhetsstödet Cåbra",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om skyldighet att i vissa fall skydda innehållet i ärenden och dokument från direktåtkomst i verksamhetsstödet cåbra",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2007:3",
+        "ÅFS 2007:03"
+      ],
+      "short": "Skyldighet att i vissa fall skydda innehållet i ärenden och dokument från direktåtkomst i verksamhetsstödet Cåbra",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-200703.pdf"
+    },
+    {
+      "sfs": "ÅFS 2007:5",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd om bevakning och uppföljning vid Åklagarmyndigheten av pågående förundersökningar",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter och allmänna råd om bevakning och uppföljning vid åklagarmyndigheten av pågående förundersökningar",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2007:5",
+        "ÅFS 2007:05"
+      ],
+      "short": "Bevakning och uppföljning vid Åklagarmyndigheten av pågående förundersökningar",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2007-05.pdf"
+    },
+    {
+      "sfs": "ÅFS 2010:6",
+      "name": "Åklagarmyndighetens allmänna råd för bevakning av frister i ärenden med anhållna",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens allmänna råd för bevakning av frister i ärenden med anhållna",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2010:6",
+        "ÅFS 2010:06"
+      ],
+      "short": "Bevakning av frister i ärenden med anhållna",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-201006.pdf"
+    },
+    {
+      "sfs": "ÅFS 2011:2",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd om fördelning av ärenden enligt lagen (2011:111) om förstörande av vissa hälsofarliga missbrukssubstanser mellan allmän åklagare och tullåklagare",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter och allmänna råd om fördelning av ärenden enligt lagen (2011:111) om förstörande av vissa hälsofarliga missbrukssubstanser mellan allmän åklagare och tullåklagare",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2011:2",
+        "ÅFS 2011:02"
+      ],
+      "short": "Fördelning av ärenden enligt lagen (2011:111) om förstörande av vissa hälsofarliga missbrukssubstanser mellan allmän åklagare och tullåklagare",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2011-02.pdf"
+    },
+    {
+      "sfs": "ÅFS 2011:6",
+      "name": "Åklagarmyndighetens föreskrifter om kontaktförbud",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om kontaktförbud",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2011:6",
+        "ÅFS 2011:06"
+      ],
+      "short": "Kontaktförbud",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-201106.pdf"
+    },
+    {
+      "sfs": "ÅFS 2011:9",
+      "name": "Åklagarmyndighetens allmänna råd om fullgörande av jour och beredskap",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens allmänna råd om fullgörande av jour och beredskap",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2011:9",
+        "ÅFS 2011:09"
+      ],
+      "short": "Fullgörande av jour och beredskap",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2011-09.pdf"
+    },
+    {
+      "sfs": "ÅFS 2012:2",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd om rättslig tillsyn",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter och allmänna råd om rättslig tillsyn",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2012:2",
+        "ÅFS 2012:02"
+      ],
+      "short": "Rättslig tillsyn",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2012-02.pdf"
+    },
+    {
+      "sfs": "ÅFS 2013:3",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd om ledning av förundersökning i brottmål som även kan ledas av Tullverket",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter och allmänna råd om ledning av förundersökning i brottmål som även kan ledas av tullverket",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2013:3",
+        "ÅFS 2013:03"
+      ],
+      "short": "Ledning av förundersökning i brottmål som även kan ledas av Tullverket",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-201303.pdf"
+    },
+    {
+      "sfs": "ÅFS 2014:15",
+      "name": "Åklagarmyndighetens föreskrifter om handläggning av ärenden om brott av anställda inom polisen och vissa andra befattningshavare",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om handläggning av ärenden om brott av anställda inom polisen och vissa andra befattningshavare",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2014:15"
+      ],
+      "short": "Handläggning av ärenden om brott av anställda inom polisen och vissa andra befattningshavare",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2014-15.pdf"
+    },
+    {
+      "sfs": "ÅFS 2014:16",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd om var ärenden om brott av vissa befattningshavare ska handläggas",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter och allmänna råd om var ärenden om brott av vissa befattningshavare ska handläggas",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2014:16"
+      ],
+      "short": "Var ärenden om brott av vissa befattningshavare ska handläggas",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2014-16.pdf"
+    },
+    {
+      "sfs": "ÅFS 2015:2",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd om restriktioner",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter och allmänna råd om restriktioner",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2015:2",
+        "ÅFS 2015:02"
+      ],
+      "short": "Restriktioner",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-201502.pdf"
+    },
+    {
+      "sfs": "ÅFS 2019:3",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd om ledning av förundersökning i brottmål som även kan ledas av Kustbevakningen",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter och allmänna råd om ledning av förundersökning i brottmål som även kan ledas av kustbevakningen",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2019:3",
+        "ÅFS 2019:03"
+      ],
+      "short": "Ledning av förundersökning i brottmål som även kan ledas av Kustbevakningen",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-201903.pdf"
+    },
+    {
+      "sfs": "ÅFS 2022:8",
+      "name": "Åklagarmyndighetens föreskrifter om strafföreläggande",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om strafföreläggande",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2022:8",
+        "ÅFS 2022:08"
+      ],
+      "short": "Strafföreläggande",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-alla-utom-konsoliderade/afs-2022-08.pdf"
+    },
+    {
+      "sfs": "ÅFS 2023:2",
+      "name": "Åklagarmyndighetens föreskrifter om underrättelse enligt 10 kap. 13 § RF och information till riksåklagaren i vissa andra fall",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om underrättelse enligt 10 kap. 13 § rf och information till riksåklagaren i vissa andra fall",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2023:2",
+        "ÅFS 2023:02"
+      ],
+      "short": "Underrättelse enligt 10 kap. 13 § RF och information till riksåklagaren i vissa andra fall",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-2023-02.pdf"
+    },
+    {
+      "sfs": "ÅFS 2023:5",
+      "name": "Åklagarmyndighetens föreskrifter om it-säkerhet inom åklagarväsendet",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om it-säkerhet inom åklagarväsendet",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2023:5",
+        "ÅFS 2023:05"
+      ],
+      "short": "It-säkerhet inom åklagarväsendet",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-alla-utom-konsoliderade/afs-2023-05.pdf"
+    },
+    {
+      "sfs": "ÅFS 2023:7",
+      "name": "Åklagarmyndighetens föreskrifter om internationellt samarbete",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "åklagarmyndighetens föreskrifter om internationellt samarbete",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2023:7",
+        "ÅFS 2023:07"
+      ],
+      "short": "Internationellt samarbete",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-202307.pdf"
+    },
+    {
+      "sfs": "ÅFS 2025:1",
+      "name": "Åklagarmyndighetens föreskrifter om informationsöverföring till och från Europeiska åklagarmyndigheten",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter om informationsöverföring till och från europeiska åklagarmyndigheten",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2025:1",
+        "ÅFS 2025:01"
+      ],
+      "short": "Informationsöverföring till och från Europeiska åklagarmyndigheten",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-enbart-konsoliderade/afs-202501.pdf"
+    },
+    {
+      "sfs": "ÅFS 2026:6",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd om ledning av förundersökning i brottmål som även kan ledas av polismyndighet",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "åklagarmyndighetens föreskrifter och allmänna råd om ledning av förundersökning i brottmål som även kan ledas av polismyndighet",
+      "section": "afs",
+      "searchAliases": [
+        "ÅFS 2026:6",
+        "ÅFS 2026:06"
+      ],
+      "short": "Ledning av förundersökning i brottmål som även kan ledas av polismyndighet",
+      "url": "https://www.aklagare.se/globalassets/dokument/afs-forfattningssamling-alla-utom-konsoliderade/afs-2026-6.pdf"
     },
     {
       "sfs": "1971:291",
@@ -9603,7 +11390,7 @@
       "name": "Lagen om rätt för Justitiekanslern att överklaga vissa beslut",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om rätt för justitiekanslern att överklaga vissa beslut",
       "section": "forvaltning"
     },
@@ -9792,7 +11579,7 @@
       "name": "Lagen om tystnadsplikt vid utkontraktering av teknisk bearbetning eller lagring av uppgifter",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om tystnadsplikt vid utkontraktering av teknisk bearbetning eller lagring av uppgifter",
       "section": "forvaltning"
     },
@@ -9837,7 +11624,7 @@
       "name": "Lagen om uppgiftsskyldighet för att motverka felaktiga utbetalningar från välfärdssystemen samt fusk, regelöverträdelser och brottslighet i arbetslivet",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om uppgiftsskyldighet för att motverka felaktiga utbetalningar från välfärdssystemen samt fusk regelöverträdelser och brottslighet i arbetslivet",
       "section": "forvaltning"
     },
@@ -12110,6 +13897,15 @@
       "section": "forvaltning"
     },
     {
+      "sfs": "1979:291",
+      "name": "Förordningen om tolktaxa",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om tolktaxa",
+      "section": "forvaltning"
+    },
+    {
       "sfs": "2023:462",
       "name": "Förordningen om transaktionskonto vid Utbetalningsmyndigheten",
       "type": "förordning",
@@ -12144,7 +13940,7 @@
       "name": "Förordningen om uppehållstillstånd för studerande på gymnasial nivå",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om uppehållstillstånd för studerande på gymnasial nivå",
       "section": "forvaltning",
       "anchor": "2017:353"
@@ -12403,6 +14199,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om överlåtelse av statens fasta egendom m m",
+      "section": "forvaltning",
+      "anchor": "2011:203"
+    },
+    {
+      "sfs": "1996:1191",
+      "name": "Förordningen om överlåtelse av statens lösa egendom",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om överlåtelse av statens lösa egendom",
       "section": "forvaltning",
       "anchor": "2011:203"
     },
@@ -12788,7 +14594,7 @@
       "name": "Lagen angående införande av lagen om testamente",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag angående införande av lagen om testamente",
       "section": "civil"
     },
@@ -13752,6 +15558,15 @@
       "section": "civil"
     },
     {
+      "sfs": "2026:1975",
+      "name": "Lagen om viss personuppgiftsbehandling vid Jämställdhetsmyndigheten",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": false,
+      "check": "lag om viss personuppgiftsbehandling vid jämställdhetsmyndigheten",
+      "section": "civil"
+    },
+    {
       "sfs": "1973:1165",
       "name": "Anläggningskungörelse",
       "type": "förordning",
@@ -14124,6 +15939,15 @@
       "section": "civil"
     },
     {
+      "sfs": "2026:2127",
+      "name": "Förordningen om insamling och rapportering av uppgifter om insolvensförfaranden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om insamling och rapportering av uppgifter om insolvensförfaranden",
+      "section": "civil"
+    },
+    {
       "sfs": "2001:386",
       "name": "Förordningen om inställande av vissa inskrivningsdagar enligt lagen om företagshypotek",
       "type": "förordning",
@@ -14235,6 +16059,15 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om rikets indelning i verksamhetsområden för hyresnämnd och arrendenämnd m m",
+      "section": "civil"
+    },
+    {
+      "sfs": "2026:2138",
+      "name": "Förordningen om ränta på lån till hemutrustning för flyktingar och vissa andra utlänningar för 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta på lån till hemutrustning för flyktingar och vissa andra utlänningar för 2027",
       "section": "civil"
     },
     {
@@ -16963,7 +18796,7 @@
       "name": "Förordningen om särskild tillsyn över finansiella konglomerat",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om särskild tillsyn över finansiella konglomerat",
       "section": "foretag",
       "anchor": "2006:531"
@@ -17572,7 +19405,7 @@
       "name": "Lagen om gruppundantag för konkurrensbegränsande avtal om tekniköverföring",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om gruppundantag för konkurrensbegränsande avtal om tekniköverföring",
       "section": "marknad"
     },
@@ -17590,7 +19423,7 @@
       "name": "Lagen om gruppundantag för konkurrensbegränsande forsknings- och utvecklingsavtal",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om gruppundantag för konkurrensbegränsande forsknings- och utvecklingsavtal",
       "section": "marknad"
     },
@@ -17811,15 +19644,6 @@
       "section": "marknad"
     },
     {
-      "sfs": "2000:1175",
-      "name": "Lagen om talerätt för vissa utländska konsumentmyndigheter och konsumentorganisationer",
-      "type": "lag",
-      "aliases": [],
-      "chaptered": false,
-      "check": "lag om talerätt för vissa utländska konsumentmyndigheter och konsumentorganisationer",
-      "section": "marknad"
-    },
-    {
       "sfs": "2026:310",
       "name": "Lagen om tillhandahållande på marknaden av EU-gödselprodukter",
       "type": "lag",
@@ -17981,6 +19805,15 @@
       "section": "marknad"
     },
     {
+      "sfs": "2026:1969",
+      "name": "Produktansvarslagen",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "produktansvarslag",
+      "section": "marknad"
+    },
+    {
       "sfs": "2026:1739",
       "name": "Förordningen med kompletterande bestämmelser till EU-förordningen om ekodesign",
       "type": "förordning",
@@ -18117,15 +19950,6 @@
       "check": "förordning om fonogramersättning",
       "section": "marknad",
       "anchor": "1960:729"
-    },
-    {
-      "sfs": "2014:19",
-      "name": "Förordningen om formulär vid distansavtal och avtal utanför affärslokaler",
-      "type": "förordning",
-      "aliases": [],
-      "chaptered": false,
-      "check": "förordning om formulär vid distansavtal och avtal utanför affärslokaler",
-      "section": "marknad"
     },
     {
       "sfs": "1986:1028",
@@ -19020,7 +20844,7 @@
       "name": "Lagen om arbetslivsutveckling",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om arbetslivsutveckling",
       "section": "arbete"
     },
@@ -19029,7 +20853,7 @@
       "name": "Lagen om arbetslivsutveckling",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om arbetslivsutveckling",
       "section": "arbete"
     },
@@ -19420,7 +21244,7 @@
       "name": "Lagen om rätt till ersättning när ett tillstånd för säsongsarbete återkallas",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om rätt till ersättning när ett tillstånd för säsongsarbete återkallas",
       "section": "arbete"
     },
@@ -21433,7 +23257,8 @@
       "aliases": [],
       "chaptered": false,
       "check": "lag om nordisk konvention om socialt bistånd och sociala tjänster",
-      "section": "vard"
+      "section": "vard",
+      "articleChapter": "K"
     },
     {
       "sfs": "2026:1600",
@@ -21831,6 +23656,16 @@
       "chaptered": false,
       "check": "tandvårdslag",
       "section": "vard"
+    },
+    {
+      "sfs": "2026:1965",
+      "name": "Abortförordningen",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "abortförordning",
+      "section": "vard",
+      "anchor": "1974:595"
     },
     {
       "sfs": "2009:624",
@@ -22505,6 +24340,16 @@
       "anchor": "2006:496"
     },
     {
+      "sfs": "2018:224",
+      "name": "Förordningen om bostadsanpassningsbidrag",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om bostadsanpassningsbidrag",
+      "section": "vard",
+      "anchor": "2018:222"
+    },
+    {
       "sfs": "2001:709",
       "name": "Förordningen om cancerregister hos Socialstyrelsen",
       "type": "förordning",
@@ -22561,6 +24406,16 @@
       "check": "förordning om ersättning från staten i vissa fall vid ingripanden för att förhindra spridning av en smittsam sjukdom",
       "section": "vard",
       "anchor": "2004:168"
+    },
+    {
+      "sfs": "1994:1120",
+      "name": "Förordningen om ersättning för fysioterapi",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ersättning för fysioterapi",
+      "section": "vard",
+      "anchor": "1993:1652"
     },
     {
       "sfs": "1975:1157",
@@ -22740,7 +24595,7 @@
       "name": "Förordningen om genetisk integriet m.m.",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om genetisk integriet m m",
       "section": "vard",
       "anchor": "2006:351"
@@ -23274,7 +25129,7 @@
       "name": "Förordningen om Pensionsmyndighetens försäkringsverksamhet i premiepensionssystemet",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om pensionsmyndighetens försäkringsverksamhet i premiepensionssystemet",
       "section": "vard",
       "anchor": "2017:230"
@@ -24030,6 +25885,16 @@
       "section": "vard"
     },
     {
+      "sfs": "2026:1923",
+      "name": "Förordningen om statsbidrag till öppenvårdsapotek för inhalationsvägledning",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om statsbidrag till öppenvårdsapotek för inhalationsvägledning",
+      "section": "vard",
+      "anchor": "2009:366"
+    },
+    {
       "sfs": "1993:1090",
       "name": "Förordningen om stöd och service till vissa funktionshindrade",
       "type": "förordning",
@@ -24239,7 +26104,8 @@
       "chaptered": false,
       "check": "förordning om tillämpning av avtalet om social trygghet mellan sverige och filippinerna",
       "section": "vard",
-      "articleChapter": "K"
+      "articleChapter": "K",
+      "anchor": "2019:205"
     },
     {
       "sfs": "2022:301",
@@ -24249,17 +26115,8 @@
       "chaptered": false,
       "check": "förordning om tillämpning av avtalet om social trygghet mellan sverige och japan",
       "section": "vard",
-      "articleChapter": "K"
-    },
-    {
-      "sfs": "2025:278",
-      "name": "Förordningen om tillämpning av den nordiska konventionen om social trygghet",
-      "type": "förordning",
-      "aliases": [],
-      "chaptered": false,
-      "check": "förordning om tillämpning av den nordiska konventionen om social trygghet",
-      "section": "vard",
-      "articleChapter": "K"
+      "articleChapter": "K",
+      "anchor": "2021:989"
     },
     {
       "sfs": "1985:949",
@@ -24560,7 +26417,9 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om tillämpning av konventionen om social trygghet mellan sverige och indien",
-      "section": "vard"
+      "section": "vard",
+      "anchor": "2013:524",
+      "articleChapter": "K"
     },
     {
       "sfs": "2015:225",
@@ -24570,7 +26429,8 @@
       "chaptered": false,
       "check": "förordning om tillämpning av konventionen om social trygghet mellan sverige och sydkorea",
       "section": "vard",
-      "articleChapter": "K"
+      "articleChapter": "K",
+      "anchor": "2014:834"
     },
     {
       "sfs": "1994:1193",
@@ -25858,7 +27718,7 @@
       "name": "Förordningen om bidrag till fristående gymnasieskolor och fristående gymnasiesärskolor i vissa fall",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om bidrag till fristående gymnasieskolor och fristående gymnasiesärskolor i vissa fall",
       "section": "utbildning"
     },
@@ -26266,7 +28126,7 @@
       "name": "Förordningen om försöksverksamhet med tvåspråkig undervisning i grundskolan",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om försöksverksamhet med tvåspråkig undervisning i grundskolan",
       "section": "utbildning"
     },
@@ -26275,7 +28135,7 @@
       "name": "Förordningen om försöksverksamhet med tvåspråkig undervisning i grundskolan",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om försöksverksamhet med tvåspråkig undervisning i grundskolan",
       "section": "utbildning"
     },
@@ -26901,6 +28761,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om ränta på studielån för 2026",
+      "section": "utbildning",
+      "anchor": "1999:1395"
+    },
+    {
+      "sfs": "2026:2134",
+      "name": "Förordningen om ränta på studielån för 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta på studielån för 2027",
       "section": "utbildning",
       "anchor": "1999:1395"
     },
@@ -28331,7 +30201,7 @@
       "name": "Förordningen om undantag från prövning av oredlighet i forskning inom det försvars- och säkerhetspolitiska området",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om undantag från prövning av oredlighet i forskning inom det försvars- och säkerhetspolitiska området",
       "section": "utbildning",
       "anchor": "2019:504"
@@ -28611,7 +30481,7 @@
       "name": "Förordningen om vissa särskilda uppgifter för Stockholms universitet som rör svenska som andraspråk och utbildning i svenska för invandrare",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om vissa särskilda uppgifter för stockholms universitet som rör svenska som andraspråk och utbildning i svenska för invandrare",
       "section": "utbildning",
       "anchor": "2010:800"
@@ -29316,7 +31186,8 @@
       "aliases": [],
       "chaptered": false,
       "check": "lag om avtal med danmark om mervärdesskatt för den fasta vägförbindelsen över öresund",
-      "section": "skatt"
+      "section": "skatt",
+      "articleChapter": "K"
     },
     {
       "sfs": "2010:328",
@@ -31596,7 +33467,7 @@
       "name": "Lagen om särskild löneskatt på vissa förvärvsinkomster",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om särskild löneskatt på vissa förvärvsinkomster",
       "section": "skatt"
     },
@@ -31983,7 +33854,7 @@
       "name": "Lagen om uppskovsbelopp vid betydande samhällsförflyttning",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om uppskovsbelopp vid betydande samhällsförflyttning",
       "section": "skatt"
     },
@@ -32010,7 +33881,7 @@
       "name": "Lagen om utdebitering och utbetalning av skatt vid ändring i rikets indelning i kommuner och regioner",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om utdebitering och utbetalning av skatt vid ändring i rikets indelning i kommuner och regioner",
       "section": "skatt"
     },
@@ -32124,6 +33995,15 @@
       "aliases": [],
       "chaptered": false,
       "check": "tulldatalag",
+      "section": "skatt"
+    },
+    {
+      "sfs": "2026:2158",
+      "name": "Lagen om skatteavtal mellan Sverige och Nederländerna",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": false,
+      "check": "lag om skatteavtal mellan sverige och nederländerna",
       "section": "skatt"
     },
     {
@@ -33132,6 +35012,16 @@
       "anchor": "2000:981"
     },
     {
+      "sfs": "2026:1869",
+      "name": "Förordningen om fastställande av andelar för fördelning av ålderspensionsavgifter och statliga ålderspensionsavgifter för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av andelar för fördelning av ålderspensionsavgifter och statliga ålderspensionsavgifter för år 2027",
+      "section": "skatt",
+      "anchor": "2000:981"
+    },
+    {
       "sfs": "1998:1394",
       "name": "Förordningen om fastställande av andelar för fördelning av ålderspensionsavgifter och statliga ålderspensionsavgifter under år 1999",
       "type": "förordning",
@@ -33401,7 +35291,7 @@
       "name": "Förordningen om fastställande av omräknade belopp för energiskatt och koldioxidskatt för år 2014",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för energiskatt och koldioxidskatt för år 2014",
       "section": "skatt",
       "anchor": "1994:1776"
@@ -33411,7 +35301,7 @@
       "name": "Förordningen om fastställande av omräknade belopp för energiskatt och koldioxidskatt för år 2016",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för energiskatt och koldioxidskatt för år 2016",
       "section": "skatt",
       "anchor": "1994:1776"
@@ -33461,7 +35351,7 @@
       "name": "Förordningen om fastställande av omräknade belopp för energiskatt på elektrisk kraft för år 2015",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för energiskatt på elektrisk kraft för år 2015",
       "section": "skatt",
       "anchor": "1994:1776"
@@ -33581,6 +35471,16 @@
       "anchor": "2016:1067"
     },
     {
+      "sfs": "2026:1860",
+      "name": "Förordningen om fastställande av omräknade belopp för skatt på kemikalier i viss elektronik för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknade belopp för skatt på kemikalier i viss elektronik för år 2027",
+      "section": "skatt",
+      "anchor": "2016:1067"
+    },
+    {
       "sfs": "2024:1061",
       "name": "Förordningen om fastställande av omräknade belopp för skatt på vissa nikotinhaltiga produkter för år 2025",
       "type": "förordning",
@@ -33597,6 +35497,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för skatt på vissa nikotinhaltiga produkter för år 2026",
+      "section": "skatt",
+      "anchor": "2018:696"
+    },
+    {
+      "sfs": "2026:1862",
+      "name": "Förordningen om fastställande av omräknade belopp för skatt på vissa nikotinhaltiga produkter för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknade belopp för skatt på vissa nikotinhaltiga produkter för år 2027",
       "section": "skatt",
       "anchor": "2018:696"
     },
@@ -33707,6 +35617,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för tobaksskatt för år 2026",
+      "section": "skatt",
+      "anchor": "2022:155"
+    },
+    {
+      "sfs": "2026:1863",
+      "name": "Förordningen om fastställande av omräknade belopp för tobaksskatt för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknade belopp för tobaksskatt för år 2027",
       "section": "skatt",
       "anchor": "2022:155"
     },
@@ -33990,6 +35910,16 @@
       "anchor": "1997:1137"
     },
     {
+      "sfs": "2026:1806",
+      "name": "Förordningen om fastställande av omräknade belopp för vägavgift för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknade belopp för vägavgift för år 2027",
+      "section": "skatt",
+      "anchor": "1997:1137"
+    },
+    {
       "sfs": "2018:1636",
       "name": "Förordningen om fastställande av omräknat belopp för avfallsskatt för år 2019",
       "type": "förordning",
@@ -34046,6 +35976,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om fastställande av omräknat belopp för avfallsskatt för år 2026",
+      "section": "skatt",
+      "anchor": "1999:673"
+    },
+    {
+      "sfs": "2026:1858",
+      "name": "Förordningen om fastställande av omräknat belopp för avfallsskatt för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknat belopp för avfallsskatt för år 2027",
       "section": "skatt",
       "anchor": "1999:673"
     },
@@ -34110,6 +36050,16 @@
       "anchor": "1994:1776"
     },
     {
+      "sfs": "2026:1859",
+      "name": "Förordningen om fastställande av omräknat belopp för energiskatt på elektrisk kraft för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknat belopp för energiskatt på elektrisk kraft för år 2027",
+      "section": "skatt",
+      "anchor": "1994:1776"
+    },
+    {
       "sfs": "2018:1635",
       "name": "Förordningen om fastställande av omräknat belopp för naturgrusskatt för år 2019",
       "type": "förordning",
@@ -34166,6 +36116,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om fastställande av omräknat belopp för naturgrusskatt för år 2026",
+      "section": "skatt",
+      "anchor": "1995:1667"
+    },
+    {
+      "sfs": "2026:1861",
+      "name": "Förordningen om fastställande av omräknat belopp för naturgrusskatt för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknat belopp för naturgrusskatt för år 2027",
       "section": "skatt",
       "anchor": "1995:1667"
     },
@@ -34349,6 +36309,16 @@
       "anchor": "2021:1256"
     },
     {
+      "sfs": "2026:1916",
+      "name": "Förordningen om gränsvärde för riskskatt för kreditinstitut för beskattningsår som påbörjas under 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om gränsvärde för riskskatt för kreditinstitut för beskattningsår som påbörjas under 2027",
+      "section": "skatt",
+      "anchor": "2021:1256"
+    },
+    {
       "sfs": "2006:1201",
       "name": "Förordningen om handläggning av vissa ärenden enligt dubbelbeskattningsavtalet mellan Sverige och Indien",
       "type": "förordning",
@@ -34442,7 +36412,7 @@
       "name": "Förordningen om inhämtande av vissa uppgifter på skatteområdet om kryptotillgångar",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om inhämtande av vissa uppgifter på skatteområdet om kryptotillgångar",
       "section": "skatt",
       "anchor": "2025:1377"
@@ -34855,6 +36825,16 @@
       "anchor": "1997:484"
     },
     {
+      "sfs": "2026:2132",
+      "name": "Förordningen om ränta för år 2027 enligt 4 a § lagen om dröjsmålsavgift",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta för år 2027 enligt 4 a lagen om dröjsmålsavgift",
+      "section": "skatt",
+      "anchor": "1997:484"
+    },
+    {
       "sfs": "1950:25",
       "name": "Förordningen om rätt att vid taxering för inkomst njuta avdrag för avgifter till Stiftelsen Trävaruindustriens konjunkturutjämningsfond, m.m.",
       "type": "förordning",
@@ -35043,6 +37023,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om skiktgräns för statlig inkomstskatt för beskattningsåret 2026",
+      "section": "skatt",
+      "anchor": "1999:1229"
+    },
+    {
+      "sfs": "2026:1919",
+      "name": "Förordningen om skiktgräns för statlig inkomstskatt för beskattningsåret 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om skiktgräns för statlig inkomstskatt för beskattningsåret 2027",
       "section": "skatt",
       "anchor": "1999:1229"
     },
@@ -35440,25 +37430,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om tillämpning av ett i ees-avtalet intaget protokoll om ömsesidigt bistånd i tullfrågor",
-      "section": "skatt"
-    },
-    {
-      "sfs": "2011:1553",
-      "name": "Förordningen om tillämpning av EU-förordning och avtal om administrativt samarbete och bedrägeribekämpning på mervärdesskatteområdet",
-      "type": "förordning",
-      "aliases": [],
-      "chaptered": false,
-      "check": "förordning om tillämpning av eu-förordning och avtal om administrativt samarbete och bedrägeribekämpning på mervärdesskatteområdet",
       "section": "skatt",
-      "anchor": "2011:1537"
+      "articleChapter": "K"
     },
     {
-      "sfs": "2012:331",
-      "name": "Förordningen om tillämpning av rådets förordning (EU) nr 3892004",
+      "sfs": "2026:1847",
+      "name": "Förordningen om tillämpning av EU-förordningar och avtal om administrativt samarbete och bedrägeribekämpning på området för indirekt skatt",
       "type": "förordning",
       "aliases": [],
       "chaptered": false,
-      "check": "om tillämpning av rådets förordning",
+      "check": "förordning om tillämpning av eu-förordningar och avtal om administrativt samarbete och bedrägeribekämpning på området för indirekt skatt",
       "section": "skatt"
     },
     {
@@ -36107,7 +38088,8 @@
       "aliases": [],
       "chaptered": false,
       "check": "kungörelse angående tillämpning av avtal den 29 januari 1968 mellan sverige och finland om viss tull- och skattefrihet vid byggande av gränsbroar m m",
-      "section": "skatt"
+      "section": "skatt",
+      "articleChapter": "K"
     },
     {
       "sfs": "1967:68",
@@ -36592,7 +38574,8 @@
       "aliases": [],
       "chaptered": false,
       "check": "lag med anledning av miljöskyddskonventionen den 19 februari 1974 mellan danmark finland norge och sverige",
-      "section": "miljo"
+      "section": "miljo",
+      "articleChapter": "K"
     },
     {
       "sfs": "1994:791",
@@ -37359,6 +39342,15 @@
       "section": "miljo"
     },
     {
+      "sfs": "2026:2121",
+      "name": "Lagen om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+      "section": "miljo"
+    },
+    {
       "sfs": "2011:345",
       "name": "Avgasreningsförordningen",
       "type": "förordning",
@@ -37561,6 +39553,16 @@
       "check": "förordning om beslutanderätt i vissa frågor enligt kungörelsen om tilläggslån till kulturhistoriskt värdefull bebyggelse",
       "section": "miljo",
       "anchor": "1996:1179"
+    },
+    {
+      "sfs": "2026:2123",
+      "name": "Förordningen om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": true,
+      "check": "förordning om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+      "section": "miljo",
+      "anchor": "2026:2121"
     },
     {
       "sfs": "2023:402",
@@ -37776,6 +39778,16 @@
       "chaptered": false,
       "check": "förordning om elstöd till konsumenter för oktober 2021-september 2022",
       "section": "miljo"
+    },
+    {
+      "sfs": "2026:2236",
+      "name": "Förordningen om elstöd till konsumenter för oktober-december 2026",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om elstöd till konsumenter för oktober-december 2026",
+      "section": "miljo",
+      "anchor": "2026:1281"
     },
     {
       "sfs": "2025:835",
@@ -39862,8 +41874,7 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om ikraftträdande av vissa lagar och förordningar med anledning av ändringar i avtalet om europeiska ekonomiska samarbetsområdet ees-avtalet m m",
-      "section": "jordbruk",
-      "anchor": "1976:298"
+      "section": "jordbruk"
     },
     {
       "sfs": "1997:969",
@@ -43011,6 +45022,15 @@
       "section": "trafik"
     },
     {
+      "sfs": "2026:2108",
+      "name": "Förordningen om ränta på körkortslån för 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta på körkortslån för 2027",
+      "section": "trafik"
+    },
+    {
       "sfs": "1977:774",
       "name": "Förordningen om rätt att bruka finländsk terrängskoter i Sverige",
       "type": "förordning",
@@ -44959,6 +46979,24 @@
       "section": "forsvar"
     },
     {
+      "sfs": "2026:1987",
+      "name": "Lagen om kommuners och regioners grundläggande beredskap",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag om kommuners och regioners grundläggande beredskap",
+      "section": "forsvar"
+    },
+    {
+      "sfs": "2026:2139",
+      "name": "Lagen om motståndskraft hos kritiska verksamhetsutövare",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag om motståndskraft hos kritiska verksamhetsutövare",
+      "section": "forsvar"
+    },
+    {
       "sfs": "1973:720",
       "name": "CECA-kungörelse",
       "type": "förordning",
@@ -45109,6 +47147,16 @@
       "check": "förordning om behandling av personuppgifter vid försvarsmakten",
       "section": "forsvar",
       "anchor": "2021:1171"
+    },
+    {
+      "sfs": "2026:1999",
+      "name": "Förordningen om behandling av personuppgifter vid Sveriges utrikes underrättelsetjänst",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": true,
+      "check": "förordning om behandling av personuppgifter vid sveriges utrikes underrättelsetjänst",
+      "section": "forsvar",
+      "anchor": "2026:1575"
     },
     {
       "sfs": "1982:517",
@@ -45735,6 +47783,16 @@
       "anchor": "1998:1705"
     },
     {
+      "sfs": "2026:1992",
+      "name": "Förordningen om kommuners och regioners grundläggande beredskap",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om kommuners och regioners grundläggande beredskap",
+      "section": "forsvar",
+      "anchor": "2026:1987"
+    },
+    {
       "sfs": "2006:637",
       "name": "Förordningen om kommuners och regioners åtgärder inför och vid extraordinära händelser i fredstid och höjd beredskap",
       "type": "förordning",
@@ -45800,6 +47858,16 @@
       "check": "förordning om militär grundutbildning",
       "section": "forsvar",
       "anchor": "1994:1809"
+    },
+    {
+      "sfs": "2026:2144",
+      "name": "Förordningen om motståndskraft hos kritiska verksamhetsutövare",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om motståndskraft hos kritiska verksamhetsutövare",
+      "section": "forsvar",
+      "anchor": "2026:2139"
     },
     {
       "sfs": "1990:923",
@@ -46674,6 +48742,16 @@
       "anchor": "2021:516"
     },
     {
+      "sfs": "2007:1074",
+      "name": "Förordningen med instruktion för Fideikommissnämnden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för fideikommissnämnden",
+      "section": "instruktioner",
+      "anchor": "1963:583"
+    },
+    {
       "sfs": "2023:910",
       "name": "Förordningen med instruktion för Finansinspektionen",
       "type": "förordning",
@@ -46812,6 +48890,16 @@
       "chaptered": false,
       "check": "förordning med instruktion för försäkringskassan",
       "section": "instruktioner"
+    },
+    {
+      "sfs": "2007:1075",
+      "name": "Förordningen med instruktion för Gentekniknämnden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för gentekniknämnden",
+      "section": "instruktioner",
+      "anchor": "1998:808"
     },
     {
       "sfs": "2007:855",
@@ -47235,6 +49323,16 @@
       "anchor": "2005:837"
     },
     {
+      "sfs": "2026:2215",
+      "name": "Förordningen med instruktion för Myndigheten för redovisning och revision",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för myndigheten för redovisning och revision",
+      "section": "instruktioner",
+      "anchor": "1999:1078"
+    },
+    {
       "sfs": "2025:1484",
       "name": "Förordningen med instruktion för Myndigheten för säkerhet och integritetsskydd",
       "type": "förordning",
@@ -47344,6 +49442,15 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning med instruktion för nordiska afrikainstitutet",
+      "section": "instruktioner"
+    },
+    {
+      "sfs": "2007:1076",
+      "name": "Förordningen med instruktion för Notarienämnden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för notarienämnden",
       "section": "instruktioner"
     },
     {
@@ -47491,6 +49598,26 @@
       "chaptered": false,
       "check": "förordning med instruktion för rymdstyrelsen",
       "section": "instruktioner"
+    },
+    {
+      "sfs": "2007:1078",
+      "name": "Förordningen med instruktion för Rättshjälpsmyndigheten",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för rättshjälpsmyndigheten",
+      "section": "instruktioner",
+      "anchor": "1996:1619"
+    },
+    {
+      "sfs": "2007:1079",
+      "name": "Förordningen med instruktion för Rättshjälpsnämnden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för rättshjälpsnämnden",
+      "section": "instruktioner",
+      "anchor": "1996:1619"
     },
     {
       "sfs": "2007:907",
@@ -48163,6 +50290,16 @@
       "section": "instruktioner"
     },
     {
+      "sfs": "2007:1081",
+      "name": "Förordningen med instruktion för Överklagandenämnden för nämndemannauppdrag",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för överklagandenämnden för nämndemannauppdrag",
+      "section": "instruktioner",
+      "anchor": "1971:289"
+    },
+    {
       "sfs": "2007:1348",
       "name": "Förordningen med instruktion för Överklagandenämnden för studiestöd",
       "type": "förordning",
@@ -48192,169 +50329,6 @@
       "section": "instruktioner"
     }
   ],
-  "fap": [
-    {
-      "id": "FAP 104-04",
-      "name": "Föreskrifter och allmänna råd om OC-spray (pepparspray)",
-      "code": "PMFS 2016:06",
-      "modified": "PMFS 2023:13",
-      "tags": [
-        "OC",
-        "OC-spray",
-        "pepparspray",
-        "försvarsspray",
-        "våldsanvändning",
-        "sanering",
-        "spray"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/2/",
-      "pdfUrl": "https://polisen.se/cbd117566a2bb00756459427ac0a347a/siteassets/forfattningssamling/fap-nummer/fap104-04-sammanstalld/",
-      "pdfVersion": "Sammanställd informationsversion"
-    },
-    {
-      "id": "FAP 776-01",
-      "name": "Föreskrifter och allmänna råd om utbildning i polisiär konflikthantering",
-      "code": "PMFS 2016:09",
-      "tags": [
-        "polisiär konflikthantering",
-        "PK",
-        "utbildning",
-        "instruktör",
-        "taktik",
-        "OC"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/2/",
-      "pdfUrl": "https://polisen.se/4ca6d1e3d93a966fe0102f302476b013/siteassets/forfattningssamling/fap-nummer/fap776-01-pmfs2016-09/",
-      "pdfVersion": "Grundföreskrift"
-    },
-    {
-      "id": "FAP 104-07",
-      "name": "Föreskrifter och allmänna råd om elchockvapen",
-      "code": "PMFS 2021:04",
-      "modified": "PMFS 2023:12",
-      "tags": [
-        "elchockvapen",
-        "taser",
-        "våldsanvändning"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/2/",
-      "pdfUrl": "https://polisen.se/c908c8b576d1206abd6e942631b7d0ec/siteassets/forfattningssamling/fap-nummer/fap104-07-sammanstalld/",
-      "pdfVersion": "Sammanställd informationsversion"
-    },
-    {
-      "id": "FAP 104-09",
-      "name": "Föreskrifter och allmänna råd om expanderbar batong",
-      "code": "PMFS 2019:05",
-      "tags": [
-        "batong",
-        "expanderbar batong",
-        "våldsanvändning"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/2/",
-      "pdfUrl": "https://polisen.se/36bd1843ce0c8f0fc0ab9c1f51777c25/siteassets/forfattningssamling/fap-nummer/fap104-09-pmfs2019-05/",
-      "pdfVersion": "Grundföreskrift"
-    },
-    {
-      "id": "FAP 104-06",
-      "name": "Föreskrifter och allmänna råd om distraktionsgranat",
-      "code": "PMFS 2019:04",
-      "modified": "PMFS 2023:11",
-      "tags": [
-        "distraktionsgranat",
-        "ljudgranat",
-        "insats"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/2/",
-      "pdfUrl": "https://polisen.se/da1b056ec284bffc4e3625088e684b38/siteassets/forfattningssamling/fap-nummer/fap104-06-sammanstalld/",
-      "pdfVersion": "Sammanställd informationsversion"
-    },
-    {
-      "id": "FAP 104-01",
-      "name": "Föreskrifter och allmänna råd om hjälpmedel för att stoppa fordon",
-      "code": "PMFS 2016:10",
-      "modified": "PMFS 2023:14",
-      "tags": [
-        "spikmatta",
-        "stoppa fordon",
-        "fordonsstopp",
-        "polislagen 10",
-        "fordon"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/2/",
-      "pdfUrl": "https://polisen.se/0adb9b17f281a48c9ad91c587affc72d/siteassets/forfattningssamling/fap-nummer/fap104-01-sammanstalld/",
-      "pdfVersion": "Sammanställd informationsversion"
-    },
-    {
-      "id": "FAP 102-01",
-      "name": "Föreskrifter och allmänna råd om polisarrester",
-      "code": "PMFS 2015:07",
-      "modified": "PMFS 2018:02",
-      "tags": [
-        "arrest",
-        "polisarrest",
-        "förvar",
-        "frihetsberövande"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/2/",
-      "pdfUrl": "https://polisen.se/8aa56c5ea9910290850b9bbf96dda2e9/siteassets/forfattningssamling/fap-nummer/fap102-01-sammanstalld/",
-      "pdfVersion": "Sammanställd informationsversion"
-    },
-    {
-      "id": "FAP 261-01",
-      "name": "Föreskrifter och allmänna råd om ordningsbot",
-      "code": "PMFS 2020:09",
-      "tags": [
-        "ordningsbot",
-        "böter",
-        "trafik",
-        "bot"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/2/",
-      "pdfUrl": "https://polisen.se/857e3733dc008e475b2dda20f704b4a6/siteassets/forfattningssamling/fap-nummer/fap261-01-pmfs2020-09/",
-      "pdfVersion": "Grundföreskrift"
-    },
-    {
-      "id": "FAP 104-05",
-      "name": "Föreskrifter och allmänna råd om hantering av statliga myndigheters skjutvapen",
-      "code": "PMFS 2026:10",
-      "tags": [
-        "skjutvapen",
-        "tjänstevapen",
-        "hantering av vapen"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/",
-      "pdfUrl": "https://polisen.se/a493dd1df2c7c1e9cefb30a29216c0fe/siteassets/forfattningssamling/fap-nummer/fap104-05-pmfs2026-10/",
-      "pdfVersion": "Grundföreskrift"
-    },
-    {
-      "id": "FAP 761-01",
-      "name": "Föreskrifter om aspirantutbildning",
-      "code": "PMFS 2024:05",
-      "tags": [
-        "polisaspirant",
-        "aspirant",
-        "polisutbildning"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/",
-      "pdfUrl": "https://polisen.se/e264ff479d1fedaf1e569be8db77cfef/siteassets/forfattningssamling/fap-nummer/fap761-01-pmfs-2024-05/",
-      "pdfVersion": "Grundföreskrift"
-    },
-    {
-      "id": "FAP 473-01",
-      "name": "Föreskrifter och allmänna råd om upptagning av biometriska underlag och signalement",
-      "code": "PMFS 2025:08",
-      "tags": [
-        "biometri",
-        "fingeravtryck",
-        "signalement",
-        "fotografering"
-      ],
-      "url": "https://polisen.se/lagar-och-regler/polismyndighetens-forfattningssamling/",
-      "pdfUrl": "https://polisen.se/3b729d5ef32fac1f58aa69bfcb641ff7/siteassets/forfattningssamling/fap-nummer/fap473-01-pmfs2025-08/",
-      "pdfVersion": "Grundföreskrift"
-    }
-  ],
-  "fapCheckedAt": "2026-10-25",
   "sections": [
     {
       "id": "grundlagar",
@@ -48375,6 +50349,14 @@
     {
       "id": "polis",
       "name": "Polis, ordning och säkerhet"
+    },
+    {
+      "id": "pmfs",
+      "name": "Polismyndighetens föreskrifter och allmänna råd (FAP)"
+    },
+    {
+      "id": "afs",
+      "name": "Åklagarmyndighetens föreskrifter och allmänna råd (ÅFS)"
     },
     {
       "id": "forvaltning",
@@ -48430,9 +50412,10 @@
     }
   ],
   "coverage": {
-    "all": 5514,
-    "laws": 1768,
-    "regs": 3423,
-    "date": "2026-10-26"
-  }
+    "all": 5557,
+    "laws": 1772,
+    "regs": 3455,
+    "date": "2026-12-26"
+  },
+  "foreskrifterCheckedAt": "2026-12-29"
 }

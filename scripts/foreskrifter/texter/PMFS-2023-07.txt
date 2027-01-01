@@ -1,0 +1,50 @@
+@title Polismyndighetens föreskrifter om förfarande vid avveckling av egendom som tagits i beslag, förverkats eller tagits i förvar
+@decided beslutade den 20 oktober 2023.
+@note Grundförfattning: PMFS 2023:7
+@note Ändringsförfattning som förts in: PMFS 2024:10
+@preamble
+Polismyndigheten föreskriver, i samråd med Säkerhetspolisen, följande med stöd av 1 § förordningen (2004:1319) om förfarande med förverkad egendom och hittegods m.m. och 20 § första stycket 7 polisförordningen (2014:1104).
+
+# Tillämpningsområde   <<B14.0>>
+
+§ 1 {PMFS 2024:10}
+Dessa föreskrifter reglerar Polismyndighetens och Säkerhetspolisens förfarande vid avveckling av egendom som tagits i beslag, förverkats eller tagits i förvar. Föreskrifterna ska inte tillämpas på penningmedel som ska betalas ut till målsäganden enligt 36 kap. 22 § brottsbalken.
+
+# Avveckling av förverkad egendom och hittegods m.m.   <<B14.0>>
+
+§ 2
+Kungörande enligt 2, 2 a och 2 b §§ i lagen (1974:1066) om förfarande med förverkad egendom och hittegods m.m. ska ske genom annons i Post- och inrikes tidningar.
+
+§ 3
+Innan polisen tillämpar 4 § lagen (1974:1066) om förfarande med förverkad egendom och hittegods m.m. ska försök att klarlägga vem som äger egendomen göras.
+
+Försäljning av egendom ska ske genom avtalspart eller ett öppet anbudsförfarande och med en marknadsmässig prissättning. Värdering ska göras med anlitande av en värderingsman.
+
+§ 4
+När förverkad eller förvarstagen egendom med ett uppskattat värde över en tjugondel av prisbasbeloppet enligt socialförsäkringsbalken (2010:110) ska förstöras enligt 6 § andra meningen lagen (1974:1066) om förfarande med förverkad egendom och hittegods m.m. ska detta ske i närvaro av minst två anställda.
+
+§ 5
+Kontanter i svensk valuta som tillfallit staten ska tillsammans med upplupen ränta sättas in på ett konto som är kopplat till statens centralkonto i Riksbanken.
+
+§ 6
+Kontanter i utländsk valuta som tillfallit staten ska växlas till svensk valuta. Beloppet ska sättas in på ett konto som är kopplat till statens centralkonto i Riksbanken.
+
+Värdepapper som tillfallit staten ska lämnas till bank för försäljning. Betalningen ska sättas in på ett konto som är kopplat till statens centralkonto i Riksbanken.
+
+§ 7
+De åtgärder som vidtas enligt 2–6 §§ ska registreras i beslagsliggaren.
+
+# Undantag   <<B14.0>>
+
+§ 8
+Polismyndigheten får besluta om undantag från dessa föreskrifter om det finns särskilda skäl.
+
+@transitions PMFS 2023:7
+1. Dessa föreskrifter träder i kraft den 1 november 2023.
+
+2. Genom föreskrifterna upphävs Polismyndighetens föreskrifter och allmänna råd (PMFS 2017:4) om förfarande med egendom som tagits i beslag, förverkats eller tagits i förvar, FAP 102-2.
+
+@transitions PMFS 2024:10
+Dessa föreskrifter träder i kraft den 8 november 2024.
+
+@signature På Polismyndighetens vägnar / ANDERS THORNBERG / Ulf Malmqvist / (Nationella operativa avdelningen)

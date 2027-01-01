@@ -25,9 +25,12 @@ CAP=re.compile(r'<a\s+name="K(\d+[a-z]?)"[^>]*>\s*\d+\s*[a-z]?\s*kap\.\s*(.*?)</
 PAR=re.compile(r'<a\s+class="paragraf"\s+name="(?:K(\d+[a-z]?))?P(\d+[a-z]?)"[^>]*>\s*<b>\s*(\d+\s*[a-z]?)\s*§\s*</b>\s*</a>',re.I|re.S)
 HEAD=re.compile(r'<h4\b[^>]*>(.*?)</h4>',re.I|re.S)
 # Riksdagen markerar lydelser med t.ex. "/Träder i kraft I:2027-01-01/" först i paragrafen.
-MARK=re.compile(r'^/\s*(Träder i kraft I|Upphör att gälla U)\s*:\s*([^/\n]*?)\s*/\s*',re.I)
+# "/Ny beteckning 4 § U:2027-01-01/": bestämmelsen flyttas till ett annat nummer och upphör på det gamla.
+MARK=re.compile(r'^/\s*(Träder i kraft I|Upphör att gälla U|Ny beteckning\b[^/\n:]*?\bU)\s*:\s*([^/\n]*?)\s*/\s*',re.I)
 # Markeringar för rubriker och kapitel hamnar i föregående paragrafs text och tas bort därifrån.
-NOTE=re.compile(r'\s*/\s*(?:Rubriken|Kapitlet)\s+(?:träder i kraft|upphör att gälla)[^/\n]*/\s*',re.I)
+NOTE=re.compile(r'\s*/\s*(?:Rubriken|Kapitlet)\s+(?:träder i kraft|upphör att gälla)[^/\n]*(?:/|$)\s*',re.I|re.M)
+# En märkning sist i en paragraf hör till rubriken efter den.
+TAIL=re.compile(r'\n\s*/\s*(?:Träder i kraft I|Upphör att gälla U)\s*:[^/\n]*(?:/|$)\s*$',re.I)
 AMEND=re.compile(r'(?:(?<=[.\n])|^)\s*((?:Lag|Förordning)\s*\((\d{4}:\d+)\)\.?)\s*$')
 REPEALED=re.compile(r'^(?:Kapitlet\s+)?(?:Har upphävts|Har upphört att gälla|Upphävd|Ny beteckning)\b',re.I)
 LEGACY_SPLIT="\n\nALTERNATIV LYDELSE – KONTROLLERA IKRAFTTRÄDANDE:\n"
@@ -36,7 +39,7 @@ DATE=re.compile(r'\d{4}-\d{2}-\d{2}')
 TRANSITIONS=re.compile(r'\n\s*(?:Ikraftträdande- och )?[ÖO]vergångsbestämmelser\s*\n')
 TRANSITION_SFS=re.compile(r'^(\d{4}:\d+(?: \d)?)\s*$',re.M)
 LONG_PARAGRAPH=15000
-def slug(sfs):return sfs.replace(":","-").replace(" ","-")
+def slug(sfs):return sfs.replace(":","-").replace(" ","-").replace("Å","A")
 def clear(s):
     s=re.sub(r"<br\s*/?>","\n",s,flags=re.I)
     s=re.sub(r"</?(?:p|div|li|ol|ul)\b[^>]*>","\n",s,flags=re.I)
@@ -72,7 +75,7 @@ def version(raw):
         if not m:break
         out["inForce" if m[1].lower().startswith("träder") else "expires"]=when(m[2])
         text=text[m.end():]
-    text=tidy(NOTE.sub("\n\n",text))
+    text=tidy(TAIL.sub("",tidy(NOTE.sub("\n\n",text))))
     # Källan har ibland flera markeringar efter varandra ("Förordning (2022:1480). Förordning (2024:1200)."):
     # alla tas bort ur texten och den senaste blir ändringsuppgiften.
     found=[]
@@ -146,7 +149,7 @@ def num(s):
     if not m:raise ValueError("bad section "+s)
     return m[1]+(" "+m[2] if m[2] else "")
 CHAPLABEL=re.compile(r'^\s*/\s*Kapitlet\s+(träder i kraft|upphör att gälla)\s*(?:I|U)?\s*:\s*([^/\n]*?)\s*/\s*',re.I)
-CHAPLABEL_END=re.compile(r'/\s*Kapitlet\s+(träder i kraft|upphör att gälla)\s*(?:I|U)?\s*:\s*([^/\n]*?)\s*/\s*$',re.I)
+CHAPLABEL_END=re.compile(r'/\s*Kapitlet\s+(träder i kraft|upphör att gälla)\s*(?:I|U)?\s*:\s*([^/\n]*?)\s*/?\s*$',re.I)
 def chapter_labels(caps):
     """Ett kapitel som i sin helhet träder i kraft eller upphör vid en viss tidpunkt: varje paragraf i kapitlet
     får samma markering som om den stod vid paragrafen, så att den kommande lydelsen inte visas som gällande."""
@@ -181,6 +184,10 @@ def finish(caps):
     caps=[c for c in caps if any(p["type"]=="para" for p in c["items"])]
     if gone and caps:caps[0]["_repealedChapters"]=gone
     for c in caps:
+        # Rader som bara är en märkning ("/Rubriken träder i kraft I:2027-01-01/") är inga rubriker.
+        for x in c["items"]:
+            if x["type"]=="heading":x["text"]=re.sub(r"\s*/[^/\n]*(?:träder i kraft|upphör att gälla)[^/\n]*(?:/|$)\s*"," ",x["text"],flags=re.I).strip()
+        c["items"]=[x for x in c["items"] if x["type"]!="heading" or x["text"]]
         c["items"]=[build_para(x["number"],x["raw"]) if x["type"]=="para" else x for x in c["items"]]
         waiting=[]
         for p in c["items"]:
@@ -211,7 +218,10 @@ def orphan(cur,text,heading=None):
     add(cur,num(m[1]),body);return True
 HEAD2=re.compile(r'<h2\b[^>]*>(.*?)</h2>',re.I|re.S)
 # Riksdagsordningens tilläggsbestämmelser: "Tilläggsbestämmelse 4.3.1" följt av texten.
-TB=re.compile(r"^\s*Tilläggsbestämmelse\s+(\d+(?:\.\d+)+)\s*$")
+# Numret kan följas av en märkning: "13.23.2 /Träder i kraft I:2027-04-01/" eller "/Ny beteckning 13.11 a.1 U:2027-01-01/".
+TB=re.compile(r"^\s*Tilläggsbestämmelse\s+(\d+(?:\s[a-z](?=\.))?(?:\.\d+(?:\s[a-z](?=\.))?)+)\s*(/[^/\n]+/)?\s*$")
+def tb_label(label):
+    return re.sub(r"^/\s*Ny beteckning\b.*?U:","/Upphör att gälla U:",label)+" " if label else ""
 def plain_block(cur,text,heading=None):
     """Text utan paragrafankare i källan ("Registreringsmyndighet\n1 § Bolagsverket …" direkt efter en kapitel-
     rubrik): rader som börjar med "N §" blir paragrafer och korta rader före dem rubriker. Används bara när texten
@@ -227,7 +237,10 @@ def plain_block(cur,text,heading=None):
         t=TB.match(l)
         if t:
             for h in pend:cur["items"].append({"type":"heading","text":h,"editorial":False})
-            pend=[];cur["items"].append({"type":"para","number":t[1],"raw":[""]});para=cur["items"][-1];continue
+            pend=[];para=next((x for x in cur["items"] if x["type"]=="para" and x["number"]==t[1]),None)
+            if para:para["raw"].append(tb_label(t[2]))
+            else:para={"type":"para","number":t[1],"raw":[tb_label(t[2])]};cur["items"].append(para)
+            continue
         m=re.match(r"^\s*(\d+\s*[a-z]?)\s*§\s+(.*)$",l)
         if m:
             for h in pend:cur["items"].append({"type":"heading","text":h,"editorial":False})
@@ -247,6 +260,48 @@ def annex_html(fragment):
     return re.sub(r"[ \t]*\r","",clear(re.sub(r"</h[234]>","\n\n",re.sub(r"<h[234]\b[^>]*>","\n\n",fragment,flags=re.I),flags=re.I)))
 def chapter_no(n):
     m=re.match(r"\d+",str(n or ""));return int(m.group()) if m else None
+# Paragrafer som saknar ankare i källan. TAGS är de taggar som kan stå mellan numret, märkningen och texten.
+TAGS=r'(?:\s|&nbsp;|</?(?:i|b|br|p)\b[^>]*>)*'
+LABELLED=re.compile(r'(?m)(?:^|(?<=>))[ \t]*(\d+[ \t]*[a-z]?)[ \t]*(§)?\.?'+TAGS+r'(/{1,2}[ \t]*(?:Träder i kraft I|Upphör att gälla U|Ny beteckning\b[^/:]{1,40}?\bU):[^/]{1,120}/)'+TAGS+r'(§)?')
+# En rad följd av en ny rad med paragraf- eller kapitelnummer hör till en innehållsförteckning (<pre>).
+UNLABELLED=re.compile(r'((?:</a></p>|</h[34]>|</pre>)\s*|<pre>\s*)(\d+[ \t]*[a-z]?)[ \t]*§\.?(?=\s+(?:\d+[ \t]*(?:mom|kap)\.|[A-ZÅÄÖ]))(?![^<]*</pre>\s*<pre>\s*\d+(?:--\d+)?\s*(?:§|kap\.))')
+ADDED_HEAD=re.compile(r'(</a></p>\s*)(?:<pre>\s*)?([A-ZÅÄÖ][^<>\r\n\t0-9.:;,|]{2,90}?)\s*(?:</pre>\s*)?(?:<p><a name="[^"]*"></a></p>\s*)?(?=<a class="paragraf" name="[^"]*" data-added>)')
+def follows(n,prev):
+    """Kommer paragraf n direkt efter prev (3 → 3 a, 3 a → 3 b, 3 eller 3 b → 4)?"""
+    a,b=(re.fullmatch(r"(\d+) ?([a-z]?)",x) for x in (n,prev))
+    if int(a[1])==int(b[1]):return a[2]==(chr(ord(b[2])+1) if b[2] else "a")
+    return int(a[1])==int(b[1])+1 and not a[2]
+def anchor_paragraphs(source):
+    """Ger paragrafer som står som vanlig text i källan samma ankare som de andra, så att de inte hamnar i
+    föregående paragraf eller bland rubrikerna. Gäller tre fall: "28 § /Upphör att gälla U:…/ Text" (även
+    "6 /Träder i kraft I:…/ § Text"), en inledande "1 §" utan ankare, och ett stycke som börjar med
+    det paragrafnummer som saknas i ordningen."""
+    tag=lambda n:'<a class="paragraf" name="P'+num(n).replace(" ","")+'" data-added><b>'+num(n)+' §</b></a> '
+    source=LABELLED.sub(lambda m:tag(m[1])+m[3].replace("//","/")+" " if m[2] or m[4] else m[0],source)
+    first=PAR.search(source);cap=CAP.search(source)
+    head=source[:min([m.start() for m in (first,cap) if m] or [len(source)])]
+    m=re.search(r'(?m)^[ \t]*1[ \t]*§\.?(?=\s+\S)',head)
+    if m and not (first and num(first[3])=="1"):
+        # Märkningen före "1 §" gäller hela författningen och står kvar där den läses.
+        source=source[:m.start()]+tag("1")+source[m.end():]
+    elif not m and first and num(first[3])=="2" and len(clear(head))>=60 and not re.search(r"</h[1-6]>|/\s*(?:Träder|Upphör)|följande",head):
+        # Första paragrafen saknar både nummer och ankare, men nästa är 2 §.
+        source=tag("1")+source
+    elif not m and first and num(first[3])=="1" and (old:=re.search(r"(?:<i>\s*)?/\s*Upphör att gälla U:",head)) and re.match(TAGS+r"/\s*Träder i kraft I:",source[first.end():]):
+        # Den gällande lydelsen av första paragrafen är onumrerad och den kommande har numret.
+        source=source[:old.start()]+tag("1")+source[old.start():]
+    marks=sorted([(m.start(),"cap",None) for m in CAP.finditer(source)]+[(m.start(),"para",num(m[3])) for m in PAR.finditer(source)])
+    out=[];at=0
+    for m in UNLABELLED.finditer(source):
+        before=[x for x in marks if x[0]<m.start()]
+        if not before or before[-1][1]!="para":continue
+        start=max([x[0] for x in before if x[1]=="cap"] or [0]);end=min([x[0] for x in marks if x[0]>m.start() and x[1]=="cap"] or [len(source)])
+        n=num(m[2])
+        if n in [x[2] for x in marks if start<=x[0]<end] or not follows(n,before[-1][2]):continue
+        marks=sorted(marks+[(m.start(),"para",n)])
+        out+=[source[at:m.end(1)],tag(n)];at=m.end()
+    # Rubriken före en sådan paragraf står också som vanlig text.
+    return ADDED_HEAD.sub(r"\1<h4>\2</h4>","".join(out)+source[at:])
 def parse_html(source):
     match=re.search(r"<hr\b[^>]*>",source,re.I)
     if match:source=source[match.end():]
@@ -280,6 +335,7 @@ def parse_html(source):
             h=clear(m[1])
             if h and len(h)<200:out.append((m.start(),m.end(),"division","",h))
         return sorted(out,key=lambda x:x[0])
+    source=anchor_paragraphs(source)
     markers=find_markers(source)
     # Text med rubriker efter lagens sista paragraf (t.ex. en konvention på franska med "Article 2" som rubriker)
     # är en bilaga, inte rubriker utan text.
@@ -383,7 +439,7 @@ def parse_html(source):
                     cur={"number":key,"title":"","items":[]};chapters.append(cur)
             if division and key=="0":cur["items"].append({"type":"heading","text":division,"editorial":False});division=None
             text=clear(source[end:nxt])
-            tbm=re.search(r"\n\s*Tilläggsbestämmelse\s+\d+(?:\.\d+)+\s*\n",text)
+            tbm=re.search(r"\n\s*Tilläggsbestämmelse\s+\d[\d. a-z]*\s*(?:/[^/\n]+/\s*)?\n",text)
             if tbm:
                 add(cur,value,text[:tbm.start()].rstrip());plain_block(cur,text[tbm.start():]);continue
             hidden=re.search(r"\n\s*(\d+\s*[a-z]?)\s*kap\.[ \t]*([^\n]{0,150})(?:\n|$)",text)
@@ -556,28 +612,53 @@ def write_report(report,fail,repealed=()):
     print(text)
     if target:Path(target).write_text(text+"\n",encoding="utf-8")
 HISTORY=ROOT/"data/history";CHANGES=ROOT/"data/changes.json"
-def current_text(item):
-    """Den lydelse som gäller i dag (samma regel som appen): utan kommande- eller upphörandemarkering."""
-    today=dt.date.today().isoformat()
-    for v in item.get("versions") or [item]:
-        f=(v.get("inForce") or {}).get("date");e=(v.get("expires") or {}).get("date")
-        if v.get("superseded") or (v.get("inForce") and (not f or f>today)) or (e and e<=today):continue
-        return v
-    return None
+def timeline(item,today=None):
+    """De lydelser som har börjat gälla, äldst först: [(lydelse, slutdatum eller None)]. Samma regel som appen
+    (assets/law-model.js): en lydelse gäller tills den upphör eller tills nästa träder i kraft."""
+    today=today or dt.date.today().isoformat()
+    start=lambda v:(v.get("inForce") or {}).get("date") or ""
+    vs=[v for v in item.get("versions") or [item] if not v.get("superseded") and (not v.get("inForce") or "0"<start(v)<=today)]
+    vs.sort(key=lambda v:(start(v),amendment_key(v["amendedBy"]) if v.get("amendedBy") else (0,0)))
+    out=[]
+    for i,v in enumerate(vs):
+        ends=[d for d in ((v.get("expires") or {}).get("date"),start(vs[i+1]) if i+1<len(vs) else None) if d and d<=today]
+        out.append((v,min(ends) if ends else None))
+    return out
+def current_text(item,today=None):
+    """Den lydelse som gäller i dag, eller None."""
+    return next((v for v,end in reversed(timeline(item,today)) if end is None),None)
 def record_history(sfs,name,old,new):
     """Sparar lydelser som ersätts (data/history/<sfs>.json) och en ändringslogg (data/changes.json),
     så att appen kan visa lydelsen vid ett visst datum och vad som är nytt sedan förra månaden."""
     today=dt.date.today().isoformat()
     a,b=paragraphs(old),paragraphs(new)
-    added=[k for k in b if k not in a];removed=[k for k in a if k not in b];changed=[]
+    # Är ingen ny ändring inarbetad beror skillnader på hur texten har tolkats, inte på att lagen har ändrats.
+    reparsed=old is not None and old.get("parser")!=new.get("parser")
+    amended=old is None or old.get("amendedTo")!=new.get("amendedTo") or (not reparsed and old.get("latestAmendment")!=new.get("latestAmendment"))
+    logged=amended and not reparsed
+    added=[k for k in b if k not in a] if logged else [];removed=[k for k in a if k not in b] if logged else [];changed=[]
+    same=lambda x,y:re.sub(r"\s+","",x)==re.sub(r"\s+","",y)
     hist_file=HISTORY/(slug(sfs)+".json")
     hist=json.loads(hist_file.read_text(encoding="utf-8")) if hist_file.exists() else []
+    known={(h["chapter"],h["number"],h["text"],h["until"]) for h in hist}
+    def keep(k,v,until):
+        if (k[0],k[1],v["text"],until) in known:return False
+        known.add((k[0],k[1],v["text"],until))
+        hist.append({"chapter":k[0],"number":k[1],"text":v["text"],"amendedBy":v.get("amendedBy"),"until":until});return True
     for k in b:
         if k not in a:continue
-        before,after=current_text(a[k]),current_text(b[k])
-        if before and after and before["text"]!=after["text"]:
-            changed.append(k)
-            hist.append({"chapter":k[0],"number":k[1],"text":before["text"],"amendedBy":before.get("amendedBy"),"until":today})
+        # Lydelser som ligger kvar med sina datum behöver inte sparas en gång till.
+        still=[v["text"] for v in b[k].get("versions") or [b[k]] if not v.get("superseded")];hit=False
+        # Lydelser som löpt ut sedan förra importen och som källan inte längre har kvar.
+        for v,end in timeline(a[k],today):
+            if end and not any(same(v["text"],t) for t in still):hit=keep(k,v,end) or hit
+        before,after=current_text(a[k],today),current_text(b[k],today)
+        if amended and before and after and not same(before["text"],after["text"]):
+            hit=True
+            if not any(same(before["text"],t) for t in still):
+                since=(after.get("inForce") or {}).get("date") or ""
+                keep(k,before,since if since>((before.get("inForce") or {}).get("date") or "") else today)
+        if hit:changed.append(k)
     for k in removed:
         before=current_text(a[k])
         if before:hist.append({"chapter":k[0],"number":k[1],"text":before["text"],"amendedBy":before.get("amendedBy"),"until":today})
@@ -612,7 +693,7 @@ def missing_words(source_html,doc):
     have=flat(" ".join(str(p) for p in parts if p))
     lost=[]
     for line in text.split("\n"):
-        l=re.sub(r"/\s*(?:Träder|Upphör|Rubriken|Kapitlet|Ersätts)[^/\n]{0,160}(?:/|$)","",line)
+        l=re.sub(r"/\s*(?:Träder|Upphör|Rubriken|Kapitlet|Ersätts|Ny beteckning)[^/\n]{0,160}(?:/|$)","",line)
         l=re.sub(r"(?:\s*(?:Lag|Förordning|Kungörelse)\s*\(\d{4}:\d+\)\s*\.?)+\s*$","",l)
         l=re.sub(r"^\s*\d+\s*[a-z]?\s*(?:§|kap\.)\s*","",l)
         if TB.match(l):continue
@@ -649,12 +730,26 @@ def fetch(sfs):
             except Exception:
                 if attempt==2:raise
                 time.sleep(attempt+1)
+EXCLUDED=ROOT/"data/excluded.json"
+def drop_repealed(catalog,gone):
+    """Tar bort upphävda författningar ur katalogen och antecknar dem i data/excluded.json, så att de inte läggs in igen.
+    En balk med anslutande författningar ligger kvar dold tills dess författningar har placerats om för hand."""
+    parents={l.get("parent") for l in catalog["laws"]}
+    out={s:why for s,why in gone.items() if s not in parents}
+    if not out:return
+    catalog["laws"]=[l for l in catalog["laws"] if l["sfs"] not in out]
+    for l in catalog["laws"]:
+        if l.get("anchor") in out:l.pop("anchor")
+    excluded=json.loads(EXCLUDED.read_text(encoding="utf-8")) if EXCLUDED.exists() else {}
+    excluded.update(out)
+    EXCLUDED.write_text(json.dumps(dict(sorted(excluded.items())),ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
 def run():
-    catalog=json.loads(CATALOG.read_text(encoding="utf-8"));changed=False;fail=[];report=[];repealed=[];completeness={}
+    catalog=json.loads(CATALOG.read_text(encoding="utf-8"));changed=False;fail=[];report=[];repealed=[];gone={};completeness={}
     # ONLY=new hämtar bara författningar som ännu saknar lagtext; ONLY=2010:1932,2011:154 bara de angivna.
     only=os.environ.get("ONLY","").strip()
+    # Myndighetsföreskrifterna (typ "föreskrift", PMFS och ÅFS) läggs in av scripts/foreskrifter/to_lagbok.py.
     # Konventionerna (typ "konvention") byggs av scripts/conventions.py ur lagarnas bilagor och hämtas inte här.
-    metas=[m for m in catalog["laws"] if m["type"]!="konvention"]
+    metas=[m for m in catalog["laws"] if m["type"] not in ("konvention","föreskrift")]
     if only=="new":metas=[m for m in metas if not (OUT/(slug(m["sfs"])+".json")).exists()]
     elif only:metas=[m for m in metas if m["sfs"] in set(x.strip() for x in only.split(","))]
     # Hämtningen sker parallellt; tolkningen sker i katalogens ordning.
@@ -676,7 +771,7 @@ def run():
             repeal_at=check_in_force(doc)
             chs=parse_html(doc.get("html") or "")
             method="HTML"
-            if count(chs)<MIN.get(id,5):
+            if count(chs)<MIN.get(id,1):
                 chs=parse_text(doc.get("text") or "");method="TEXT"
             if count(chs)==0:
                 chs=parse_plain(doc.get("html") or "");method="PLAIN"
@@ -707,7 +802,7 @@ def run():
             print(id,"REPEALED",ex,file=sys.stderr)
             f=OUT/(slug(id)+".json")
             if f.exists():f.unlink()
-            if meta.get("available") is not False:meta["available"]=False;changed=True
+            meta["available"]=False;gone[id]=(str(ex)+" · "+meta["name"])[:120];changed=True
             repealed.append(id+" ("+meta["name"]+"): "+str(ex))
             continue
         except Exception as ex:
@@ -718,6 +813,7 @@ def run():
             continue
         if meta.get("available") is False:
             meta.pop("available");changed=True
+    drop_repealed(catalog,gone)
     if changed:
         catalog["generated"]=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
         CATALOG.write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

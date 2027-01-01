@@ -1,0 +1,6262 @@
+[
+{
+"date": "2026-12-26",
+"sfs": "1974:152",
+"name": "Regeringsformen",
+"new": false,
+"amendedBy": "2026:1894",
+"added": [
+[
+"16",
+"1"
+],
+[
+"16",
+"2"
+],
+[
+"16",
+"3"
+],
+[
+"16",
+"4"
+],
+[
+"16",
+"5"
+]
+],
+"changed": [
+[
+"15",
+"16"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2014:801",
+"name": "Riksdagsordningen",
+"new": false,
+"amendedBy": "2026:2176",
+"added": [
+[
+"13",
+"11 a"
+],
+[
+"13",
+"13.11 a.1"
+],
+[
+"13",
+"13.14 a.1"
+],
+[
+"13",
+"25"
+]
+],
+"changed": [
+[
+"13",
+"13.14.1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1973:188",
+"name": "Lagen om arrendenämnder och hyresnämnder",
+"new": false,
+"amendedBy": "2026:2179",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1998:808",
+"name": "Miljöbalken",
+"new": false,
+"amendedBy": "2026:2122",
+"added": [
+[
+"6",
+"33 a"
+],
+[
+"15",
+"51 a"
+],
+[
+"26",
+"4 a"
+],
+[
+"26",
+"22 c"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:845",
+"name": "Artskyddsförordningen",
+"new": false,
+"amendedBy": "2026:1504",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"4 a"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"12"
+],
+[
+"0",
+"13"
+],
+[
+"0",
+"13 a"
+],
+[
+"0",
+"15"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2011:13",
+"name": "Miljötillsynsförordningen",
+"new": false,
+"amendedBy": "2026:1799",
+"added": [],
+"changed": [
+[
+"2",
+"19"
+],
+[
+"2",
+"30"
+],
+[
+"2",
+"32"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2010:1855",
+"name": "Förordningen om beräkning av effektiv ränta vid konsumentkrediter",
+"new": false,
+"amendedBy": "2026:1031",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2010:1856",
+"name": "Förordningen om formulär för förhandsinformation vid konsumentkrediter",
+"new": false,
+"amendedBy": "2026:1032",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2018:479",
+"name": "Förordningen om näringsidkares upplysningsskyldighet vid marknadsföring av konsumentkrediter",
+"new": false,
+"amendedBy": "2026:1036",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:1034",
+"name": "Förordningen om standardiserat EU-faktablad och beräkning av effektiv ränta vid bostadskrediter",
+"new": false,
+"amendedBy": "2026:1035",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1978:599",
+"name": "Lagen om avbetalningsköp mellan näringsidkare m.fl.",
+"new": false,
+"amendedBy": "2026:1014",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2005:59",
+"name": "Lagen om distansavtal och avtal utanför affärslokaler",
+"new": false,
+"amendedBy": "2026:1018",
+"added": [],
+"changed": [
+[
+"2",
+"16"
+],
+[
+"3",
+"7"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1962:700",
+"name": "Brottsbalken",
+"new": false,
+"amendedBy": "2026:1976",
+"added": [
+[
+"4",
+"1 c"
+],
+[
+"26",
+"4 c"
+],
+[
+"26",
+"4 d"
+]
+],
+"changed": [
+[
+"25",
+"9"
+],
+[
+"29",
+"7"
+],
+[
+"30",
+"11"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1999:1134",
+"name": "Förordningen om belastningsregister",
+"new": false,
+"amendedBy": "2026:2220",
+"added": [],
+"changed": [
+[
+"0",
+"11"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2017:630",
+"name": "Lagen om åtgärder mot penningtvätt och finansiering av terrorism",
+"new": false,
+"amendedBy": "2026:1075",
+"added": [],
+"changed": [
+[
+"1",
+"2"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1942:740",
+"name": "Rättegångsbalken",
+"new": false,
+"amendedBy": "2026:2177",
+"added": [
+[
+"3",
+"6 b"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2015:744",
+"name": "Förordningen med instruktion för Ekobrottsmyndigheten",
+"new": false,
+"amendedBy": "2026:1757",
+"added": [],
+"changed": [
+[
+"0",
+"9"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1947:948",
+"name": "Förundersökningskungörelsen",
+"new": false,
+"amendedBy": "2026:1897",
+"added": [
+[
+"0",
+"19 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2020:172",
+"name": "Förordningen om hemlig dataavläsning",
+"new": false,
+"amendedBy": "2026:2083",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2009:1237",
+"name": "Förordningen om timkostnadsnorm inom rättshjälpsområdet",
+"new": false,
+"amendedBy": "2026:1846",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2003:1156",
+"name": "Lagen om överlämnande från Sverige enligt en europeisk arresteringsorder",
+"new": false,
+"amendedBy": "2026:2193",
+"added": [
+[
+"5",
+"5 a"
+],
+[
+"5",
+"5 b"
+],
+[
+"5",
+"5 c"
+]
+],
+"changed": [
+[
+"2",
+"4"
+],
+[
+"2",
+"5"
+],
+[
+"2",
+"6"
+],
+[
+"4",
+"3"
+],
+[
+"5",
+"3"
+],
+[
+"5",
+"9"
+],
+[
+"6",
+"8"
+],
+[
+"7",
+"1"
+],
+[
+"8",
+"1"
+],
+[
+"8",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2003:1179",
+"name": "Förordningen om överlämnande från Sverige enligt en europeisk arresteringsorder",
+"new": false,
+"amendedBy": "2026:1842",
+"added": [
+[
+"0",
+"10 a"
+],
+[
+"0",
+"12 a"
+]
+],
+"changed": [
+[
+"0",
+"7"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"22"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2003:1178",
+"name": "Förordningen om överlämnande till Sverige enligt en europeisk arresteringsorder",
+"new": false,
+"amendedBy": "2026:1841",
+"added": [
+[
+"0",
+"5 a"
+],
+[
+"0",
+"5 b"
+],
+[
+"0",
+"12 a"
+],
+[
+"0",
+"14 a"
+]
+],
+"changed": [
+[
+"0",
+"13"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2011:1165",
+"name": "Lagen om överlämnande från Sverige enligt en nordisk arresteringsorder",
+"new": false,
+"amendedBy": "2026:1839",
+"added": [
+[
+"4",
+"5 a"
+],
+[
+"4",
+"5 b"
+],
+[
+"4",
+"5 c"
+]
+],
+"changed": [
+[
+"2",
+"6"
+],
+[
+"3",
+"3"
+],
+[
+"4",
+"3"
+],
+[
+"4",
+"9"
+],
+[
+"6",
+"1"
+],
+[
+"7",
+"1"
+],
+[
+"7",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2012:565",
+"name": "Förordningen om överlämnande från Sverige enligt en nordisk arresteringsorder",
+"new": false,
+"amendedBy": "2026:1843",
+"added": [
+[
+"0",
+"10 a"
+],
+[
+"0",
+"11 a"
+],
+[
+"0",
+"11 b"
+]
+],
+"changed": [
+[
+"0",
+"6"
+],
+[
+"0",
+"17"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2012:566",
+"name": "Förordningen om överlämnande till Sverige enligt en nordisk arresteringsorder",
+"new": false,
+"amendedBy": "2026:1844",
+"added": [
+[
+"0",
+"5 a"
+],
+[
+"0",
+"5 b"
+],
+[
+"0",
+"11 a"
+],
+[
+"0",
+"13 a"
+]
+],
+"changed": [
+[
+"0",
+"12"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1981:774",
+"name": "Utsökningsbalken",
+"new": false,
+"amendedBy": "2026:1206",
+"added": [],
+"changed": [
+[
+"9",
+"10"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1981:981",
+"name": "Utsökningsförordningen",
+"new": false,
+"amendedBy": "2026:1214",
+"added": [],
+"changed": [
+[
+"16",
+"11"
+],
+[
+"18",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1973:1173",
+"name": "Kreditupplysningslagen",
+"new": false,
+"amendedBy": "2026:1056",
+"added": [],
+"changed": [
+[
+"0",
+"5 a"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1871",
+"name": "Förordningen om balanstal för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1870",
+"name": "Förordningen om inkomstbasbelopp för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1872",
+"name": "Förordningen om inkomstindex för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1922",
+"name": "Förordningen om ränta vid betalningsskyldighet för underhållsstöd för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1865",
+"name": "Förordningen om urbant avloppsvatten",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1971:289",
+"name": "Lagen om allmänna förvaltningsdomstolar",
+"new": false,
+"amendedBy": "2026:2178",
+"added": [
+[
+"0",
+"5 b"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2021:709",
+"name": "Lagen med kompletterande bestämmelser om straffrättsligt samarbete mellan Europeiska unionen och Förenade kungariket",
+"new": false,
+"amendedBy": "2026:1840",
+"added": [
+[
+"3",
+"11 a"
+]
+],
+"changed": [
+[
+"2",
+"2"
+],
+[
+"2",
+"3"
+],
+[
+"3",
+"6"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2191",
+"name": "Lagen med kompletterande bestämmelser till EU:s förordning om överföring av straffrättsliga förfaranden",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"1",
+"1"
+],
+[
+"1",
+"2"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"2",
+"3"
+],
+[
+"2",
+"4"
+],
+[
+"2",
+"5"
+],
+[
+"3",
+"1"
+],
+[
+"3",
+"2"
+],
+[
+"3",
+"3"
+],
+[
+"3",
+"4"
+],
+[
+"3",
+"5"
+],
+[
+"3",
+"6"
+],
+[
+"3",
+"7"
+],
+[
+"4",
+"1"
+],
+[
+"4",
+"2"
+],
+[
+"4",
+"3"
+],
+[
+"4",
+"4"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2163",
+"name": "Lagen om domstolar och domare",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"1",
+"1"
+],
+[
+"1",
+"2"
+],
+[
+"1",
+"3"
+],
+[
+"1",
+"4"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"2",
+"3"
+],
+[
+"2",
+"4"
+],
+[
+"2",
+"5"
+],
+[
+"3",
+"1"
+],
+[
+"3",
+"2"
+],
+[
+"3",
+"3"
+],
+[
+"3",
+"4"
+],
+[
+"3",
+"5"
+],
+[
+"3",
+"6"
+],
+[
+"3",
+"7"
+],
+[
+"3",
+"8"
+],
+[
+"3",
+"9"
+],
+[
+"3",
+"10"
+],
+[
+"3",
+"11"
+],
+[
+"3",
+"12"
+],
+[
+"3",
+"13"
+],
+[
+"3",
+"14"
+],
+[
+"4",
+"1"
+],
+[
+"4",
+"2"
+],
+[
+"4",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"4",
+"5"
+],
+[
+"4",
+"6"
+],
+[
+"4",
+"7"
+],
+[
+"4",
+"8"
+],
+[
+"4",
+"9"
+],
+[
+"4",
+"10"
+],
+[
+"4",
+"11"
+],
+[
+"5",
+"1"
+],
+[
+"5",
+"2"
+],
+[
+"5",
+"3"
+],
+[
+"5",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"5",
+"6"
+],
+[
+"5",
+"7"
+],
+[
+"5",
+"8"
+],
+[
+"6",
+"1"
+],
+[
+"6",
+"2"
+],
+[
+"6",
+"3"
+],
+[
+"6",
+"4"
+],
+[
+"6",
+"5"
+],
+[
+"6",
+"6"
+],
+[
+"6",
+"7"
+],
+[
+"6",
+"8"
+],
+[
+"6",
+"9"
+],
+[
+"6",
+"10"
+],
+[
+"6",
+"11"
+],
+[
+"6",
+"12"
+],
+[
+"6",
+"13"
+],
+[
+"6",
+"14"
+],
+[
+"6",
+"15"
+],
+[
+"6",
+"16"
+],
+[
+"6",
+"17"
+],
+[
+"6",
+"18"
+],
+[
+"6",
+"19"
+],
+[
+"6",
+"20"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2021:713",
+"name": "Förordningen med kompletterande bestämmelser om straffrättsligt samarbete mellan Europeiska unionen och Förenade kungariket",
+"new": false,
+"amendedBy": "2026:1845",
+"added": [
+[
+"2",
+"3 a"
+],
+[
+"3",
+"5 a"
+],
+[
+"3",
+"12 a"
+]
+],
+"changed": [
+[
+"2",
+"10"
+],
+[
+"3",
+"14"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2202",
+"name": "Förordningen med kompletterande bestämmelser till EU:s förordning om överföring av straffrättsliga förfaranden",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"1",
+"1"
+],
+[
+"1",
+"2"
+],
+[
+"1",
+"3"
+],
+[
+"1",
+"4"
+],
+[
+"1",
+"5"
+],
+[
+"1",
+"6"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"2",
+"3"
+],
+[
+"2",
+"4"
+],
+[
+"2",
+"5"
+],
+[
+"2",
+"6"
+],
+[
+"3",
+"1"
+],
+[
+"3",
+"2"
+],
+[
+"3",
+"3"
+],
+[
+"3",
+"4"
+],
+[
+"4",
+"1"
+],
+[
+"4",
+"2"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2010:1857",
+"name": "Förordningen om ersättning för kostnader i vissa mål om handräckning",
+"new": false,
+"amendedBy": "2026:1033",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1999:1135",
+"name": "Förordningen om misstankeregister",
+"new": false,
+"amendedBy": "2026:2221",
+"added": [],
+"changed": [
+[
+"0",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2014:1085",
+"name": "Förordningen om rättsväsendets informationshantering",
+"new": true,
+"amendedBy": "2022:830",
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"5 a"
+],
+[
+"0",
+"5 b"
+],
+[
+"0",
+"5 c"
+],
+[
+"0",
+"5 d"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2018:1693",
+"name": "Lagen om polisens behandling av personuppgifter inom brottsdatalagens område",
+"new": false,
+"amendedBy": "2026:1561",
+"added": [],
+"changed": [
+[
+"6 a",
+"1"
+],
+[
+"6 a",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2018:585",
+"name": "Säkerhetsskyddslagen",
+"new": false,
+"amendedBy": "2026:2142",
+"added": [
+[
+"3",
+"3 b"
+],
+[
+"3",
+"4 e"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2022:1719",
+"name": "Förordningen med instruktion för Säkerhetspolisen",
+"new": false,
+"amendedBy": "2026:2033",
+"added": [
+[
+"0",
+"10 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2017:504",
+"name": "Förordningen om internationellt polisiärt samarbete",
+"new": false,
+"amendedBy": "2026:2157",
+"added": [
+[
+"10",
+"13 a"
+]
+],
+"changed": [
+[
+"10",
+"12"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2013:707",
+"name": "Förordningen om kontroll av vissa skjutvapen, delar till skjutvapen och ammunition",
+"new": false,
+"amendedBy": "2026:2133",
+"added": [
+[
+"0",
+"3 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1990:415",
+"name": "Förordningen om tillstånd till införsel av vissa farliga föremål",
+"new": false,
+"amendedBy": "2026:2152",
+"added": [],
+"changed": [
+[
+"0",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2021:955",
+"name": "Säkerhetsskyddsförordningen",
+"new": false,
+"amendedBy": "2026:2029",
+"added": [
+[
+"5",
+"15 b"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2009:400",
+"name": "Offentlighets- och sekretesslagen",
+"new": false,
+"amendedBy": "2026:2213",
+"added": [
+[
+"15",
+"3 d"
+],
+[
+"40",
+"7 l"
+],
+[
+"40",
+"7 m"
+]
+],
+"changed": [
+[
+"19",
+"1"
+],
+[
+"22",
+"1"
+],
+[
+"29",
+"7"
+],
+[
+"30",
+"5"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1991:481",
+"name": "Folkbokföringslagen",
+"new": false,
+"amendedBy": "2026:1613",
+"added": [],
+"changed": [
+[
+"0",
+"1 a"
+],
+[
+"0",
+"26 c"
+],
+[
+"0",
+"42"
+],
+[
+"0",
+"43"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:27",
+"name": "Utlänningsdatalagen",
+"new": false,
+"amendedBy": "2026:1457",
+"added": [],
+"changed": [
+[
+"0",
+"15"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2023:499",
+"name": "Lagen med instruktion för Riksdagens ombudsmän (JO)",
+"new": false,
+"amendedBy": "2026:2190",
+"added": [
+[
+"0",
+"28 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2011:203",
+"name": "Budgetlagen",
+"new": false,
+"amendedBy": "2026:2187",
+"added": [
+[
+"3",
+"13"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:1108",
+"name": "Lagen om ersättning till riksdagens ledamöter",
+"new": false,
+"amendedBy": "2026:1963",
+"added": [
+[
+"4",
+"4 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2022:1697",
+"name": "Lagen om samordningsnummer",
+"new": false,
+"amendedBy": "2026:1455",
+"added": [],
+"changed": [
+[
+"1",
+"2"
+],
+[
+"2",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1992:318",
+"name": "Lagen om överlämnande av förvaltningsuppgifter inom Kulturdepartementets verksamhetsområde",
+"new": false,
+"amendedBy": "2026:2105",
+"added": [
+[
+"0",
+"18"
+],
+[
+"0",
+"19"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1976:1046",
+"name": "Lagen om överlämnande av förvaltningsuppgifter inom Utbildningsdepartementets verksamhetsområde",
+"new": false,
+"amendedBy": "2023:888",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1991:749",
+"name": "Folkbokföringsförordningen",
+"new": false,
+"amendedBy": "2026:1814",
+"added": [],
+"changed": [
+[
+"0",
+"11"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2019:502",
+"name": "Förordningen med instruktion för Migrationsverket",
+"new": false,
+"amendedBy": "2026:1802",
+"added": [],
+"changed": [
+[
+"0",
+"11"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:576",
+"name": "Förordningen med kompletterande bestämmelser till EU:s förordning om elektronisk identifiering",
+"new": false,
+"amendedBy": "2026:2071",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2022:127",
+"name": "Förordningen med kompletterande bestämmelser till EU:s förordning om en gemensam digital ingång",
+"new": false,
+"amendedBy": "2026:2087",
+"added": [],
+"changed": [
+[
+"0",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2023:709",
+"name": "Förordningen om auktorisationssystem i fråga om tjänster för elektronisk identifiering och för digital post",
+"new": false,
+"amendedBy": "2026:2091",
+"added": [],
+"changed": [
+[
+"0",
+"6"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2022:1379",
+"name": "Förordningen om förvaltning av program för vissa EU-fonder",
+"new": false,
+"amendedBy": "2026:2161",
+"added": [
+[
+"2",
+"9 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1489",
+"name": "Förordningen om interoperabilitetskrav för datadelning inom den offentliga förvaltningen",
+"new": false,
+"amendedBy": "2026:2101",
+"added": [],
+"changed": [
+[
+"0",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:1363",
+"name": "Förordningen om länsstyrelsernas uppdrag avseende insatser för asylsökande och vissa nyanlända invandrare",
+"new": false,
+"amendedBy": "2026:2238",
+"added": [
+[
+"0",
+"15"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2005:661",
+"name": "Förordningen om nationellt identitetskort",
+"new": false,
+"amendedBy": "2026:1361",
+"added": [],
+"changed": [
+[
+"0",
+"4"
+],
+[
+"0",
+"18"
+],
+[
+"0",
+"25"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2015:665",
+"name": "Förordningen om statliga myndigheters användning av Statens servicecenters tjänster",
+"new": false,
+"amendedBy": "2021:228",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1979:291",
+"name": "Förordningen om tolktaxa",
+"new": true,
+"amendedBy": "2016:232",
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1996:1191",
+"name": "Förordningen om överlåtelse av statens lösa egendom",
+"new": true,
+"amendedBy": "2025:1195",
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2009:641",
+"name": "Offentlighets- och sekretessförordningen",
+"new": false,
+"amendedBy": "2026:13",
+"added": [],
+"changed": [
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:30",
+"name": "Utlänningsdataförordningen",
+"new": false,
+"amendedBy": "2026:1362",
+"added": [],
+"changed": [
+[
+"0",
+"9"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1991:614",
+"name": "Bostadsrättslagen",
+"new": false,
+"amendedBy": "2026:1931",
+"added": [
+[
+"7",
+"9 b"
+],
+[
+"7",
+"9 c"
+],
+[
+"11",
+"4"
+]
+],
+"changed": [
+[
+"11",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1975",
+"name": "Lagen om viss personuppgiftsbehandling vid Jämställdhetsmyndigheten",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2127",
+"name": "Förordningen om insamling och rapportering av uppgifter om insolvensförfaranden",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2138",
+"name": "Förordningen om ränta på lån till hemutrustning för flyktingar och vissa andra utlänningar för 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2003:37",
+"name": "Förordningen om vissa underrättelser och meddelanden enligt 7 kap. bostadsrättslagen",
+"new": false,
+"amendedBy": "2026:1933",
+"added": [],
+"changed": [
+[
+"0",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2005:551",
+"name": "Aktiebolagslagen",
+"new": false,
+"amendedBy": "2026:2212",
+"added": [],
+"changed": [
+[
+"4",
+"47"
+],
+[
+"7",
+"40"
+],
+[
+"19",
+"13"
+],
+[
+"19",
+"14"
+],
+[
+"19",
+"32"
+],
+[
+"19",
+"34"
+],
+[
+"21",
+"5"
+],
+[
+"24",
+"18"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2018:672",
+"name": "Lagen om ekonomiska föreningar",
+"new": false,
+"amendedBy": "2026:2243",
+"added": [],
+"changed": [
+[
+"8",
+"60"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:226",
+"name": "Lagen om begränsning av bostadskrediter",
+"new": false,
+"amendedBy": "2026:1028",
+"added": [],
+"changed": [
+[
+"0",
+"2"
+],
+[
+"0",
+"11"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2013:561",
+"name": "Lagen om förvaltare av alternativa investeringsfonder",
+"new": false,
+"amendedBy": "2026:1070",
+"added": [],
+"changed": [
+[
+"8 a",
+"12"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2023:714",
+"name": "Lagen om förvärv och förvaltning av nödlidande kreditavtal",
+"new": false,
+"amendedBy": "2026:1027",
+"added": [],
+"changed": [
+[
+"1",
+"3"
+],
+[
+"1",
+"8"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1991:980",
+"name": "Lagen om handel med finansiella instrument",
+"new": false,
+"amendedBy": "2026:1058",
+"added": [],
+"changed": [
+[
+"1",
+"1"
+],
+[
+"4",
+"19"
+],
+[
+"7",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1992:160",
+"name": "Lagen om utländska filialer m.m.",
+"new": false,
+"amendedBy": "2026:1059",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:1024",
+"name": "Lagen om verksamhet med bostadskrediter",
+"new": false,
+"amendedBy": "2026:1973",
+"added": [],
+"changed": [
+[
+"1",
+"1"
+],
+[
+"1",
+"2"
+],
+[
+"1",
+"3"
+],
+[
+"1",
+"5"
+],
+[
+"1",
+"6"
+],
+[
+"1",
+"7"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"4"
+],
+[
+"2",
+"5"
+],
+[
+"2",
+"6"
+],
+[
+"2",
+"7"
+],
+[
+"3",
+"1"
+],
+[
+"3",
+"3"
+],
+[
+"3",
+"5"
+],
+[
+"3",
+"7"
+],
+[
+"3 a",
+"5"
+],
+[
+"4",
+"2"
+],
+[
+"4",
+"3"
+],
+[
+"4",
+"5"
+],
+[
+"4",
+"7"
+],
+[
+"4",
+"8"
+],
+[
+"4",
+"9"
+],
+[
+"4",
+"10"
+],
+[
+"4",
+"11"
+],
+[
+"4",
+"12"
+],
+[
+"4",
+"13"
+],
+[
+"4",
+"14"
+],
+[
+"4",
+"15"
+],
+[
+"5",
+"1"
+],
+[
+"5",
+"2"
+],
+[
+"5",
+"4 a"
+],
+[
+"5",
+"7"
+],
+[
+"5",
+"9"
+],
+[
+"6",
+"1"
+],
+[
+"6",
+"2"
+],
+[
+"6",
+"3"
+],
+[
+"6",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"6",
+"7"
+],
+[
+"6",
+"8"
+],
+[
+"6",
+"9"
+],
+[
+"6",
+"13 a"
+],
+[
+"6",
+"13 b"
+],
+[
+"6",
+"16"
+],
+[
+"7",
+"1"
+],
+[
+"8",
+"1"
+]
+],
+"removed": [
+[
+"4",
+"12 a"
+],
+[
+"4",
+"12 b"
+],
+[
+"4",
+"12 c"
+]
+]
+},
+{
+"date": "2026-12-26",
+"sfs": "2004:46",
+"name": "Lagen om värdepappersfonder",
+"new": false,
+"amendedBy": "2026:1930",
+"added": [
+[
+"4",
+"14 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:528",
+"name": "Lagen om värdepappersmarknaden",
+"new": false,
+"amendedBy": "2026:1066",
+"added": [],
+"changed": [
+[
+"7",
+"6"
+],
+[
+"13",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1995:1560",
+"name": "Lagen om årsredovisning i försäkringsföretag",
+"new": false,
+"amendedBy": "2026:782",
+"added": [],
+"changed": [
+[
+"5",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1995:1559",
+"name": "Lagen om årsredovisning i kreditinstitut och värdepappersbolag",
+"new": false,
+"amendedBy": "2026:781",
+"added": [],
+"changed": [
+[
+"5",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1995:1554",
+"name": "Årsredovisningslagen",
+"new": false,
+"amendedBy": "2026:780",
+"added": [],
+"changed": [
+[
+"7",
+"14"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2005:559",
+"name": "Aktiebolagsförordningen",
+"new": false,
+"amendedBy": "2026:2222",
+"added": [],
+"changed": [
+[
+"2",
+"15 b"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2001:911",
+"name": "Förordningen om avgifter för prövning av ärenden hos Finansinspektionen",
+"new": false,
+"amendedBy": "2026:980",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+],
+[
+"0",
+"5 a"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:375",
+"name": "Förordningen om handel med finansiella instrument",
+"new": false,
+"amendedBy": "2026:1834",
+"added": [],
+"changed": [
+[
+"0",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:1033",
+"name": "Förordningen om verksamhet med bostadskrediter",
+"new": false,
+"amendedBy": "2026:1034",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+],
+[
+"0",
+"13"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:572",
+"name": "Förordningen om värdepappersmarknaden",
+"new": false,
+"amendedBy": "2026:1836",
+"added": [],
+"changed": [
+[
+"6",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:1135",
+"name": "Förordningen om årliga avgifter för finansiering av Finansinspektionens verksamhet",
+"new": false,
+"amendedBy": "2026:981",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+],
+[
+"0",
+"15 b"
+],
+[
+"0",
+"18"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:1145",
+"name": "Lagen om offentlig upphandling",
+"new": false,
+"amendedBy": "2026:1979",
+"added": [
+[
+"5",
+"13"
+]
+],
+"changed": [
+[
+"5",
+"12"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2011:914",
+"name": "Lagen om konsumentskydd vid avtal om tidsdelat boende eller långfristig semesterprodukt",
+"new": false,
+"amendedBy": "2026:1020",
+"added": [],
+"changed": [
+[
+"5",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:1146",
+"name": "Lagen om upphandling inom försörjningssektorerna",
+"new": false,
+"amendedBy": "2026:1980",
+"added": [
+[
+"5",
+"12"
+]
+],
+"changed": [
+[
+"5",
+"11"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2023:254",
+"name": "Lagen om vissa produkters och tjänsters tillgänglighet",
+"new": false,
+"amendedBy": "2026:1026",
+"added": [],
+"changed": [
+[
+"0",
+"2"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1969",
+"name": "Produktansvarslagen",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"1",
+"1"
+],
+[
+"1",
+"2"
+],
+[
+"1",
+"3"
+],
+[
+"1",
+"4"
+],
+[
+"1",
+"5"
+],
+[
+"1",
+"6"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"2",
+"3"
+],
+[
+"2",
+"4"
+],
+[
+"2",
+"5"
+],
+[
+"2",
+"6"
+],
+[
+"3",
+"1"
+],
+[
+"3",
+"2"
+],
+[
+"3",
+"3"
+],
+[
+"3",
+"4"
+],
+[
+"3",
+"5"
+],
+[
+"4",
+"1"
+],
+[
+"4",
+"2"
+],
+[
+"4",
+"3"
+],
+[
+"5",
+"1"
+],
+[
+"5",
+"2"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1994:2077",
+"name": "Lagen om arbetsförmedlingstvång",
+"new": false,
+"amendedBy": "2026:1945",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1994:261",
+"name": "Lagen om fullmaktsanställning",
+"new": false,
+"amendedBy": "2026:2183",
+"added": [],
+"changed": [
+[
+"0",
+"2"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2002:623",
+"name": "Förordningen om behandling av personuppgifter i den arbetsmarknadspolitiska verksamheten",
+"new": false,
+"amendedBy": "2026:1819",
+"added": [],
+"changed": [
+[
+"0",
+"13 e"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2017:30",
+"name": "Hälso- och sjukvårdslagen",
+"new": false,
+"amendedBy": "2026:1990",
+"added": [],
+"changed": [
+[
+"8",
+"9"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1965",
+"name": "Abortförordningen",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2018:224",
+"name": "Förordningen om bostadsanpassningsbidrag",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1994:1120",
+"name": "Förordningen om ersättning för fysioterapi",
+"new": true,
+"amendedBy": "2026:1967",
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"4 a"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"5 a"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"6 a"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"7 a"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"10 a"
+],
+[
+"0",
+"10 b"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+],
+[
+"0",
+"13"
+],
+[
+"0",
+"14"
+],
+[
+"0",
+"15"
+],
+[
+"0",
+"16"
+],
+[
+"0",
+"17"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1994:1121",
+"name": "Förordningen om läkarvårdsersättning",
+"new": false,
+"amendedBy": "2026:1968",
+"added": [],
+"changed": [
+[
+"0",
+"9"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2010:1122",
+"name": "Förordningen om statlig ersättning för insatser för vissa utlänningar",
+"new": false,
+"amendedBy": "2026:2237",
+"added": [
+[
+"0",
+"37 c"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2022:1416",
+"name": "Förordningen om statsbidrag till kommuner för att stärka arbetet med att hjälpa våldsutsatta att ordna stadigvarande boende",
+"new": false,
+"amendedBy": "2026:2240",
+"added": [
+[
+"0",
+"8 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1923",
+"name": "Förordningen om statsbidrag till öppenvårdsapotek för inhalationsvägledning",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+],
+[
+"0",
+"13"
+],
+[
+"0",
+"14"
+],
+[
+"0",
+"15"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2017:80",
+"name": "Hälso- och sjukvårdsförordning",
+"new": false,
+"amendedBy": "2026:1805",
+"added": [
+[
+"5 a",
+"1"
+],
+[
+"5 a",
+"2"
+],
+[
+"5 a",
+"3"
+],
+[
+"5 b",
+"1"
+],
+[
+"5 b",
+"2"
+],
+[
+"5 b",
+"3"
+],
+[
+"6 a",
+"7"
+]
+],
+"changed": [
+[
+"6 a",
+"6"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2025:468",
+"name": "Socialtjänstförordningen",
+"new": false,
+"amendedBy": "2026:1868",
+"added": [
+[
+"7",
+"3 a"
+],
+[
+"10",
+"3 a"
+],
+[
+"12",
+"3 d"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2134",
+"name": "Förordningen om ränta på studielån för 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2018:1366",
+"name": "Förordningen om sökbegränsningar vid behandling av personuppgifter i vissa utbildningsformer och i viss verksamhet hos kommuner",
+"new": false,
+"amendedBy": "2026:1915",
+"added": [],
+"changed": [
+[
+"0",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2010:2039",
+"name": "Gymnasieförordningen",
+"new": false,
+"amendedBy": "2026:1913",
+"added": [
+[
+"14",
+"2 a"
+],
+[
+"14",
+"5"
+]
+],
+"changed": [
+[
+"12",
+"14"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2011:185",
+"name": "Skolförordningen",
+"new": false,
+"amendedBy": "2026:1914",
+"added": [
+[
+"15",
+"6"
+]
+],
+"changed": [
+[
+"4",
+"1 a"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2011:1244",
+"name": "Skatteförfarandelagen",
+"new": false,
+"amendedBy": "2026:2129",
+"added": [
+[
+"13 a",
+"10 a"
+],
+[
+"39",
+"11 d"
+],
+[
+"39",
+"12 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1999:1229",
+"name": "Inkomstskattelagen",
+"new": false,
+"amendedBy": "2026:2136",
+"added": [
+[
+"2",
+"3 a"
+],
+[
+"3",
+"3 a"
+],
+[
+"44",
+"22 f"
+]
+],
+"changed": [
+[
+"2",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1970:624",
+"name": "Kupongskattelagen",
+"new": false,
+"amendedBy": "2026:2128",
+"added": [
+[
+"0",
+"23 a"
+],
+[
+"0",
+"23 b"
+],
+[
+"0",
+"23 c"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2009:194",
+"name": "Lagen om förfarandet vid skattereduktion för hushållsarbete",
+"new": false,
+"amendedBy": "2026:1905",
+"added": [
+[
+"0",
+"20 a"
+],
+[
+"0",
+"20 b"
+],
+[
+"0",
+"20 c"
+],
+[
+"0",
+"23 c"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2020:1066",
+"name": "Lagen om förfarandet vid skattereduktion för installation av grön teknik",
+"new": false,
+"amendedBy": "2026:1906",
+"added": [
+[
+"0",
+"19 a"
+],
+[
+"0",
+"19 b"
+],
+[
+"0",
+"19 c"
+],
+[
+"0",
+"24 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1994:1776",
+"name": "Lagen om skatt på energi",
+"new": false,
+"amendedBy": "2026:2173",
+"added": [],
+"changed": [
+[
+"2",
+"1"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2023:875",
+"name": "Lagen om tilläggsskatt",
+"new": false,
+"amendedBy": "2026:2120",
+"added": [
+[
+"4",
+"17 a"
+],
+[
+"4",
+"17 b"
+],
+[
+"4",
+"17 c"
+],
+[
+"4",
+"17 d"
+],
+[
+"8",
+"18 a"
+],
+[
+"8",
+"18 b"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2023:200",
+"name": "Mervärdesskattelagen",
+"new": false,
+"amendedBy": "2026:1918",
+"added": [
+[
+"6",
+"64 a"
+],
+[
+"7",
+"27 a"
+],
+[
+"22",
+"4 a"
+],
+[
+"22",
+"32 a"
+],
+[
+"22",
+"32 b"
+],
+[
+"22",
+"32 c"
+],
+[
+"22",
+"32 d"
+]
+],
+"changed": [
+[
+"8",
+"15"
+],
+[
+"9",
+"19"
+],
+[
+"22",
+"31"
+],
+[
+"22",
+"65"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2158",
+"name": "Lagen om skatteavtal mellan Sverige och Nederländerna",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1869",
+"name": "Förordningen om fastställande av andelar för fördelning av ålderspensionsavgifter och statliga ålderspensionsavgifter för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1860",
+"name": "Förordningen om fastställande av omräknade belopp för skatt på kemikalier i viss elektronik för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1862",
+"name": "Förordningen om fastställande av omräknade belopp för skatt på vissa nikotinhaltiga produkter för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1863",
+"name": "Förordningen om fastställande av omräknade belopp för tobaksskatt för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1806",
+"name": "Förordningen om fastställande av omräknade belopp för vägavgift för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1858",
+"name": "Förordningen om fastställande av omräknat belopp för avfallsskatt för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1859",
+"name": "Förordningen om fastställande av omräknat belopp för energiskatt på elektrisk kraft för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1861",
+"name": "Förordningen om fastställande av omräknat belopp för naturgrusskatt för år 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2009:201",
+"name": "Förordningen om förfarandet vid skattereduktion för hushållsarbete",
+"new": false,
+"amendedBy": "2026:1908",
+"added": [],
+"changed": [
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2020:1080",
+"name": "Förordningen om förfarandet vid skattereduktion för installation av grön teknik",
+"new": false,
+"amendedBy": "2026:1909",
+"added": [],
+"changed": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1916",
+"name": "Förordningen om gränsvärde för riskskatt för kreditinstitut för beskattningsår som påbörjas under 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2132",
+"name": "Förordningen om ränta för år 2027 enligt 4 a § lagen om dröjsmålsavgift",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1919",
+"name": "Förordningen om skiktgräns för statlig inkomstskatt för beskattningsåret 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1847",
+"name": "Förordningen om tillämpning av EU-förordningar och avtal om administrativt samarbete och bedrägeribekämpning på området för indirekt skatt",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+],
+[
+"0",
+"13"
+],
+[
+"0",
+"14"
+],
+[
+"0",
+"15"
+],
+[
+"0",
+"16"
+],
+[
+"0",
+"17"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2016:732",
+"name": "Elsäkerhetslagen",
+"new": false,
+"amendedBy": "2026:1972",
+"added": [
+[
+"0",
+"29 a"
+],
+[
+"0",
+"30 a"
+],
+[
+"0",
+"30 b"
+],
+[
+"0",
+"30 c"
+],
+[
+"0",
+"35 a"
+],
+[
+"0",
+"35 b"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1989:567",
+"name": "Lagen om ändrade betalningsvillkor för vissa statliga bostadslån m.m.",
+"new": false,
+"amendedBy": "2026:1015",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1996:1179",
+"name": "Lagen om ändrade förutsättningar för vissa statligt reglerade bostadslån m.m.",
+"new": false,
+"amendedBy": "2026:1017",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2121",
+"name": "Lagen om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"1",
+"1"
+],
+[
+"1",
+"2"
+],
+[
+"1",
+"3"
+],
+[
+"1",
+"4"
+],
+[
+"1",
+"5"
+],
+[
+"1",
+"6"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"2",
+"3"
+],
+[
+"2",
+"4"
+],
+[
+"2",
+"5"
+],
+[
+"2",
+"6"
+],
+[
+"2",
+"7"
+],
+[
+"2",
+"8"
+],
+[
+"2",
+"9"
+],
+[
+"3",
+"1"
+],
+[
+"4",
+"1"
+],
+[
+"4",
+"2"
+],
+[
+"4",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"4",
+"5"
+],
+[
+"4",
+"6"
+],
+[
+"4",
+"7"
+],
+[
+"4",
+"8"
+],
+[
+"4",
+"9"
+],
+[
+"4",
+"10"
+],
+[
+"4",
+"11"
+],
+[
+"4",
+"12"
+],
+[
+"4",
+"13"
+],
+[
+"4",
+"14"
+],
+[
+"4",
+"15"
+],
+[
+"4",
+"16"
+],
+[
+"4",
+"17"
+],
+[
+"4",
+"18"
+],
+[
+"4",
+"19"
+],
+[
+"4",
+"20"
+],
+[
+"4",
+"21"
+],
+[
+"4",
+"22"
+],
+[
+"4",
+"23"
+],
+[
+"4",
+"24"
+],
+[
+"4",
+"25"
+],
+[
+"4",
+"26"
+],
+[
+"4",
+"27"
+],
+[
+"4",
+"28"
+],
+[
+"4",
+"29"
+],
+[
+"4",
+"30"
+],
+[
+"4",
+"31"
+],
+[
+"4",
+"32"
+],
+[
+"4",
+"33"
+],
+[
+"4",
+"34"
+],
+[
+"4",
+"35"
+],
+[
+"4",
+"36"
+],
+[
+"4",
+"37"
+],
+[
+"5",
+"1"
+],
+[
+"5",
+"2"
+],
+[
+"5",
+"3"
+],
+[
+"5",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"6",
+"1"
+],
+[
+"6",
+"2"
+],
+[
+"6",
+"3"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2013:63",
+"name": "Förordningen om bekämpningsmedelsavgifter",
+"new": false,
+"amendedBy": "2026:1837",
+"added": [
+[
+"6",
+"2 a"
+],
+[
+"6",
+"2 b"
+],
+[
+"6",
+"4 a"
+],
+[
+"6",
+"4 b"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2123",
+"name": "Förordningen om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"1",
+"1"
+],
+[
+"1",
+"2"
+],
+[
+"1",
+"3"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"2",
+"3"
+],
+[
+"2",
+"4"
+],
+[
+"2",
+"5"
+],
+[
+"3",
+"1"
+],
+[
+"4",
+"1"
+],
+[
+"4",
+"2"
+],
+[
+"4",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"4",
+"5"
+],
+[
+"4",
+"6"
+],
+[
+"4",
+"7"
+],
+[
+"4",
+"8"
+],
+[
+"5",
+"1"
+],
+[
+"5",
+"2"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2236",
+"name": "Förordningen om elstöd till konsumenter för oktober-december 2026",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+],
+[
+"0",
+"13"
+],
+[
+"0",
+"14"
+],
+[
+"0",
+"15"
+],
+[
+"0",
+"16"
+],
+[
+"0",
+"17"
+],
+[
+"0",
+"18"
+],
+[
+"0",
+"19"
+],
+[
+"0",
+"20"
+],
+[
+"0",
+"21"
+],
+[
+"0",
+"22"
+],
+[
+"0",
+"23"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2017:966",
+"name": "Miljöbedömningsförordningen",
+"new": false,
+"amendedBy": "2026:2126",
+"added": [
+[
+"0",
+"25 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2018:506",
+"name": "Strålskyddsförordningen",
+"new": false,
+"amendedBy": "2026:2023",
+"added": [
+[
+"3",
+"5 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2019:66",
+"name": "Djurskyddsförordningen",
+"new": false,
+"amendedBy": "2026:1742",
+"added": [],
+"changed": [
+[
+"3",
+"1"
+],
+[
+"3",
+"2"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1524",
+"name": "Förordningen om statligt stöd till företag inom primärproduktion av jordbruksprodukter eller fiskeri- och vattenbruksprodukter för ökade kostnader med anledning av krisen i Mellanöstern",
+"new": false,
+"amendedBy": "2026:1807",
+"added": [
+[
+"0",
+"3 a"
+],
+[
+"0",
+"10 a"
+],
+[
+"0",
+"10 b"
+],
+[
+"0",
+"10 c"
+],
+[
+"0",
+"14"
+],
+[
+"0",
+"21 a"
+],
+[
+"0",
+"28 a"
+]
+],
+"changed": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"13"
+],
+[
+"0",
+"21"
+],
+[
+"0",
+"27"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2022:795",
+"name": "Växtskyddsförordningen",
+"new": false,
+"amendedBy": "2026:1801",
+"added": [],
+"changed": [
+[
+"5",
+"8"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1994:1009",
+"name": "Sjölagen",
+"new": false,
+"amendedBy": "2026:2167",
+"added": [],
+"changed": [
+[
+"10 a",
+"18"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2022:482",
+"name": "Lagen om elektronisk kommunikation",
+"new": false,
+"amendedBy": "2026:2171",
+"added": [],
+"changed": [
+[
+"9",
+"33"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2011:1533",
+"name": "Förordningen om behörigheter för sjöpersonal",
+"new": false,
+"amendedBy": "2026:2062",
+"added": [
+[
+"1",
+"3 a"
+]
+],
+"changed": [
+[
+"1",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2022:511",
+"name": "Förordningen om elektronisk kommunikation",
+"new": false,
+"amendedBy": "2026:2088",
+"added": [],
+"changed": [
+[
+"9",
+"3"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2019:383",
+"name": "Förordningen om fordons registrering och användning",
+"new": false,
+"amendedBy": "2026:1037",
+"added": [],
+"changed": [
+[
+"5",
+"4"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1998:786",
+"name": "Förordningen om internationella vägtransporter inom Europeiska ekonomiska samarbetsområdet (EES)",
+"new": false,
+"amendedBy": "2024:1196",
+"added": [],
+"changed": [
+[
+"0",
+"5 c"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2108",
+"name": "Förordningen om ränta på körkortslån för 2027",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1380",
+"name": "Förordningen om statligt stöd till luft- och sjötransporter till och från Gotland",
+"new": false,
+"amendedBy": "2026:2242",
+"added": [],
+"changed": [
+[
+"0",
+"10"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1998:1276",
+"name": "Trafikförordningen",
+"new": false,
+"amendedBy": "2026:1052",
+"added": [],
+"changed": [
+[
+"4",
+"20"
+],
+[
+"4",
+"20 a"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:90",
+"name": "Vägmärkesförordningen",
+"new": false,
+"amendedBy": "2026:2156",
+"added": [],
+"changed": [
+[
+"2",
+"5"
+],
+[
+"2",
+"12"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2025:1506",
+"name": "Cybersäkerhetslagen",
+"new": false,
+"amendedBy": "2026:2143",
+"added": [
+[
+"1",
+"8 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1988:97",
+"name": "Lagen om förfarandet hos kommunerna, förvaltningsmyndigheterna och domstolarna under krig eller krigsfara m.m.",
+"new": false,
+"amendedBy": "2026:1941",
+"added": [],
+"changed": [
+[
+"0",
+"10"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1994:1809",
+"name": "Lagen om totalförsvarsplikt",
+"new": false,
+"amendedBy": "2026:1944",
+"added": [
+[
+"1",
+"5 a"
+],
+[
+"2",
+"4 a"
+],
+[
+"3",
+"12 a"
+],
+[
+"6",
+"3 b"
+],
+[
+"6",
+"5 a"
+],
+[
+"6",
+"7"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1987",
+"name": "Lagen om kommuners och regioners grundläggande beredskap",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"1",
+"1"
+],
+[
+"1",
+"2"
+],
+[
+"1",
+"3"
+],
+[
+"1",
+"4"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"2",
+"3"
+],
+[
+"2",
+"4"
+],
+[
+"2",
+"5"
+],
+[
+"2",
+"6"
+],
+[
+"2",
+"7"
+],
+[
+"2",
+"8"
+],
+[
+"2",
+"9"
+],
+[
+"2",
+"10"
+],
+[
+"2",
+"11"
+],
+[
+"2",
+"12"
+],
+[
+"2",
+"13"
+],
+[
+"2",
+"14"
+],
+[
+"2",
+"15"
+],
+[
+"2",
+"16"
+],
+[
+"2",
+"17"
+],
+[
+"3",
+"1"
+],
+[
+"3",
+"2"
+],
+[
+"3",
+"3"
+],
+[
+"3",
+"4"
+],
+[
+"3",
+"5"
+],
+[
+"3",
+"6"
+],
+[
+"3",
+"7"
+],
+[
+"3",
+"8"
+],
+[
+"4",
+"1"
+],
+[
+"4",
+"2"
+],
+[
+"4",
+"3"
+],
+[
+"5",
+"1"
+],
+[
+"6",
+"1"
+],
+[
+"6",
+"2"
+],
+[
+"6",
+"3"
+],
+[
+"7",
+"1"
+],
+[
+"7",
+"2"
+],
+[
+"8",
+"1"
+],
+[
+"8",
+"2"
+],
+[
+"8",
+"3"
+],
+[
+"9",
+"1"
+],
+[
+"10",
+"1"
+],
+[
+"10",
+"2"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2139",
+"name": "Lagen om motståndskraft hos kritiska verksamhetsutövare",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"1",
+"1"
+],
+[
+"1",
+"2"
+],
+[
+"1",
+"3"
+],
+[
+"1",
+"4"
+],
+[
+"1",
+"5"
+],
+[
+"1",
+"6"
+],
+[
+"1",
+"7"
+],
+[
+"1",
+"8"
+],
+[
+"1",
+"9"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"2",
+"3"
+],
+[
+"2",
+"4"
+],
+[
+"3",
+"1"
+],
+[
+"3",
+"2"
+],
+[
+"3",
+"3"
+],
+[
+"3",
+"4"
+],
+[
+"3",
+"5"
+],
+[
+"3",
+"6"
+],
+[
+"3",
+"7"
+],
+[
+"3",
+"8"
+],
+[
+"3",
+"9"
+],
+[
+"3",
+"10"
+],
+[
+"3",
+"11"
+],
+[
+"3",
+"12"
+],
+[
+"4",
+"1"
+],
+[
+"4",
+"2"
+],
+[
+"4",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"4",
+"5"
+],
+[
+"4",
+"6"
+],
+[
+"5",
+"1"
+],
+[
+"5",
+"2"
+],
+[
+"5",
+"3"
+],
+[
+"5",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"5",
+"6"
+],
+[
+"5",
+"7"
+],
+[
+"5",
+"8"
+],
+[
+"5",
+"9"
+],
+[
+"6",
+"1"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2025:1507",
+"name": "Cybersäkerhetsförordningen",
+"new": false,
+"amendedBy": "2026:2148",
+"added": [
+[
+"0",
+"8"
+],
+[
+"0",
+"8 a"
+],
+[
+"0",
+"8 b"
+],
+[
+"0",
+"8 c"
+]
+],
+"changed": [
+[
+"0",
+"7"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2021:1208",
+"name": "Förordningen om behandling av personuppgifter vid Försvarets radioanstalt",
+"new": false,
+"amendedBy": "2026:2031",
+"added": [],
+"changed": [
+[
+"3",
+"9"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1999",
+"name": "Förordningen om behandling av personuppgifter vid Sveriges utrikes underrättelsetjänst",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"1",
+"1"
+],
+[
+"2",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"3",
+"1"
+],
+[
+"3",
+"2"
+],
+[
+"3",
+"3"
+],
+[
+"3",
+"4"
+],
+[
+"4",
+"1"
+],
+[
+"4",
+"2"
+],
+[
+"4",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"4",
+"5"
+],
+[
+"4",
+"6"
+],
+[
+"4",
+"7"
+],
+[
+"4",
+"8"
+],
+[
+"4",
+"9"
+],
+[
+"5",
+"1"
+],
+[
+"5",
+"2"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1995:239",
+"name": "Förordningen om förmåner till totalförsvarspliktiga",
+"new": false,
+"amendedBy": "2026:1951",
+"added": [
+[
+"1",
+"1 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:1992",
+"name": "Förordningen om kommuners och regioners grundläggande beredskap",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2144",
+"name": "Förordningen om motståndskraft hos kritiska verksamhetsutövare",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+],
+[
+"0",
+"13"
+],
+[
+"0",
+"14"
+],
+[
+"0",
+"15"
+],
+[
+"0",
+"16"
+],
+[
+"0",
+"17"
+],
+[
+"0",
+"18"
+],
+[
+"0",
+"19"
+],
+[
+"0",
+"20"
+],
+[
+"0",
+"21"
+],
+[
+"0",
+"22"
+],
+[
+"0",
+"23"
+],
+[
+"0",
+"24"
+],
+[
+"0",
+"25"
+],
+[
+"0",
+"26"
+],
+[
+"0",
+"27"
+],
+[
+"0",
+"28"
+],
+[
+"0",
+"29"
+],
+[
+"0",
+"30"
+],
+[
+"0",
+"31"
+],
+[
+"0",
+"32"
+],
+[
+"0",
+"33"
+],
+[
+"0",
+"34"
+],
+[
+"0",
+"35"
+],
+[
+"0",
+"36"
+],
+[
+"0",
+"37"
+],
+[
+"0",
+"38"
+],
+[
+"0",
+"39"
+],
+[
+"0",
+"40"
+],
+[
+"0",
+"41"
+],
+[
+"0",
+"42"
+],
+[
+"0",
+"43"
+],
+[
+"0",
+"44"
+],
+[
+"0",
+"45"
+],
+[
+"0",
+"46"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2015:1053",
+"name": "Förordningen om totalförsvar och höjd beredskap",
+"new": false,
+"amendedBy": "2026:2018",
+"added": [
+[
+"0",
+"14 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "1995:238",
+"name": "Förordningen om totalförsvarsplikt",
+"new": false,
+"amendedBy": "2026:2051",
+"added": [
+[
+"3",
+"17"
+],
+[
+"3",
+"18"
+],
+[
+"3",
+"19"
+],
+[
+"4",
+"7 a"
+],
+[
+"4",
+"11"
+],
+[
+"4",
+"12"
+],
+[
+"6",
+"2 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2022:811",
+"name": "Förordningen med instruktion för Arbetsförmedlingen",
+"new": false,
+"amendedBy": "2026:1956",
+"added": [
+[
+"0",
+"12 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:1074",
+"name": "Förordningen med instruktion för Fideikommissnämnden",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2023:910",
+"name": "Förordningen med instruktion för Finansinspektionen",
+"new": false,
+"amendedBy": "2026:1038",
+"added": [
+[
+"0",
+"18"
+]
+],
+"changed": [
+[
+"0",
+"15"
+],
+[
+"0",
+"17"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:1197",
+"name": "Förordningen med instruktion för Forum för levande historia",
+"new": false,
+"amendedBy": "2026:1466",
+"added": [
+[
+"0",
+"4 a"
+],
+[
+"0",
+"4 b"
+],
+[
+"0",
+"4 c"
+]
+],
+"changed": [
+[
+"0",
+"2 b"
+]
+],
+"removed": [
+[
+"0",
+"2 c"
+]
+]
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:854",
+"name": "Förordningen med instruktion för Försvarets materielverk",
+"new": false,
+"amendedBy": "2026:2009",
+"added": [
+[
+"0",
+"6 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:937",
+"name": "Förordningen med instruktion för Försvarets radioanstalt",
+"new": false,
+"amendedBy": "2026:2010",
+"added": [
+[
+"0",
+"4 b"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2024:1333",
+"name": "Förordningen med instruktion för Försvarsmakten",
+"new": false,
+"amendedBy": "2026:2137",
+"added": [
+[
+"0",
+"25 a"
+],
+[
+"0",
+"25 b"
+],
+[
+"0",
+"25 c"
+],
+[
+"0",
+"64 a"
+]
+],
+"changed": [
+[
+"0",
+"36"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:1075",
+"name": "Förordningen med instruktion för Gentekniknämnden",
+"new": true,
+"amendedBy": "2019:516",
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2017:1268",
+"name": "Förordningen med instruktion för Klimatpolitiska rådet",
+"new": false,
+"amendedBy": "2026:1774",
+"added": [],
+"changed": [
+[
+"0",
+"11"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2009:607",
+"name": "Förordningen med instruktion för Konsumentverket",
+"new": false,
+"amendedBy": "2026:1030",
+"added": [],
+"changed": [
+[
+"0",
+"3"
+],
+[
+"0",
+"6"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2009:1426",
+"name": "Förordningen med instruktion för Livsmedelsverket",
+"new": false,
+"amendedBy": "2026:1912",
+"added": [],
+"changed": [
+[
+"0",
+"8 a"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:2215",
+"name": "Förordningen med instruktion för Myndigheten för redovisning och revision",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+],
+[
+"0",
+"13"
+],
+[
+"0",
+"14"
+],
+[
+"0",
+"15"
+],
+[
+"0",
+"16"
+],
+[
+"0",
+"17"
+],
+[
+"0",
+"18"
+],
+[
+"0",
+"19"
+],
+[
+"0",
+"20"
+],
+[
+"0",
+"21"
+],
+[
+"0",
+"22"
+],
+[
+"0",
+"23"
+],
+[
+"0",
+"24"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:1076",
+"name": "Förordningen med instruktion för Notarienämnden",
+"new": true,
+"amendedBy": "2017:520",
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+],
+[
+"0",
+"12"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:1078",
+"name": "Förordningen med instruktion för Rättshjälpsmyndigheten",
+"new": true,
+"amendedBy": "2017:552",
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:1079",
+"name": "Förordningen med instruktion för Rättshjälpsnämnden",
+"new": true,
+"amendedBy": null,
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2009:1464",
+"name": "Förordningen med instruktion för Statens jordbruksverk",
+"new": false,
+"amendedBy": "2026:1911",
+"added": [],
+"changed": [
+[
+"0",
+"14 a"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2024:1230",
+"name": "Förordningen med instruktion för Totalförsvarets forskningsinstitut",
+"new": false,
+"amendedBy": "2026:2037",
+"added": [
+[
+"0",
+"12 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2026:611",
+"name": "Förordningen med instruktion för Totalförsvarets plikt- och prövningsverk",
+"new": false,
+"amendedBy": "2026:1957",
+"added": [
+[
+"0",
+"1 a"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2015:527",
+"name": "Förordningen med instruktion för Upphandlingsmyndigheten",
+"new": false,
+"amendedBy": "2026:1857",
+"added": [
+[
+"0",
+"1 a"
+],
+[
+"0",
+"14"
+]
+],
+"changed": [],
+"removed": []
+},
+{
+"date": "2026-12-26",
+"sfs": "2007:1081",
+"name": "Förordningen med instruktion för Överklagandenämnden för nämndemannauppdrag",
+"new": true,
+"amendedBy": "2018:1027",
+"added": [
+[
+"0",
+"1"
+],
+[
+"0",
+"2"
+],
+[
+"0",
+"3"
+],
+[
+"0",
+"4"
+],
+[
+"0",
+"5"
+],
+[
+"0",
+"6"
+],
+[
+"0",
+"7"
+],
+[
+"0",
+"8"
+],
+[
+"0",
+"9"
+],
+[
+"0",
+"10"
+],
+[
+"0",
+"11"
+]
+],
+"changed": [],
+"removed": []
+}
+]

@@ -1,0 +1,26 @@
+@title Åklagarmyndighetens föreskrifter om strafföreläggande
+@decided Utfärdade den 20 december 2022
+@preamble
+Åklagarmyndigheten föreskriver med stöd av 12 a och 16 §§ strafföreläggandekungörelsen (1970:60) och 1 b § åklagarförordningen (2004:1265) följande.
+
+# Formulär   <<B11.0>>
+
+§ 1
+Strafföreläggande ska utfärdas med stöd av strafförelägganderutinen i verksamhetsstödet Cåbra.
+
+Avräkningsunderlag enligt 12 a § strafföreläggandekungörelsen (1970:60) ska upprättas enligt det formulär som är kopplat till rutinen.
+
+# Strafföreläggande som avser villkorlig dom   <<B11.0>>
+
+§ 2
+Strafföreläggande som avser villkorlig dom eller sådan påföljd i förening med dagsböter får inte utfärdas av assistentåklagare.
+
+# Godkännande   <<B11.0>>
+
+§ 3
+Den åklagarkammare där ett strafföreläggande utfärdats är behörig att motta skriftligt godkännande av strafföreläggandet.
+
+@transitions 
+Dessa föreskrifter träder i kraft den 1 januari 2023. Samtidigt upphör ÅFS 2005:26 att gälla.
+
+@signature PETRA LUNDH / Marie-Louise Ollén / (Utvecklingscentrum)

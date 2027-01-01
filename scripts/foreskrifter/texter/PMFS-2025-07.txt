@@ -1,0 +1,35 @@
+@title Polismyndighetens föreskrifter om tekniska specifikationer för märkning av skjutvapen och vapendelar
+@decided beslutade den 13 juni 2025.
+@note Jfr kommissionens genomförandedirektiv (EU) 2019/68 om fastställande av tekniska specifikationer för märkning av skjutvapen och deras väsentliga delar enligt Europapar - lamentets och rådets direktiv (EU) 2021/555 om kontroll av förvärv och innehav av vapen, i den ursprungliga lydelsen och i lydelsen enligt kommissionens genomförandedirektiv (EU) 2024/325.
+@preamble
+Polismyndigheten föreskriver¹ följande med stöd av 17 kap. 4 § vapenförordningen (1996:70).
+
+# Tekniska specifikationer för märkning   <<B10.5>>
+
+§ 1
+Vid märkning av skjutvapen eller vapendelar i enlighet med 2 a kap. vapenlagen (1996:67) ska följande beaktas:
+
+– Teckenstorleken som används för märkningen ska vara minst 1,6 mm. Det är möjligt att avvika från minimistorleken om detta är nödvändigt på grund av storleken av den vapendel som ska märkas.
+
+– Märkningen ska ha ett minimidjup på minst 0,0762 mm.
+
+– På stommar eller lådor som är tillverkade av icke-metalliskt material ska märkningen placeras på en metallskylt som är permanent inbyggd i stommens eller lådans material på ett sådant sätt att skylten inte lätt kan avlägsnas. Metallskylten ska inte kunna tas bort utan att en del av stommen eller lådan förstörs.
+
+– Det latinska alfabetet ska användas.
+
+– Det arabiska siffersystemet ska användas.
+
+# Undantag   <<B10.5>>
+
+§ 2
+Polismyndigheten får besluta om undantag från dessa föreskrifter om det finns särskilda skäl.
+
+@transitions 
+1. Dessa föreskrifter träder i kraft den 14 juli 2025.
+
+2. Genom föreskrifterna upphävs Polismyndighetens föreskrifter (PMFS 2023:8) om tekniska specifikationer för märkning av skjutvapen och vapende - lar, FAP 550-1.
+
+@transitions 
+PMFS 2025:7 På Polismyndighetens vägnar
+
+@signature PETRA LUNDH / Andreas Nordström / (Serviceavdelningen)
